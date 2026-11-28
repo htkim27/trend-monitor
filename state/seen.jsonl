@@ -857,3 +857,10 @@
 {"id": "3de8ad86ef21f8d0", "title_simhash": 727903261108151090, "lang": "en", "source_id": "yt_nvidia", "first_seen": "2026-11-28T07:00:24+09:00"}
 {"id": "487f171c24208dd3", "title_simhash": 14143842152140570625, "lang": "en", "source_id": "gh_allenai", "first_seen": "2026-11-28T07:00:24+09:00"}
 {"id": "75193c028bc1e713", "title_simhash": 9530043439212396977, "lang": "en", "source_id": "gh_allenai", "first_seen": "2026-11-28T07:00:24+09:00"}
+{"id": "3abc6b6c20438a10", "title_simhash": 9994146884194436152, "lang": "en", "source_id": "yt_nvidia", "first_seen": "2026-11-29T07:00:22+09:00"}
+{"id": "272e56fc2b5c35b2", "title_simhash": 27726384949035425, "lang": "en", "source_id": "gh_allenai", "first_seen": "2026-11-29T07:00:22+09:00"}
+{"id": "8850a83cf6f1a9b2", "title_simhash": 12809473542514906874, "lang": "en", "source_id": "latent_space", "first_seen": "2026-11-29T07:00:22+09:00"}
+{"id": "42f8ff418476e850", "title_simhash": 14507780451950499546, "lang": "en", "source_id": "latent_space", "first_seen": "2026-11-29T07:00:22+09:00"}
+{"id": "71c7aad5f1d4cec4", "title_simhash": 5305529216307936299, "lang": "en", "source_id": "simon_willison", "first_seen": "2026-11-29T07:00:22+09:00"}
+{"id": "68cfb35a007a7c13", "title_simhash": 9511743167697077536, "lang": "en", "source_id": "simon_willison", "first_seen": "2026-11-29T07:00:22+09:00"}
+{"id": "a628d534a141df3f", "title_simhash": 19459455310718664, "lang": "en", "source_id": "simon_willison", "first_seen": "2026-11-29T07:00:22+09:00"}
