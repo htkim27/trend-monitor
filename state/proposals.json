@@ -334,5 +334,21 @@
     "days": [
       "2026-11-27"
     ]
+  },
+  "samsung-rx": {
+    "key": "samsung-rx",
+    "title": "Samsung RX Humanoid",
+    "domain": "hardware_sdk",
+    "days": [
+      "2026-11-30"
+    ]
+  },
+  "supermimic": {
+    "key": "supermimic",
+    "title": "SuperMimic / Fast Motion RL",
+    "domain": "hardware_sdk",
+    "days": [
+      "2026-11-30"
+    ]
   }
 }

@@ -4,7 +4,7 @@
     "title": "Robot-Use Harness",
     "domain": "harnesses",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-26T19:10:27+09:00",
     "status_ko": "VLM 추론과 VLA/WAM 저수준 제어를 결합하는 정책 하네스 대규모 분석(Toward Agentic Robotics)과 하네스-정책 재귀 공진화(RoboEvo²), Code-as-Policy 지속성 통제(RegHarness), 희소 6-DoF 키포즈 정책(SOLVE), 목표 이미지 기반 검증기(PROVE)가 대거 공개됐어요. 실행·검증·공진화·데이터 합성(DemoFoundry·Lab2Sim)까지 로봇 하네스 전 영역이 폭발적으로 성숙하고 있어요."
@@ -24,7 +24,7 @@
     "title": "Long-Horizon Manipulation",
     "domain": "harnesses",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-26T19:10:27+09:00",
     "status_ko": "내비게이션과 기민 모바일 조작을 피드백 루프로 공진화시키는 Nav4Manip과, 상태 변화 효과 중심으로 이산 스킬을 양자화하는 오프라인 RL 연구가 새로 추가됐어요. 장기 조작의 병목 해소와 이동-조작 경계 통합 연구가 이어지고 있어요."
@@ -44,7 +44,7 @@
     "title": "VLA/WAM as Sub-Policy Tool",
     "domain": "harnesses",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-26T19:10:27+09:00",
     "status_ko": "동결 VLA를 3D 물체 궤적 사전 지식으로 스티어링하는 Cairn, 실행 중 지시 블랙홀을 푸는 학습 없는 플러그인 Wormhole, 이종 시연 기반 인컨텍스트 실행 모델 Any2Act, 확산 정책 불확실성 시 동결 GPT가 개입하는 WISER-RL이 공개됐어요. 파인튜닝 전 센싱·지연 갭을 진단하는 트리아지 프레임워크까지 더해져 동결 하위 정책 제어 계층이 탄탄해지고 있어요."
@@ -54,7 +54,7 @@
     "title": "Robot Perception-as-Tools",
     "domain": "harnesses",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-26T19:10:27+09:00",
     "status_ko": "MLLM의 정량 운동학 이해를 측정하는 QK-Bench, 비디오에서 관절 로봇 3D 상태를 재귀 자가 개선 추정하는 에이전트 OVOK, 로봇 베이스 기하 앵커로 RGB 단독 시점 일반화를 달성한 ReGeoAnch가 공개됐어요. 로봇 하네스용 인지 도구(perception-as-tools)의 정량·시점 강건성 연구가 본격화되고 있어요."
@@ -74,7 +74,7 @@
     "title": "NVIDIA GR00T / Cosmos",
     "domain": "embodied_models",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-26T19:10:27+09:00",
     "status_ko": "NVIDIA 공식 개발자 블로그에서 긴 시퀀스 월드 파운데이션 모델 서빙 병목을 줄이는 RTX Blackwell용 NVFP4 어텐션 레지스터 재활용 최적화 기법이 공개됐어요. Cosmos 합성 데이터 워크플로에 이어 월드 모델 추론 인프라 최적화까지 보강되고 있어요."
@@ -84,7 +84,7 @@
     "title": "Physical Intelligence (π0)",
     "domain": "embodied_models",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-26T19:10:27+09:00",
     "status_ko": "고정된 π0.5 체크포인트에서 수집한 629건의 자연 실패 사례로 인간 개입 오프라인 VLA 사후학습 효과를 검증하는 FailPoint-X 벤치마크가 공개됐어요. 앞서 제기된 π0 연속 학습 OOD 강건성 붕괴 진단과 맞물려 안전한 사후학습 평가 기준이 정비되고 있어요."
@@ -106,8 +106,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-27T07:37:42+09:00",
-    "status_ko": "중국 샤오펑(XPENG)이 제8회 AI 데이에서 차량·휴머노이드 공통 '튜링 피지컬 AI(VLA 3.0)'와 1,500개 이상 촉각 감지점을 갖춘 휴머노이드 '아이언'을 공개했고, DeepMind는 'Genie 4' 실시간 월드 시뮬레이션 및 내장 에이전트 제작 비하인드 영상을 추가 공개했어요. 또한 SiMa.ai의 단일 칩 다중 피지컬 AI 실행 SW '팔레트 3.0'과 중국 '2026 피지컬 AI 보고서'의 생산성 지표 'Worken' 등 현장 배포·평가 논의도 본격화되고 있어요."
+    "last_update_at": "2026-11-30T07:02:31+09:00",
+    "status_ko": "중국 센스타임이 작업에 따라 VLA 동작 생성과 코드 제어를 선택하는 27B 모델 'SenseNova-RoboRSI-27B'를 공개했고, 앤트그룹 로비앤트는 로봇 공간 인식·자율주행 모델 'LingBot-Map 2.0'·'LingBot-Navi'를 오픈소스로 풀어냈어요. 일본 NTT도 '물리 제어 어댑터(Physics Control Adapter)'를 영상 생성 모델에 결합해 로봇 행동 결과를 사전 예측하는 월드모델 기술을 내놓았어요. 앞서 공개된 샤오펑 'VLA 3.0'과 DeepMind 'Genie 4' 흐름에 이어, VLA·코드 하이브리드와 물리 기반 월드모델·공간 메모리 모듈로 Embodied 모델 생태계가 세분화되고 있어요."
   },
   "naver-physical-ai": {
     "slug": "naver-physical-ai",
@@ -144,7 +144,7 @@
     "title": "Hugging Face LeRobot",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-26T19:10:27+09:00",
     "status_ko": "Cosmos-3 LoRA와 RoboHaMeR를 결합해 추가 텔레오퍼레이션 없이 340개 합성 조작 시연(32,340프레임)을 LeRobot v2.1 포맷으로 생성한 DataForgeVLA가 공개됐어요. 월드 모델 기반 합성 데이터를 LeRobot 표준으로 연결하는 파이프라인이 구체화되고 있어요."
@@ -204,7 +204,7 @@
     "title": "Gemini",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-26T07:05:42+09:00",
     "status_ko": "Google DeepMind가 'Gemini 4 Neon'을 공식 블로그로 발표했으며, Latent Space 요약 기준 Intelligence Index 61점을 기록하며 Opus·Sol 경쟁 모델로 자리 잡았어요. LiveBench 선두 및 코드 실행 시간 48.6% 단축 소식과 맞물려 고효율 추론 백본으로 주목받고 있어요."
@@ -224,7 +224,7 @@
     "title": "GPT",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-26T07:05:42+09:00",
     "status_ko": "OpenAI가 코딩·컴퓨터 사용(computer use) 성능과 비용 효율을 끌어올린 'GPT-6.2 Astra'와 'Sol'을 ChatGPT Work·Codex·API 전반에 공식 출시했어요. 프론티어 추론기 및 컴퓨터 사용 능력의 기준선이 한 단계 올라갔어요."
@@ -254,7 +254,7 @@
     "title": "Claude Code",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-26T19:10:27+09:00",
     "status_ko": "NAVER D2 세션에서 AI 생성 코드·테스트의 자기 보고 한계를 보완하는 돌연변이 테스팅·규칙 강제 훅·저자-검증자 분리 에이전트 팀 패턴이 공유됐어요. 코딩 에이전트 실전 검증 하네스 사례가 꾸준히 축적되고 있어요."
@@ -724,7 +724,7 @@
     "title": "Frontier Robot-Use",
     "domain": "harnesses",
     "origin": "keyword",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-26T07:05:42+09:00",
     "last_update_at": "2026-11-26T07:05:42+09:00",
     "status_ko": "Astra·Argon·Neon·Fable·Opus·Anthropic·OpenAI의 로봇 제어/하네스 활용"
