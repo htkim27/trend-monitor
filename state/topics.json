@@ -4,10 +4,10 @@
     "title": "Robot-Use Harness",
     "domain": "harnesses",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-26T19:10:27+09:00",
-    "status_ko": "VLM 추론과 VLA/WAM 저수준 제어를 결합하는 정책 하네스 대규모 분석(Toward Agentic Robotics)과 하네스-정책 재귀 공진화(RoboEvo²), Code-as-Policy 지속성 통제(RegHarness), 희소 6-DoF 키포즈 정책(SOLVE), 목표 이미지 기반 검증기(PROVE)가 대거 공개됐어요. 실행·검증·공진화·데이터 합성(DemoFoundry·Lab2Sim)까지 로봇 하네스 전 영역이 폭발적으로 성숙하고 있어요."
+    "last_update_at": "2026-12-01T07:05:53+09:00",
+    "status_ko": "LLM 에이전트가 공유 물리 법칙 라이브러리 위에서 Lean 4 액션 패밀리로 검증 가능한 행동 집합을 먼저 작성하는 LEAP과, 적대적·협력적 2인 게임으로 코드 정책의 씬·태스크 일반화를 끌어올리는 RALLY가 공개됐어요. 형식 검증(verifiable control)과 적대적 플레이 기반 정책 고도화로 프론티어 모델 로봇 하네스의 신뢰성 연구가 빠르게 심화되고 있어요."
   },
   "roboprobe": {
     "slug": "roboprobe",
@@ -16,18 +16,18 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-27T07:37:42+09:00",
-    "status_ko": "자동 생성 시뮬레이션 환경의 물리 안정성과 채점 프로그램 충실도 간극을 해소하는 태스크 주도형 시뮬레이션 생성·평가 플랫폼 'EmbodiedStudio'가 공개됐어요. 최근 발표된 Real2SimLab·RoboARC·DTU-Bench와 함께 로봇 하네스 검증용 시뮬레이션 생성 및 벤치마크 인프라가 빠르게 고도화되고 있어요."
+    "last_update_at": "2026-12-01T07:05:53+09:00",
+    "status_ko": "단일 MCP 인터페이스 위에서 40개 숨겨진 함정 태스크로 에이전트-하네스의 실패 복구 능력을 측정하는 LEAF, 다회차 교차 태스크 의존성을 평가하는 RoboMite, VLA 실행을 5개 물리 상호작용 단계로 실패 귀인하는 PACE-Bench가 대거 공개됐어요. 여기에 서로 다른 벤치마크의 VLA·WAM·LLM 에이전트를 단일 Elo 스케일로 비교하는 메타분석까지 더해져 로봇 하네스 평가 체계가 한층 정교해졌어요."
   },
   "long-horizon-manip": {
     "slug": "long-horizon-manip",
     "title": "Long-Horizon Manipulation",
     "domain": "harnesses",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-26T19:10:27+09:00",
-    "status_ko": "내비게이션과 기민 모바일 조작을 피드백 루프로 공진화시키는 Nav4Manip과, 상태 변화 효과 중심으로 이산 스킬을 양자화하는 오프라인 RL 연구가 새로 추가됐어요. 장기 조작의 병목 해소와 이동-조작 경계 통합 연구가 이어지고 있어요."
+    "last_update_at": "2026-12-01T07:05:53+09:00",
+    "status_ko": "액션 청킹 정책의 실패가 균일한 시간 오차가 아니라 물리 접촉 경계와 의사결정 분기점에서 집중된다는 경계 취약성(Boundary Fragility) 분석과, 장기 VLA의 단계 완료·전환 검증(When to switch) 병목을 다룬 연구가 발표됐어요. 개별 스킬 LoRA를 가중치 공간에서 동적 조합하는 SPELL까지 더해져 장기 조작의 분기 제어와 스킬 합성 기법이 정교해지고 있어요."
   },
   "robot-memory": {
     "slug": "robot-memory",
@@ -36,28 +36,28 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-27T07:37:42+09:00",
-    "status_ko": "이산 스킬 어휘 정책에서 학습된 정책 뒤에 시연 모션 라이브러리를 배치해 폐루프 실패를 어휘·선택·실행으로 분해 진단하는 'MPQ(Movement Prototype Quantization)'가 공개됐어요. 최근 SEEK·Skeptic·CHASE 등 자가 진화 메모리·스킬 하네스 연구에 이어 스킬 라이브러리 계층의 실패 귀속과 제어 안정성 분석까지 정교해지고 있어요."
+    "last_update_at": "2026-12-01T07:05:53+09:00",
+    "status_ko": "사전학습 VLA에 병렬 시각·행동 스트림 기반 테스트타임 학습(TTT) 메모리 뱅크를 플러그인하는 Mem-TTT와, 동결 비디오 VAE로 윈도우 변화를 단일 모션 토큰으로 압축하는 MotionMEM이 발표됐어요. WAM 장기 조작을 위한 내생·외생 메모리 구조와 스킬 증분 장기 그라운딩(GROW)까지 더해져 에피소드 메모리 아키텍처가 다양하게 분화하고 있어요."
   },
   "vla-as-tool": {
     "slug": "vla-as-tool",
     "title": "VLA/WAM as Sub-Policy Tool",
     "domain": "harnesses",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-26T19:10:27+09:00",
-    "status_ko": "동결 VLA를 3D 물체 궤적 사전 지식으로 스티어링하는 Cairn, 실행 중 지시 블랙홀을 푸는 학습 없는 플러그인 Wormhole, 이종 시연 기반 인컨텍스트 실행 모델 Any2Act, 확산 정책 불확실성 시 동결 GPT가 개입하는 WISER-RL이 공개됐어요. 파인튜닝 전 센싱·지연 갭을 진단하는 트리아지 프레임워크까지 더해져 동결 하위 정책 제어 계층이 탄탄해지고 있어요."
+    "last_update_at": "2026-12-01T07:05:53+09:00",
+    "status_ko": "비동기 월드-액션 모델(WAM) 추론의 개루프 오차 누적을 최신 환경 피드백 기반 투기적 행동 검증으로 막는 SAVE-WAM과, Jetson Orin Nano HTTP 서빙 환경에서 SmolVLA 추론 최적화의 폐루프 전이를 실측한 분석이 공개됐어요. 동결 행동 파운데이션 모델(SONIC)을 지형 인식 잔차로 적응시키는 Perceptive SONIC까지 더해져 하위 정책의 비동기·저지연·잔차 제어 연구가 깊어지고 있어요."
   },
   "perception-tools": {
     "slug": "perception-tools",
     "title": "Robot Perception-as-Tools",
     "domain": "harnesses",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-26T19:10:27+09:00",
-    "status_ko": "MLLM의 정량 운동학 이해를 측정하는 QK-Bench, 비디오에서 관절 로봇 3D 상태를 재귀 자가 개선 추정하는 에이전트 OVOK, 로봇 베이스 기하 앵커로 RGB 단독 시점 일반화를 달성한 ReGeoAnch가 공개됐어요. 로봇 하네스용 인지 도구(perception-as-tools)의 정량·시점 강건성 연구가 본격화되고 있어요."
+    "last_update_at": "2026-12-01T07:05:53+09:00",
+    "status_ko": "UniDepthV2와 VGGT를 학습 없이 결합해 단안 3DGS SLAM의 미터 깊이를 추정하는 S3-SLAM과, 대형 3D 비전 파운데이션 모델 VGGT 특징을 실시간 조작용 경량 기하 토크나이저로 증류하는 GeoAlign이 발표됐어요. 별도 3D 센서나 대규모 재학습 없이 비전 파운데이션 모델의 3D 기하 표현을 로봇 하네스 지각 파이프라인에 녹여내는 연구가 활발해요."
   },
   "gemini-robotics": {
     "slug": "gemini-robotics",
@@ -106,8 +106,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-30T07:02:31+09:00",
-    "status_ko": "중국 센스타임이 작업에 따라 VLA 동작 생성과 코드 제어를 선택하는 27B 모델 'SenseNova-RoboRSI-27B'를 공개했고, 앤트그룹 로비앤트는 로봇 공간 인식·자율주행 모델 'LingBot-Map 2.0'·'LingBot-Navi'를 오픈소스로 풀어냈어요. 일본 NTT도 '물리 제어 어댑터(Physics Control Adapter)'를 영상 생성 모델에 결합해 로봇 행동 결과를 사전 예측하는 월드모델 기술을 내놓았어요. 앞서 공개된 샤오펑 'VLA 3.0'과 DeepMind 'Genie 4' 흐름에 이어, VLA·코드 하이브리드와 물리 기반 월드모델·공간 메모리 모듈로 Embodied 모델 생태계가 세분화되고 있어요."
+    "last_update_at": "2026-12-01T07:05:53+09:00",
+    "status_ko": "2.4B 경량 단순 구조로 범용 조작 성능을 노린 CogACT2, VLA 온라인 RL 시 단일 레이어 업데이트만으로 충분함을 보인 연구, 3D 객체 포즈 폐루프 정량 지시 Metric-VLA, 힘·토크 무시 현상을 푼 FiLM 조건화 등 핵심 VLA 개선 연구가 대거 쏟아졌어요. 이와 함께 분산 UMI 무로봇 사후학습 SteerUMI, 비디오 월드모델 물리 정렬 GroundedDream, 6-DoF 파지 평가 사전학습 AAPT까지 사전학습·사후학습·물리 정렬 전 축이 빠르게 발전하고 있어요."
   },
   "naver-physical-ai": {
     "slug": "naver-physical-ai",
@@ -124,7 +124,7 @@
     "title": "Unitree Robotics",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-28T07:02:05+09:00",
     "status_ko": "Unitree가 공식 유튜브를 통해 최대 동기화율 99.8%, 최소 종단간 지연 80ms의 실시간 전신 텔레오퍼레이션 시스템 'Embodied Avatar V3.0 Guardian'을 공개했어요. 최근 공개된 카메라 보정 도구 uni_calib와 기존 teleimager·xr_teleoperate·unitree_sdk2·unitree_robotskills에 더해 저지연 원격 제어 및 학습 데이터 수집 스택이 한층 보강되고 있어요."
@@ -156,8 +156,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-27T07:37:42+09:00",
-    "status_ko": "중국 AgiBot(지위안)이 미국 로봇 유통업체 로보스토어(RoboStore)와 공식 유통 계약을 체결하며 휴머노이드·4족·로봇손 제품군의 북미 연구·개발 시장 진출을 본격화했어요. 최근 공개된 OmniPicker 3·OmniHand Pro 2025 디스크립션 저장소 및 genie_sim과 맞물려 하드웨어·소프트웨어 생태계 공급망이 빠르게 넓어지고 있어요."
+    "last_update_at": "2026-12-01T07:05:53+09:00",
+    "status_ko": "AgiBot(智元)이 공식 GitHub에 A3/A3U 로봇용 MuJoCo 4.0 시뮬레이터(aimrt_mujoco_sim_a3)와 공식 로봇 모델 파일(A3-A3U-robot-model) 리포지토리를 연이어 공개했어요. 최근 북미 로보스토어 유통 계약 및 OmniPicker·OmniHand 에셋 공개에 이어 신규 휴머노이드 라인업의 시뮬레이션·모델 오픈소스 생태계를 빠르게 확장하고 있어요."
   },
   "galaxea": {
     "slug": "galaxea",
@@ -174,7 +174,7 @@
     "title": "LimX Dynamics",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-27T21:17:31+09:00",
     "status_ko": "중국 LimX Dynamics가 TRON2A·TRON2·TRON1 라인업의 오픈소스 스택 6종(Isaac Lab+PPO RL 학습 'tron2_rl_lab', WebSocket SDK·MuJoCo 양팔 컨트롤러 'tron2_manipulation_controller', ROS 2 자율주행 'tron2-navigation-ros2'·PCT 플래너, D405 비주얼 파지 'tron2_visual_grasp', TRON1 암 ONNX RL 배포 'tron1-rl-deploy-arm')을 한꺼번에 공개했어요. 기존 Luna·Oli 시뮬레이션 에셋에 이어 학습·제어·내비게이션·실로봇 배포까지 전 계층 오픈소스 툴체인을 빠르게 확장하고 있어요."
@@ -184,7 +184,7 @@
     "title": "Booster Robotics",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-27T07:37:42+09:00",
     "status_ko": "중국 Booster Robotics가 공식 GitHub의 Python 기반 3대3 시뮬레이션 프레임워크 sim-3v3-simple-framework(★18)를 업데이트했어요. 최근 공개된 Booster T2 전신 텔레오퍼레이션 저장소 booster_teleop과 함께 다중 휴머노이드 시뮬레이션·실물 제어 오픈소스 스택을 확장하고 있어요."
@@ -196,8 +196,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-27T07:37:42+09:00",
-    "status_ko": "NVIDIA Isaac Sim 공식 GitHub에서 시뮬레이션 데이터 자동화 저장소 isaac-sim/AutoData(★19)와 공식 문서 연계 튜토리얼 저장소 IsaacLabTutorial(★84)이 함께 업데이트됐어요. 최근 FabricBench·IsaacLab·IsaacLab-Arena·Newton 연계 워크플로에 이어 합성 데이터 생성과 입문 툴체인까지 지속적으로 강화되고 있어요."
+    "last_update_at": "2026-12-01T07:05:53+09:00",
+    "status_ko": "실제 주택 평면도에서 장기 로코-매니퓰레이션 씬과 궤적을 자동 생성하는 RoboHome, 웨트랩 실험용 500개 과학 기기 시뮬레이션 라이브러리 SciGenesis가 공개됐어요. 웹 1인칭 인간 영상을 정제하는 ZEGO 데이터셋과 인간 1인칭 영상을 로봇 헤드·손목 다중 시점 시연으로 변환하는 EgoMirror까지 더해져 시뮬레이션·합성 데이터 인프라가 다변화되고 있어요."
   },
   "gemini": {
     "slug": "gemini",
@@ -264,7 +264,7 @@
     "title": "OpenAI Codex / Agents",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-11-27T07:37:42+09:00",
     "status_ko": "OpenAI가 macOS·Linux·Windows 전반에서 파일시스템·네트워크 제한을 강제하며 로컬 명령을 실행하는 'Codex 샌드박스' 내부 격리 구조를 공개했어요. 앞서 공개한 코딩 에이전트 연구 가속 실측 보고서('The jagged frontier')에 이어 실행 안전 경계 설계까지 1차 문서로 투명하게 공유하고 있어요."
@@ -286,8 +286,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-27T07:37:42+09:00",
-    "status_ko": "Hugging Face가 특정 에이전트 하네스에 모델을 맞춰 성능과 비용을 함께 개선하는 'Harness Adapters'와 멀티 에이전트 구축·학습·평가 가이드('Swarms, Flocks, Gangs'), 에이전트 평가 유지관리 가이드를 연이어 공개했어요. 기존 Ai2의 pier·NAVER D2의 OmniEvaluator와 맞물려 에이전트 하네스 어댑테이션과 체계적 평가 도구가 빠르게 성숙하고 있어요."
+    "last_update_at": "2026-12-01T07:05:53+09:00",
+    "status_ko": "NVIDIA가 공식 개발자 블로그를 통해 NeMo Gym과 NeMo RL로 Nemotron 3.5 Super VL을 브라우저 컴퓨터 유즈 에이전트에 사후학습하고 행동 변화를 계측하는 가이드를 공개했어요. 한편 로봇 분야에서도 단일 MCP 인터페이스 위에서 에이전트와 로봇 하네스를 교체 평가하는 LEAF 벤치마크가 등장하며 MCP 기반 도구 제어 표준이 확장되고 있어요."
   },
   "lab:google_deepmind": {
     "slug": "lab:google_deepmind",
@@ -554,7 +554,7 @@
     "title": "Ai2 Robotics (MolmoAct / RoboTrack)",
     "domain": "embodied_models",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-26T00:22:27+09:00",
     "last_update_at": "2026-11-28T07:02:05+09:00",
     "status_ko": "Allen Institute for AI(Ai2)가 어떤 VLA 모델이든 다양한 로봇 시뮬레이션 벤치마크에서 평가할 수 있는 통합 프레임워크 'allenai/vla-evaluation-harness'(★685)를 공식 GitHub에 공개했어요. 앞서 선보인 실제 로봇 조작 포인트 추적기 'RoboTrack'과 오픈 로봇 학습 생태계 'molmospaces'(★533)에 이어 시뮬레이션 기반 VLA 평가 표준 하네스까지 생태계를 넓히고 있어요."

@@ -350,5 +350,21 @@
     "days": [
       "2026-11-30"
     ]
+  },
+  "ubtech-walker": {
+    "key": "ubtech-walker",
+    "title": "UBTECH Walker",
+    "domain": "hardware_sdk",
+    "days": [
+      "2026-12-01"
+    ]
+  },
+  "angel-robotics-phorce": {
+    "key": "angel-robotics-phorce",
+    "title": "Angel Robotics phorce",
+    "domain": "hardware_sdk",
+    "days": [
+      "2026-12-01"
+    ]
   }
 }
