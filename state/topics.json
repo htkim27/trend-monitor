@@ -6,8 +6,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-01T07:05:53+09:00",
-    "status_ko": "LLM 에이전트가 공유 물리 법칙 라이브러리 위에서 Lean 4 액션 패밀리로 검증 가능한 행동 집합을 먼저 작성하는 LEAP과, 적대적·협력적 2인 게임으로 코드 정책의 씬·태스크 일반화를 끌어올리는 RALLY가 공개됐어요. 형식 검증(verifiable control)과 적대적 플레이 기반 정책 고도화로 프론티어 모델 로봇 하네스의 신뢰성 연구가 빠르게 심화되고 있어요."
+    "last_update_at": "2026-12-02T07:06:12+09:00",
+    "status_ko": "시연 사전정보와 촉각 감독으로 에이전틱 Code-as-Policy를 실세계 접촉 조작에 접지한 CaTS와, 컴파일 단계에서 모바일 로봇 조립·제어기·의존성을 통합 검증하는 MobileCopilot(MobileDSL)이 발표됐어요. Lean 4 형식 검증(LEAP)과 2인 게임 코드 정책 고도화(RALLY)에 이어 실세계 접촉 접지와 컴파일러 기반 설계로 로봇 하네스 아키텍처가 확장되고 있어요."
   },
   "roboprobe": {
     "slug": "roboprobe",
@@ -16,8 +16,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-01T07:05:53+09:00",
-    "status_ko": "단일 MCP 인터페이스 위에서 40개 숨겨진 함정 태스크로 에이전트-하네스의 실패 복구 능력을 측정하는 LEAF, 다회차 교차 태스크 의존성을 평가하는 RoboMite, VLA 실행을 5개 물리 상호작용 단계로 실패 귀인하는 PACE-Bench가 대거 공개됐어요. 여기에 서로 다른 벤치마크의 VLA·WAM·LLM 에이전트를 단일 Elo 스케일로 비교하는 메타분석까지 더해져 로봇 하네스 평가 체계가 한층 정교해졌어요."
+    "last_update_at": "2026-12-02T07:06:12+09:00",
+    "status_ko": "표준 조작 벤치마크 성공률이 초기 상태·지시문·실행 행동 수에 따라 모델별로 크게 출렁임을 보인 통제 진단 연구와, 태스크 성공과 물리 안전을 4개 범주로 분리 평가하는 가정용 안전 벤치마크 SafeCasa가 공개됐어요. 최근 LEAF·RoboMite·PACE-Bench·Elo 메타분석에 이어 평가 조건 통제와 물리 안전 검증까지 로봇 하네스 평가 체계가 한층 정교해졌어요."
   },
   "long-horizon-manip": {
     "slug": "long-horizon-manip",
@@ -26,8 +26,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-01T07:05:53+09:00",
-    "status_ko": "액션 청킹 정책의 실패가 균일한 시간 오차가 아니라 물리 접촉 경계와 의사결정 분기점에서 집중된다는 경계 취약성(Boundary Fragility) 분석과, 장기 VLA의 단계 완료·전환 검증(When to switch) 병목을 다룬 연구가 발표됐어요. 개별 스킬 LoRA를 가중치 공간에서 동적 조합하는 SPELL까지 더해져 장기 조작의 분기 제어와 스킬 합성 기법이 정교해지고 있어요."
+    "last_update_at": "2026-12-02T07:06:12+09:00",
+    "status_ko": "실패·정체 롤아웃의 진척도 환각을 막는 인컨텍스트 참조 앵커링 진척도 모델 Yuheng과, 인간 개입 궤적의 실패-복구 반전 신호로 프레임별 상대 진척도를 학습하는 ProgressFlip이 공개됐어요. 여기에 지연 확정 신념 기반 복구형 VLN(BeliefNav)과 학습 동역학 재계획 빈도 분석까지 더해져 장기 실행 모니터링과 단계 전환 검증 연구가 심화되고 있어요."
   },
   "robot-memory": {
     "slug": "robot-memory",
@@ -36,8 +36,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-01T07:05:53+09:00",
-    "status_ko": "사전학습 VLA에 병렬 시각·행동 스트림 기반 테스트타임 학습(TTT) 메모리 뱅크를 플러그인하는 Mem-TTT와, 동결 비디오 VAE로 윈도우 변화를 단일 모션 토큰으로 압축하는 MotionMEM이 발표됐어요. WAM 장기 조작을 위한 내생·외생 메모리 구조와 스킬 증분 장기 그라운딩(GROW)까지 더해져 에피소드 메모리 아키텍처가 다양하게 분화하고 있어요."
+    "last_update_at": "2026-12-02T07:06:12+09:00",
+    "status_ko": "호출 간 짧은 이벤트 누락과 명령·결과 혼동 기록을 해결하는 에이전틱 VLA용 고속 검증 메모리 ReflexMem과, LLM 전략 수정 로봇 학습에서 리포트 공유·전략 재사용의 득실을 8가지 조합으로 실증한 연구가 공개됐어요. Mem-TTT·MotionMEM에 이어 메모리 기록의 사실 검증과 교차 로봇 경험 공유의 한계 조건까지 논의가 깊어지고 있어요."
   },
   "vla-as-tool": {
     "slug": "vla-as-tool",
@@ -46,8 +46,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-01T07:05:53+09:00",
-    "status_ko": "비동기 월드-액션 모델(WAM) 추론의 개루프 오차 누적을 최신 환경 피드백 기반 투기적 행동 검증으로 막는 SAVE-WAM과, Jetson Orin Nano HTTP 서빙 환경에서 SmolVLA 추론 최적화의 폐루프 전이를 실측한 분석이 공개됐어요. 동결 행동 파운데이션 모델(SONIC)을 지형 인식 잔차로 적응시키는 Perceptive SONIC까지 더해져 하위 정책의 비동기·저지연·잔차 제어 연구가 깊어지고 있어요."
+    "last_update_at": "2026-12-02T07:06:12+09:00",
+    "status_ko": "월드모델 계획 출력에 저수준 제어기 실시간 상태 기반 하드 물리 제약을 부과하는 CAP, 상위 에이전틱 모델의 거친 의도를 정밀 손가락 동작으로 번역하는 Dex-S0, 동결 정책 위 공유 액션 편집기의 교차 태스크 일반화(LIBERO-130 23.3%→50.0~57.6%), 비동기 실시간 청킹에 경량 촉각 반사 루프를 결합한 RT²C가 대거 공개됐어요. 동결 VLA·월드모델을 하위 정책 도구로 쓰면서 안전 제약·촉각 보정·정밀 제어를 덧붙이는 계층형 하네스 패턴이 뚜렷해지고 있어요."
   },
   "perception-tools": {
     "slug": "perception-tools",
@@ -56,8 +56,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-01T07:05:53+09:00",
-    "status_ko": "UniDepthV2와 VGGT를 학습 없이 결합해 단안 3DGS SLAM의 미터 깊이를 추정하는 S3-SLAM과, 대형 3D 비전 파운데이션 모델 VGGT 특징을 실시간 조작용 경량 기하 토크나이저로 증류하는 GeoAlign이 발표됐어요. 별도 3D 센서나 대규모 재학습 없이 비전 파운데이션 모델의 3D 기하 표현을 로봇 하네스 지각 파이프라인에 녹여내는 연구가 활발해요."
+    "last_update_at": "2026-12-02T07:06:12+09:00",
+    "status_ko": "조작 전·중·후 100개 실세계 RGB-D 장면과 6개 지각 태스크 공통 정답으로 상용 지각 모델의 단계 강건성을 진단하는 Robot Perception X 벤치마크가 공개됐어요. 덱스터러스 조작에서 행동 유도 시각 영역을 선별하는 Focus4Dex와 기존 S3-SLAM·GeoAlign까지 더해져 로봇 하네스의 Perception-as-Tools 검증과 정밀화가 속도를 내고 있어요."
   },
   "gemini-robotics": {
     "slug": "gemini-robotics",
@@ -106,8 +106,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-01T07:05:53+09:00",
-    "status_ko": "2.4B 경량 단순 구조로 범용 조작 성능을 노린 CogACT2, VLA 온라인 RL 시 단일 레이어 업데이트만으로 충분함을 보인 연구, 3D 객체 포즈 폐루프 정량 지시 Metric-VLA, 힘·토크 무시 현상을 푼 FiLM 조건화 등 핵심 VLA 개선 연구가 대거 쏟아졌어요. 이와 함께 분산 UMI 무로봇 사후학습 SteerUMI, 비디오 월드모델 물리 정렬 GroundedDream, 6-DoF 파지 평가 사전학습 AAPT까지 사전학습·사후학습·물리 정렬 전 축이 빠르게 발전하고 있어요."
+    "last_update_at": "2026-12-02T07:06:12+09:00",
+    "status_ko": "픽셀 정렬 포인트 맵을 시각 토큰에 융합해 조작 추론 전 과정을 3D에 접지한 7B 모델 Robo3D-VLM과, 동결 특징 잠재 월드모델의 앙상블 불일치 불확실성 추정 한계 분석, VLA의 모바일 내비게이션 일반화 통합 벤치마크가 공개됐어요. 이와 함께 ExecHMR·FMP·변형체 미분가능 물리 등 3D 접지·신뢰도 진단·범용화 검증으로 VLA·월드모델 연구가 다각화되고 있어요."
   },
   "naver-physical-ai": {
     "slug": "naver-physical-ai",
@@ -124,10 +124,10 @@
     "title": "Unitree Robotics",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-28T07:02:05+09:00",
-    "status_ko": "Unitree가 공식 유튜브를 통해 최대 동기화율 99.8%, 최소 종단간 지연 80ms의 실시간 전신 텔레오퍼레이션 시스템 'Embodied Avatar V3.0 Guardian'을 공개했어요. 최근 공개된 카메라 보정 도구 uni_calib와 기존 teleimager·xr_teleoperate·unitree_sdk2·unitree_robotskills에 더해 저지연 원격 제어 및 학습 데이터 수집 스택이 한층 보강되고 있어요."
+    "last_update_at": "2026-12-02T07:06:12+09:00",
+    "status_ko": "인간-물체-인간 모션 캡처를 상호작용 보존 리타게팅과 Isaac Sim PPO로 연결해 29자유도 Unitree G1 두 대가 물체를 공동 운반하는 엔드투엔드 전신 제어 파이프라인이 발표됐어요. Unitree 공식 저지연 텔레오퍼레이션 스택(Embodied Avatar V3.0 Guardian)과 함께 G1 기반 다중 휴머노이드 협동 조작 연구 생태계가 넓어지고 있어요."
   },
   "yam-i2rt": {
     "slug": "yam-i2rt",
@@ -174,10 +174,10 @@
     "title": "LimX Dynamics",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-27T21:17:31+09:00",
-    "status_ko": "중국 LimX Dynamics가 TRON2A·TRON2·TRON1 라인업의 오픈소스 스택 6종(Isaac Lab+PPO RL 학습 'tron2_rl_lab', WebSocket SDK·MuJoCo 양팔 컨트롤러 'tron2_manipulation_controller', ROS 2 자율주행 'tron2-navigation-ros2'·PCT 플래너, D405 비주얼 파지 'tron2_visual_grasp', TRON1 암 ONNX RL 배포 'tron1-rl-deploy-arm')을 한꺼번에 공개했어요. 기존 Luna·Oli 시뮬레이션 에셋에 이어 학습·제어·내비게이션·실로봇 배포까지 전 계층 오픈소스 툴체인을 빠르게 확장하고 있어요."
+    "last_update_at": "2026-12-02T07:06:12+09:00",
+    "status_ko": "LimX Dynamics가 TRON2 매니퓰레이션용 OpenPI(π0.5) 배포 포크(tron2_openpi)와 이족(SF)·휠-풋(WF) 통합 ONNX 추론 기반 ROS Noetic RL 배포 워크스페이스(tron2_rl_deploy_ros)를 공식 GitHub에 추가 공개했어요. 앞서 공개한 RL 학습·양팔 제어·내비게이션 6종 스택에 이어 π0.5 VLA 서빙과 실기 배포까지 전 계층 오픈소스 툴체인을 빠르게 완성해 가고 있어요."
   },
   "booster": {
     "slug": "booster",
@@ -196,18 +196,18 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-01T07:05:53+09:00",
-    "status_ko": "실제 주택 평면도에서 장기 로코-매니퓰레이션 씬과 궤적을 자동 생성하는 RoboHome, 웨트랩 실험용 500개 과학 기기 시뮬레이션 라이브러리 SciGenesis가 공개됐어요. 웹 1인칭 인간 영상을 정제하는 ZEGO 데이터셋과 인간 1인칭 영상을 로봇 헤드·손목 다중 시점 시연으로 변환하는 EgoMirror까지 더해져 시뮬레이션·합성 데이터 인프라가 다변화되고 있어요."
+    "last_update_at": "2026-12-02T07:06:12+09:00",
+    "status_ko": "4개 물리 엔진의 접촉 동역학을 SO(3)-등변 신경망과 연속 엔진 잠재 공간으로 통합한 고속 신경 시뮬레이터 PaletteSim이 발표됐어요. MuJoCo 이미지 쌍으로 FLUX.2 LoRA를 학습해 테스트 시 URDF·시뮬레이터 없이 제3자 시점 로봇을 렌더링하는 적응형 시뮬레이션 연구도 더해져 물리·시각 시뮬레이션 인프라가 빠르게 진화하고 있어요."
   },
   "gemini": {
     "slug": "gemini",
     "title": "Gemini",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-26T07:05:42+09:00",
-    "status_ko": "Google DeepMind가 'Gemini 4 Neon'을 공식 블로그로 발표했으며, Latent Space 요약 기준 Intelligence Index 61점을 기록하며 Opus·Sol 경쟁 모델로 자리 잡았어요. LiveBench 선두 및 코드 실행 시간 48.6% 단축 소식과 맞물려 고효율 추론 백본으로 주목받고 있어요."
+    "last_update_at": "2026-12-02T07:06:12+09:00",
+    "status_ko": "Google DeepMind의 Gemini 4 Neon 발표 이후, 최근 AI Engineer CODE 대담을 통해 Gemini 4가 실제 소프트웨어 엔지니어링 작업을 수행하도록 사후학습(post-training)되는 방향이 공유됐어요. 고효율 추론과 엔지니어링 실행 역량을 갖춘 프론티어 백본으로 활용 폭이 넓어지고 있어요."
   },
   "claude": {
     "slug": "claude",
@@ -286,8 +286,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-01T07:05:53+09:00",
-    "status_ko": "NVIDIA가 공식 개발자 블로그를 통해 NeMo Gym과 NeMo RL로 Nemotron 3.5 Super VL을 브라우저 컴퓨터 유즈 에이전트에 사후학습하고 행동 변화를 계측하는 가이드를 공개했어요. 한편 로봇 분야에서도 단일 MCP 인터페이스 위에서 에이전트와 로봇 하네스를 교체 평가하는 LEAF 벤치마크가 등장하며 MCP 기반 도구 제어 표준이 확장되고 있어요."
+    "last_update_at": "2026-12-02T07:06:12+09:00",
+    "status_ko": "IBM 리서치가 VAKRA 경험을 반영한 설정 기반 에이전트 하네스 엔지니어링(CUGA) 교훈을 공개하며 모델 성능 못지않은 하네스 구성의 중요성을 강조했어요. NVIDIA의 Nemotron 컴퓨터 유즈 사후학습 가이드와 로봇 분야 MCP 실패 복구 벤치마크 LEAF 등과 맞물려 에이전트 하네스·프로토콜 설계 논의가 활발해요."
   },
   "lab:google_deepmind": {
     "slug": "lab:google_deepmind",
