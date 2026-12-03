@@ -21,265 +21,199 @@
     "key": "robotrack",
     "title": "RoboTrack",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "isaaclab-arena": {
     "key": "isaaclab-arena",
     "title": "IsaacLab-Arena",
     "domain": "hardware_sdk",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "pan-2": {
     "key": "pan-2",
     "title": "PAN 2 World Model",
     "domain": "embodied_models",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "harness-adapters": {
     "key": "harness-adapters",
     "title": "Harness Adapters (HF)",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "skill-distill": {
     "key": "skill-distill",
     "title": "skill-distill",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "anthropic-siren": {
     "key": "anthropic-siren",
     "title": "Anthropic Siren",
     "domain": "ai_frontier",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "shellbench": {
     "key": "shellbench",
     "title": "ShellBench",
     "domain": "ai_frontier",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "claude-ship": {
     "key": "claude-ship",
     "title": "Claude Ship",
     "domain": "ai_frontier",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "glm-5-4": {
     "key": "glm-5-4",
     "title": "GLM-5.4 (Z.ai)",
     "domain": "ai_frontier",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "roboharness-rl": {
     "key": "roboharness-rl",
     "title": "RoboHarness-RL",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "pyrua-dex": {
     "key": "pyrua-dex",
     "title": "PyRUA-Dex",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "margin-agent": {
     "key": "margin-agent",
     "title": "MARGIN",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "acap": {
     "key": "acap",
     "title": "ACAP (Async Coding Agents)",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "embodisafety": {
     "key": "embodisafety",
     "title": "EmbodiSafety",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "genie-4": {
     "key": "genie-4",
     "title": "Google DeepMind Genie 4",
     "domain": "embodied_models",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "roboarc": {
     "key": "roboarc",
     "title": "RoboARC",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "dtu-bench": {
     "key": "dtu-bench",
     "title": "DTU-Bench",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "real2simlab": {
     "key": "real2simlab",
     "title": "Real2SimLab",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "skeptic": {
     "key": "skeptic",
     "title": "Skeptic",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "seek-robot": {
     "key": "seek-robot",
     "title": "SEEK",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "chase-harness": {
     "key": "chase-harness",
     "title": "CHASE",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "regharness": {
     "key": "regharness",
     "title": "RegHarness",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "agentic-robotics-harness-study": {
     "key": "agentic-robotics-harness-study",
     "title": "Agentic Robotics Harness Study",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "roboevo2": {
     "key": "roboevo2",
     "title": "RoboEvo2",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "solve-keyposes": {
     "key": "solve-keyposes",
     "title": "SOLVE",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "prove-eval": {
     "key": "prove-eval",
     "title": "PROVE",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "demofoundry": {
     "key": "demofoundry",
     "title": "DemoFoundry",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "cairn-vla": {
     "key": "cairn-vla",
     "title": "Cairn",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "holobrain-0-5": {
     "key": "holobrain-0-5",
     "title": "HoloBrain-0.5",
     "domain": "embodied_models",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "m2-wam": {
     "key": "m2-wam",
     "title": "M2-WAM",
     "domain": "embodied_models",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "worldreforge": {
     "key": "worldreforge",
     "title": "WorldReforge",
     "domain": "embodied_models",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "any2act": {
     "key": "any2act",
     "title": "Any2Act",
     "domain": "harnesses",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "fabricbench": {
     "key": "fabricbench",
     "title": "FabricBench",
     "domain": "hardware_sdk",
-    "days": [
-      "2026-11-26"
-    ]
+    "days": []
   },
   "embodied-studio": {
     "key": "embodied-studio",
