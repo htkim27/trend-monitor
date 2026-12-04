@@ -219,49 +219,37 @@
     "key": "embodied-studio",
     "title": "EmbodiedStudio",
     "domain": "harnesses",
-    "days": [
-      "2026-11-27"
-    ]
+    "days": []
   },
   "sima-palette": {
     "key": "sima-palette",
     "title": "SiMa.ai Palette",
     "domain": "hardware_sdk",
-    "days": [
-      "2026-11-27"
-    ]
+    "days": []
   },
   "glm-zhipu": {
     "key": "glm-zhipu",
     "title": "Z.ai GLM",
     "domain": "ai_frontier",
-    "days": [
-      "2026-11-27"
-    ]
+    "days": []
   },
   "xpeng-iron": {
     "key": "xpeng-iron",
     "title": "XPENG IRON / VLA 3.0",
     "domain": "embodied_models",
-    "days": [
-      "2026-11-27"
-    ]
+    "days": []
   },
   "casbot": {
     "key": "casbot",
     "title": "CASBOT (中科慧灵)",
     "domain": "hardware_sdk",
-    "days": [
-      "2026-11-27"
-    ]
+    "days": []
   },
   "hexagon-aeon": {
     "key": "hexagon-aeon",
     "title": "Hexagon Robotics (AEON)",
     "domain": "hardware_sdk",
-    "days": [
-      "2026-11-27"
-    ]
+    "days": []
   },
   "samsung-rx": {
     "key": "samsung-rx",
