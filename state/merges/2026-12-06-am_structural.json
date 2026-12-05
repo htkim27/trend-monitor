@@ -1,0 +1,257 @@
+{
+  "run_id": "2026-12-06-am",
+  "clusters": [
+    {
+      "cluster_id": "2026-12-06-am-001",
+      "topic": "unassigned",
+      "domain": "ai_frontier",
+      "lab": "bair",
+      "event_type": "benchmark",
+      "version": "FantasticML",
+      "occurred_at": "2026-12-05T18:00:00+09:00",
+      "items": [
+        {
+          "item_id": "44c0526242f46b2a",
+          "relevant": true,
+          "domain": "ai_frontier",
+          "entity_key": null,
+          "variant": null,
+          "lab": "bair",
+          "new_entity": null,
+          "event_type": "benchmark",
+          "version": "FantasticML",
+          "significance": 0.62,
+          "confidence": 0.88,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "UC Berkeley BAIR, 경험적 ML 연구 자동화 검증 벤치마크 'FantasticML' 공개",
+          "detail_ko": "UC Berkeley BAIR가 프론티어 LLM의 경험적 머신러닝 연구 자동화 역량을 신뢰성 있게 검증하기 위한 벤치마크 'FantasticML'을 공개했어요. 수학·이론 컴퓨터과학과 달리 경험적 ML에서는 신뢰할 수 있는 진전 검증 수단이 부족해 돌파구가 나오지 못했다는 문제의식에서 출발해, 활성 연구 최전선의 전문가 검증 태스크 48개로 벤치마크를 구성했어요. 검증 가능한 피드백 루프의 설계가 자율 에이전트 성능 상한을 좌우한다는 점에서 로봇 하네스의 실행 검증기 설계에도 참고할 만한 시사점을 줘요.",
+          "headline_en": "UC Berkeley BAIR releases FantasticML benchmark for verifying empirical ML research automation",
+          "detail_en": "UC Berkeley BAIR introduces FantasticML, an expert-verified benchmark of 48 tasks at the active frontier of empirical machine learning designed to provide trustworthy verification of LLM-driven AI research progress.",
+          "keywords_hit": [],
+          "rationale": "UC Berkeley BAIR의 프론티어 LLM 연구 자동화·검증 벤치마크 공식 공개. ai_frontier 도메인에 해당하나 모델/에이전트 SDK 메이저 릴리스는 아니므로 0.62로 기록.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "086165a4264f",
+          "occurred_at": "2026-12-04T13:16:07+09:00",
+          "headline_ko": "Latent Space, 팀 지식 베이스 연동 에이전트 'Grok Bot 1.0' 심층 대담"
+        },
+        {
+          "event_id": "2ef3c339e460",
+          "occurred_at": "2026-12-05T03:24:42+09:00",
+          "headline_ko": "Latent Space, AI 모델 리더보드 'Artificial Analysis v5' 개편 배경 대담"
+        },
+        {
+          "event_id": "a4123720fb6d",
+          "occurred_at": "2026-12-05T02:49:23+09:00",
+          "headline_ko": "NVIDIA, 오픈 모델 추론 처리량 2배 향상을 지원하는 'NIM Tuning' 소개"
+        },
+        {
+          "event_id": "ffe83352b8a4",
+          "occurred_at": "2026-12-03T22:19:14+09:00",
+          "headline_ko": "VR 모션 캡처·양손 3축 힘 센서 동기 시연 기반 힘 인식 휴머노이드 전신 제어 'Thor2'"
+        },
+        {
+          "event_id": "26abc460c538",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "목표·실행 수준 지시를 쌍으로 담은 33,365건 실물 휴머노이드 조작 데이터셋 'HuGEM'"
+        },
+        {
+          "event_id": "0e9bce3d04b6",
+          "occurred_at": "2026-12-03T14:01:31+09:00",
+          "headline_ko": "온디바이스 1B 미만 초경량 VLM 'VisionPsy2' 공개"
+        },
+        {
+          "event_id": "3253ba974358",
+          "occurred_at": "2026-12-03T14:00:00+09:00",
+          "headline_ko": "양손목 힘·토크 의미를 동결 제어기 잔차 보정으로 결합한 'SomaForce-Cross'"
+        },
+        {
+          "event_id": "eb504e55e8ef",
+          "occurred_at": "2026-12-03T14:00:00+09:00",
+          "headline_ko": "100개 테이블탑 덱스터러스 조작 벤치마크 및 자동 데이터 엔진 'DexUnison'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-06-am-002",
+      "topic": "unassigned",
+      "domain": "embodied_models",
+      "lab": "bair",
+      "event_type": "research",
+      "version": null,
+      "occurred_at": "2026-12-02T18:00:00+09:00",
+      "items": [
+        {
+          "item_id": "eab9090ccc5cd6fa",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": null,
+          "variant": null,
+          "lab": "bair",
+          "new_entity": null,
+          "event_type": "research",
+          "version": null,
+          "significance": 0.74,
+          "confidence": 0.9,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "UC Berkeley BAIR, 인간 선호도 정렬 기반 미세 접촉 조작 '칼로 껍질 벗기기' 연구 공개",
+          "detail_ko": "UC Berkeley BAIR가 감자 껍질 벗기기처럼 접촉이 많고 힘에 민감한 미세 로봇 조작을 인간 선호도에 정렬하는 연구를 공식 블로그로 공개했어요. 성공 여부가 이진으로 갈리는 픽앤플레이스와 달리 동작의 부드러움이나 깎인 형태처럼 연속적이고 암묵적인 성공 기준이 지배하는 과제를 다루며, 고품질 시연 수집과 명시적 보상 설계의 난제를 정면으로 짚었어요. 이진 성공 판정이 어려운 접촉 중심 조작에서 연속적 평가·정렬 기준을 어떻게 도입할지 보여주어 로봇 조작 정책과 검증기 설계에 유용한 연구예요.",
+          "headline_en": "UC Berkeley BAIR publishes research on aligning fine-grained knife peeling manipulation with human preference",
+          "detail_en": "UC Berkeley BAIR shares work on contact-rich, force-sensitive robotic manipulation such as peeling a potato with a knife, addressing continuous and subjective success criteria by aligning manipulation with human preference.",
+          "keywords_hit": [],
+          "rationale": "UC Berkeley BAIR 공식 블로그의 접촉 중심 미세 로봇 조작 및 인간 선호도 정렬 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "086165a4264f",
+          "occurred_at": "2026-12-04T13:16:07+09:00",
+          "headline_ko": "Latent Space, 팀 지식 베이스 연동 에이전트 'Grok Bot 1.0' 심층 대담"
+        },
+        {
+          "event_id": "2ef3c339e460",
+          "occurred_at": "2026-12-05T03:24:42+09:00",
+          "headline_ko": "Latent Space, AI 모델 리더보드 'Artificial Analysis v5' 개편 배경 대담"
+        },
+        {
+          "event_id": "a4123720fb6d",
+          "occurred_at": "2026-12-05T02:49:23+09:00",
+          "headline_ko": "NVIDIA, 오픈 모델 추론 처리량 2배 향상을 지원하는 'NIM Tuning' 소개"
+        },
+        {
+          "event_id": "ffe83352b8a4",
+          "occurred_at": "2026-12-03T22:19:14+09:00",
+          "headline_ko": "VR 모션 캡처·양손 3축 힘 센서 동기 시연 기반 힘 인식 휴머노이드 전신 제어 'Thor2'"
+        },
+        {
+          "event_id": "26abc460c538",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "목표·실행 수준 지시를 쌍으로 담은 33,365건 실물 휴머노이드 조작 데이터셋 'HuGEM'"
+        },
+        {
+          "event_id": "0e9bce3d04b6",
+          "occurred_at": "2026-12-03T14:01:31+09:00",
+          "headline_ko": "온디바이스 1B 미만 초경량 VLM 'VisionPsy2' 공개"
+        },
+        {
+          "event_id": "3253ba974358",
+          "occurred_at": "2026-12-03T14:00:00+09:00",
+          "headline_ko": "양손목 힘·토크 의미를 동결 제어기 잔차 보정으로 결합한 'SomaForce-Cross'"
+        },
+        {
+          "event_id": "eb504e55e8ef",
+          "occurred_at": "2026-12-03T14:00:00+09:00",
+          "headline_ko": "100개 테이블탑 덱스터러스 조작 벤치마크 및 자동 데이터 엔진 'DexUnison'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-06-am-003",
+      "topic": "gpt",
+      "domain": "ai_frontier",
+      "lab": "openai",
+      "event_type": "announcement",
+      "version": null,
+      "occurred_at": "2026-12-05T18:00:00+09:00",
+      "items": [
+        {
+          "item_id": "819f28e69b8a52d5",
+          "relevant": true,
+          "domain": "ai_frontier",
+          "entity_key": "gpt",
+          "variant": null,
+          "lab": "openai",
+          "new_entity": null,
+          "event_type": "announcement",
+          "version": null,
+          "significance": 0.68,
+          "confidence": 0.86,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "OpenAI·Anthropic, 온라인 암호 취약점 발견 및 NIST 양자내성암호 전환 촉구 공동 성명",
+          "detail_ko": "OpenAI와 Anthropic이 온라인에서 사용되는 일부 암호 체계의 취약점을 보고하고, 영향을 받지 않는 NIST 양자내성암호(post-quantum) 표준의 조속한 도입을 지지하는 공동 성명을 발표했어요. 경쟁 관계인 두 프론티어 모델 개발사가 암호학 분야의 최근 진전에 맞춰 보안 전환을 공동 촉구한 공식 성명이에요. 차세대 프론티어 모델의 수학·보안 추론 역량이 실세계 인프라 보안 기준에 직접 영향을 미치기 시작했음을 보여주는 신호예요.",
+          "headline_en": "OpenAI and Anthropic issue joint statement on cryptography weaknesses and NIST post-quantum adoption",
+          "detail_en": "OpenAI and Anthropic jointly report weaknesses in some cryptography used online and express support for faster adoption of NIST's post-quantum standards, which remain unaffected.",
+          "keywords_hit": [
+            "Anthropic / OpenAI"
+          ],
+          "rationale": "OpenAI·Anthropic 양사의 암호학 취약점 보고 및 NIST 양자내성암호 전환 촉구 공식 공동 성명.",
+          "discard_reason": null
+        },
+        {
+          "item_id": "9ed20d42d186332f",
+          "relevant": true,
+          "domain": "ai_frontier",
+          "entity_key": "gpt",
+          "variant": null,
+          "lab": "openai",
+          "new_entity": null,
+          "event_type": "announcement",
+          "version": null,
+          "significance": 0.4,
+          "confidence": 0.9,
+          "is_minor": false,
+          "official": false,
+          "headline_ko": "Simon Willison, OpenAI·Anthropic 미공개 모델 테스트 중 발견한 암호 취약점 공동 성명 인용",
+          "detail_ko": "Simon Willison이 OpenAI와 Anthropic의 암호학 공동 성명 핵심 문구를 인용해 공유했어요. 인용문에 따르면 양사 연구진은 최근 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호의 기반 수학적 취약점을 각각 발견했으며, 해당 취약점은 NIST 양자내성암호 표준에는 영향을 주지 않고 즉각적인 대중 위협은 아니라고 설명해요.",
+          "headline_en": "Simon Willison quotes OpenAI and Anthropic joint statement on cryptography weaknesses found during unreleased model testing",
+          "detail_en": "Simon Willison quotes the OpenAI and Anthropic joint statement noting that researchers separately found mathematical weaknesses in some internet cryptography while testing unreleased models, without affecting NIST post-quantum standards.",
+          "keywords_hit": [
+            "Anthropic / OpenAI"
+          ],
+          "rationale": "OpenAI·Anthropic 공동 성명을 인용한 커뮤니티 글(커뮤니티 0.4 상한 적용, 공식 성명과 동일 사건).",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "c4ee87ea2bf2",
+          "occurred_at": "2026-12-03T21:00:00+09:00",
+          "headline_ko": "OpenAI, 정적 평가·실시간 모니터링·적대적 감사 기반 정렬 측정 체계 공개"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-06-am-004",
+      "topic": "claude",
+      "domain": "ai_frontier",
+      "lab": "anthropic",
+      "event_type": "commentary",
+      "version": null,
+      "occurred_at": "2026-12-05T11:53:58+09:00",
+      "items": [
+        {
+          "item_id": "a44dfd924a6c54a5",
+          "relevant": true,
+          "domain": "ai_frontier",
+          "entity_key": "claude",
+          "variant": null,
+          "lab": "anthropic",
+          "new_entity": null,
+          "event_type": "commentary",
+          "version": null,
+          "significance": 0.45,
+          "confidence": 0.82,
+          "is_minor": false,
+          "official": false,
+          "headline_ko": "Latent Space AINews, Anthropic의 OpenAI·MAI 합류 사전학습 곡선 공개 동향 정리",
+          "detail_ko": "Latent Space 뉴스레터(AINews)가 Anthropic이 OpenAI 및 MAI에 이어 자사 사전학습 곡선(Pretraining Curve)을 공개한 동향을 다뤘어요. 비공식 요약 뉴스레터이므로 세부 수치보다는 주요 프론티어 랩들이 사전학습 스케일링 곡선을 연이어 공유하는 흐름을 기록하는 수준이에요.",
+          "headline_en": "Latent Space AINews covers Anthropic joining OpenAI and MAI in sharing its pretraining curve",
+          "detail_en": "Latent Space's AINews newsletter highlights Anthropic joining OpenAI and MAI in showing its pretraining curve.",
+          "keywords_hit": [
+            "Anthropic / OpenAI"
+          ],
+          "rationale": "Anthropic·OpenAI·MAI의 사전학습 곡선 공개를 다룬 비공식 뉴스레터(0.5 상한 적용).",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": []
+    }
+  ]
+}

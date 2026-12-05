@@ -104,6 +104,7 @@ day,topic,domain,updates
 2026-12-02,roboprobe,harnesses,4
 2026-12-02,robot-harness,harnesses,4
 2026-12-02,unassigned,ai_frontier,3
+2026-12-02,unassigned,embodied_models,1
 2026-12-02,unassigned,hardware_sdk,1
 2026-12-02,unitree,hardware_sdk,1
 2026-12-02,vla-as-tool,harnesses,9
@@ -141,5 +142,7 @@ day,topic,domain,updates
 2026-12-04,unassigned,hardware_sdk,1
 2026-12-04,vla-as-tool,harnesses,2
 2026-12-04,vla-models,embodied_models,10
-2026-12-05,unassigned,ai_frontier,2
+2026-12-05,claude,ai_frontier,1
+2026-12-05,gpt,ai_frontier,1
+2026-12-05,unassigned,ai_frontier,3
 2026-12-05,vla-models,embodied_models,1
