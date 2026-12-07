@@ -6,8 +6,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-05T07:05:39+09:00",
-    "status_ko": "오픈 가중치 모델로 상용 의존과 고지연을 깨는 ManipISA·Fast-RUA, System 2 VLM 계획기와 System 1 실행을 RL로 정렬하는 InSync, 4단계 증거 기반 궤적 진단 워크플로, 영속 Python 워크스페이스 코드 하네스 EviPilot이 한꺼번에 발표됐어요. 여기에 코딩 에이전트 기반 Agentic Data Curation, 테스트타임 정책 최적화 Agentic Hill Climbing, 실행 전 RGB-D 시뮬레이션 검증 SimWorld as Policy, Agentic Policies 튜토리얼, CADRE·WAIT·중복 제거 서베이·L2D까지 쏟아지며 로봇 하네스 전 축이 폭발적으로 확장되고 있어요."
+    "last_update_at": "2026-12-08T07:05:41+09:00",
+    "status_ko": "다중 로봇 지속 작업을 위한 양방향 실행 프로토콜(EEP)과 에이전트-정책 공동 설계를 제시한 Genie Master-Harness와, 개발 시점 코딩 에이전트 병렬 포크(Sprout-and-Graft)로 LLM-프리 제어기를 만드는 BennuFork가 발표됐어요. 여기에 맥락 인식 실패 복구, 오픈-엔디드 모션 제어 SpecMotion, 프롬프트 기반 휴머노이드 AgentHOI, 고속 동역학에서의 직접 제어 vs 코드 정책 vs PPO 비교, VLM 통증 메모리 안전 예측까지 더해져 로봇 하네스의 프로토콜·개발 시점 합성·복구·안전 전 축이 한층 두꺼워졌어요."
   },
   "roboprobe": {
     "slug": "roboprobe",
@@ -16,8 +16,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-05T07:05:39+09:00",
-    "status_ko": "여러 VLA·WAM 정책의 개입 시점 주석과 성공적인 도구 호출 복구 궤적을 쌍으로 담은 데이터셋 RoboIntervene과, 변화하는 실험 물리 상태를 결합한 20태스크 양팔 습식 실험실 벤치마크 WET-OP Bench가 공개됐어요. 직전 RoboArena 저비용 VLM 심판 실증에 이어 런타임 개입·복구와 복합 물리 상태 검증 벤치마크로 평가 축이 넓어지고 있어요."
+    "last_update_at": "2026-12-08T07:05:41+09:00",
+    "status_ko": "자연어 경로 지시 수행 중 세 가지 정지 실패 유형을 에피소드별 원장으로 분리해 병목이 문구가 아닌 검색 프로토콜에 있음을 밝힌 VLN 정지 진단 연구가 공개됐어요. RoboIntervene·WET-OP Bench에 이어 단순 성공률을 넘어 세부 오류 원인을 감사하는 진단 방법론이 보강되고 있어요."
   },
   "long-horizon-manip": {
     "slug": "long-horizon-manip",
@@ -26,8 +26,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-05T07:05:39+09:00",
-    "status_ko": "생성형 로봇 정책에서 샘플링된 여러 경로를 교차점에서 잘라 포즈·속도·그리퍼 상태를 맞춰 이어 붙이고 그래프 탐색으로 최소 스텝·최대 진척도 경로를 찾는 무학습 연산자 Splicing이 발표됐어요. 직전 Situated Learning에 이어 재학습 없이 장기 조작 탐색 공간을 확장하는 하네스 계획 기법이 진전되고 있어요."
+    "last_update_at": "2026-12-08T07:05:41+09:00",
+    "status_ko": "의미적 이벤트 메모리와 다중 액션 청크 템포를 정렬하는 TempoLAM과, 인간 영상 1편·VLM으로 다기종 장시간 RL 정책을 자동 분해·학습하는 AutoStageRL이 공개됐어요. 직전 무학습 경로 접합 Splicing에 이어 장시간 조작의 시간축 정렬과 자동 단계 분해 연구가 함께 진전되고 있어요."
   },
   "robot-memory": {
     "slug": "robot-memory",
@@ -36,8 +36,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-05T07:05:39+09:00",
-    "status_ko": "웹 외부 스킬 검색·적응과 월드 모델 기반 스킬 선택을 결합한 HandoffSelect, 스텝 단위 멀티모달 실행 경험 검색 CARE-VLA, 온라인-오프라인 메모리 기반 VLA 단계-의미 비평가 Pass-Critic이 연이어 발표됐어요. 여기에 수십 건 실물 촉각 메모리 검색 기반 VLA 삽입 적응, LoRA 희소 조합 액션 컴포넌트, 상태 변화 도구 프리미티브 ToolCraft까지 더해져 실행 경험·스킬 메모리 하네스가 정교해지고 있어요."
+    "last_update_at": "2026-12-08T07:05:41+09:00",
+    "status_ko": "계층적 메모리에서 결정 모델 기반 점진 검색으로 VLM 플래닝과 메모리 탐색을 분리한 DrillMem과, 조밀한 3D 지도 대신 특징 공간 동적 공간 메모리를 쓰는 DejaVenu가 공개됐어요. 임바디드 에이전트 재귀적 자기개선 실증 서베이까지 더해져 메모리 검색 비용 절감과 장기 자가 개선 구조가 본격 정립되고 있어요."
   },
   "vla-as-tool": {
     "slug": "vla-as-tool",
@@ -46,8 +46,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-05T07:05:39+09:00",
-    "status_ko": "상위 VLM 오케스트레이터 계층 내부에서 자가 부트스트래핑으로 자체 VLA를 학습 정렬하는 로컬 에이전트 PAT, 언어 유래 가치 맵으로 생성형 정책을 추론 시점 조향하는 LangSteer, 단일 GPU에서 동결 VLA에 이중 채널 인간 개입 잔차 RL을 결합한 연구가 공개됐어요. 동결 VLA를 하위 도구로 호출할 때의 정렬·조향·현장 적응 기법이 빠르게 성숙하고 있어요."
+    "last_update_at": "2026-12-08T07:05:41+09:00",
+    "status_ko": "액션-투-액션 어텐션으로 VLA 폐루프 실패를 저비용 온라인 탐지하는 TRACE, 추론 시점 충돌 회피 재계획 CoRGI, 생성형 월드모델 기반 예측 안전 필터링, 동결 VLA에서 RL 제어 토큰을 뽑는 Sight-RLT가 연이어 발표됐어요. 동결 VLA·WAM을 하위 정책 도구로 호출할 때의 실시간 감시·충돌 보정·안전 필터·경량 온라인 RL 결합 계층이 빠르게 완성되고 있어요."
   },
   "perception-tools": {
     "slug": "perception-tools",
@@ -56,15 +56,15 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-05T07:05:39+09:00",
-    "status_ko": "재구성된 3D 월드를 프론티어 에이전트의 대화형 인터페이스로 노출하는 3DWorld-Nav와, 짧은 팔 스윕 자가 보정·정규 3D 리프팅으로 카메라 이동 시 정책을 무학습 재사용하는 Wand3D가 발표됐어요. 여기에 SAM 3·SAM 3D·SAM-6D 기반 6분 미지 물체 파지 파이프라인, 1인칭 3D 관절 어포던스 EgoArt, 정리 프리뷰 컴파일 OrganizeIt, 혼잡 장면 파지 후 인출까지 더해져 3D 인지 도구 계층이 빠르게 두꺼워지고 있어요."
+    "last_update_at": "2026-12-08T07:05:41+09:00",
+    "status_ko": "6만 파라미터 미만 경량 MLP로 상호작용 이력에서 마찰력과 평면 질량 중심을 온라인 추정해 행동 계획과 분리하는 AP-SysID가 제안됐어요. 3DWorld-Nav·Wand3D 등 시각·기하 도구 계층에 더해 정적 RGB로 알 수 없는 물리 속성 식별 도구까지 perception-as-tools 영역이 넓어지고 있어요."
   },
   "gemini-robotics": {
     "slug": "gemini-robotics",
     "title": "Gemini Robotics",
     "domain": "embodied_models",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-05T07:05:39+09:00",
     "status_ko": "Google DeepMind 공식 YouTube 채널에 사진 1장으로 로봇에 새 태스크를 가르치는 쇼츠 데모가 올라왔어요. 별도 기술 수치나 본문은 없는 단신이지만, 원샷 시각 조건부 로봇 태스크 일반화 방향을 보여줘요."
@@ -74,7 +74,7 @@
     "title": "NVIDIA GR00T / Cosmos",
     "domain": "embodied_models",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-04T07:06:49+09:00",
     "status_ko": "NVIDIA가 공식 개발자 블로그를 통해 복잡한 환경에서 태스크 의도 기반 로봇 이동을 이끄는 추론형 로봇 내비게이션 스택 NVIDIA Alpamayo를 소개했어요. Cosmos 월드 모델과 NVFP4 서빙 최적화에 이어 이동 제어 영역에서도 추론 모델 결합을 공식 확장하고 있어요."
@@ -106,8 +106,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-05T07:05:39+09:00",
-    "status_ko": "MoT 구조로 이해·생성·액션 전문가를 통합한 Next-WAM, 784개 정책에서 실패의 74~95%가 접촉 간 자유 공간 구간에서 발생함을 규명한 대규모 분석, VLM-VLA 역량 전이 해부, 단일 로봇 정책을 미지 로봇에 제로샷 전이하는 CrossWAM이 발표됐어요. 여기에 고속 가속 물체 파지 PEACH, 0-Flow, CREST, 적응형 CoT, FWC-WAM, GRIPWorld, WAM 연속학습 망각 분석, 엣지 피지컬 AI 모델 Ash까지 더해져 VLA·WAM 모델 구조와 진단 연구가 폭넓게 축적되고 있어요."
+    "last_update_at": "2026-12-08T07:05:41+09:00",
+    "status_ko": "VLA와 시간 조건부 이미지 월드모델을 결합해 휴머노이드 장시간 전신 조작 최대 5분 자율 실행을 보인 Ψ0.1을 비롯해, 제어 핵심 전이 기반 Φ-WAM, 통합 마스크 이산 MaD-WAM, JEPA형 월드모델 DPC, 192차원 압축 Frozen Eyes가 한꺼번에 공개됐어요. 여기에 GRACE-VLA, 물리 일관성 학습-프리 토큰 압축, 전문가 선택 라우팅 AM-TEC, 9.54M 경량 산업 정책 LiteVA, MoE 시각 백도어 RouteTrap까지 더해져 VLA·WAM의 하이브리드화·경량화·보안 검증이 다방면으로 진전되고 있어요."
   },
   "naver-physical-ai": {
     "slug": "naver-physical-ai",
@@ -124,7 +124,7 @@
     "title": "Unitree Robotics",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-04T07:06:49+09:00",
     "status_ko": "Unitree Robotics의 공식 IsaacLab 기반 강화학습 저장소(unitree_rl_lab, ★1,483)에 최신 업데이트가 반영됐어요. 최근 Unitree G1 기반 텍스트-투-모션 물리 실행 가능성 진단 연구와 듀얼 G1 공동 운반 파이프라인에 이어 공식 시뮬레이션 RL 코드베이스도 꾸준히 갱신되고 있어요."
@@ -144,7 +144,7 @@
     "title": "Hugging Face LeRobot",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-05T07:05:39+09:00",
     "status_ko": "소비자용 GPU와 PushT 환경에서 450M 파라미터 SmolVLA와 처음부터 학습한 디퓨전 정책을 100개 에피소드·3개 시드·대응 유의성 검정으로 통제 비교한 실증 연구가 발표됐어요. 직전 자동 초기화 평가 보드 LeBox에 이어 저비용 하드웨어에서 소형 VLA의 실효성을 검증하는 정량 근거가 쌓이고 있어요."
@@ -154,7 +154,7 @@
     "title": "AgiBot (智元)",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-05T07:05:39+09:00",
     "status_ko": "AgiBot(智元)이 공식 GitHub에 덱스터러스 핸드 OmniHand Pro 2025를 지원하는 펌웨어 저장소(agilink_omnihand_pro_firmware)를 공개했어요. 직전 A3/A3U용 MuJoCo 시뮬레이터·로봇 모델 및 OmniHand SDK 공개에 이어 덱스터러스 핸드 하드웨어 펌웨어 계층까지 오픈 생태계를 넓히고 있어요."
@@ -174,7 +174,7 @@
     "title": "LimX Dynamics",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-05T07:05:39+09:00",
     "status_ko": "LimX Dynamics가 Oli 휴머노이드용 ROS-free C++·ONNX RL 배포 저장소(humanoid-rl-deploy-cpp)를 공식 공개했어요. 전날 공개된 IsaacLab 학습·MuJoCo 시뮬레이션 저장소에 이어 실물 ONNX 모션 제어 배포 계층까지 휴머노이드 오픈 스택을 완성했어요."
@@ -194,7 +194,7 @@
     "title": "MuJoCo / IsaacLab Sim",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-05T07:05:39+09:00",
     "status_ko": "탐색적 시연 생성 파이프라인과 힘 피드백을 결합해 서브밀리미터 정밀 삽입을 통제 평가하는 시뮬레이션 벤치마크 FINEST가 공개됐어요. 직전 PIVOT·SplatSlopes에 이어 접촉 집약적 정밀 조립 영역의 시뮬레이션 평가 기준이 정교해지고 있어요."
@@ -234,7 +234,7 @@
     "title": "Qwen",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-05T07:05:39+09:00",
     "status_ko": "Hugging Face 공식 블로그를 통해 온디바이스(on-device) 최첨단 지능을 내세운 차세대 오픈 모델 Qwen 4가 공개됐어요. 로컬·엣지 환경에서 로봇 하네스 백본으로 활용할 수 있는 오픈 프론티어 모델의 세대 교체가 본격화되는 신호예요."
@@ -254,10 +254,10 @@
     "title": "Claude Code",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-26T19:10:27+09:00",
-    "status_ko": "NAVER D2 세션에서 AI 생성 코드·테스트의 자기 보고 한계를 보완하는 돌연변이 테스팅·규칙 강제 훅·저자-검증자 분리 에이전트 팀 패턴이 공유됐어요. 코딩 에이전트 실전 검증 하네스 사례가 꾸준히 축적되고 있어요."
+    "last_update_at": "2026-12-08T07:05:41+09:00",
+    "status_ko": "Simon Willison이 모바일에서 Claude Code Remote Control과 Claude Opus 5.5 원격 세션을 띄워 Cohere Transcribe 2 실시간 전사 웹앱을 제작한 실전 활용기를 공유했어요. 기존 NAVER D2의 저자-검증자 분리 패턴 등에 이어 원격 제어형 코딩 에이전트 워크플로우 사례가 축적되고 있어요."
   },
   "codex": {
     "slug": "codex",
@@ -554,7 +554,7 @@
     "title": "Ai2 Robotics (MolmoAct / RoboTrack)",
     "domain": "embodied_models",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-26T00:22:27+09:00",
     "last_update_at": "2026-12-04T07:06:49+09:00",
     "status_ko": "AllenAI(Ai2)가 3D 이해와 3D 접지(grounding) 역량을 통합한 차세대 오픈 비전-언어 모델 Molmo 3와 공식 vLLM 추론 저장소(allenai/molmo3-vllm)를 함께 공개했어요. 앞서 선보인 vla-evaluation-harness·RoboTrack·molmospaces에 이어 3D 공간 접지 오픈 VLM 백본과 고속 서빙 코드까지 로보틱스 오픈 생태계를 확장하고 있어요."

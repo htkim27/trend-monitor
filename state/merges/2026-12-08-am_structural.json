@@ -1,0 +1,2189 @@
+{
+  "run_id": "2026-12-08-am",
+  "clusters": [
+    {
+      "cluster_id": "2026-12-08-am-001",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "DOLA",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "8ee105ccf240aae1",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "DOLA",
+          "significance": 0.62,
+          "confidence": 0.88,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "관측 차이 기반 잠재 행동 표현 학습 모델 'DOLA' 제안",
+          "detail_ko": "비디오에서 행동 라벨 없이 잠재 행동 표현을 학습하는 DOLA(Delta-Observation Latent Actions)가 arXiv에 공개됐어요. 행동이 상태 변화를 일으킨다는 사전 가정을 바탕으로 시각 인코더와 역동역학 모델을 공동 학습하며, 연속 관측 임베딩 간 차이로 잠재 행동을 구성하고 자기회귀 전방 예측과 행동 그라운딩으로 표현을 다듬어요. 행동 라벨이 없는 대규모 영상에서 시각-운동 표현을 확보하려는 로보틱스 파운데이션 모델 학습 파이프라인에 참고할 만한 연구예요.",
+          "headline_en": "DOLA learns latent action representations from delta observations",
+          "detail_en": "DOLA jointly trains a visual encoder and inverse dynamics model to construct latent actions from differences between consecutive observation embeddings, shaped by autoregressive forward prediction and action grounding.",
+          "keywords_hit": [],
+          "rationale": "비디오 기반 로봇 잠재 행동 표현 학습(Latent Action Model) 연구로 embodied_models에 해당.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "a91864593629",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "미래 월드 변화 신호로 액션 관련 인지를 접지하는 월드 액션 모델 'FWC-WAM'"
+        },
+        {
+          "event_id": "97b2a4983d6c",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "고속 비전·물체 운동 추정으로 빠르게 가속하는 물체를 파지하는 VLA 'PEACH'"
+        },
+        {
+          "event_id": "95dc47ef05b0",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "단일 패스 깊이 기하 가이드를 결합한 상호작용 인식 로봇 월드 모델 'GRIPWorld'"
+        },
+        {
+          "event_id": "1ab5182916c2",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "월드 액션 모델(WAM)의 리플레이 없는 연속 모방학습과 모듈별 망각 분석"
+        },
+        {
+          "event_id": "38af6712becc",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "플로우를 한 번 계산해 여러 액션 청크에 재사용하는 제로-스텝 정책 '0-Flow'"
+        },
+        {
+          "event_id": "4b0f89144c86",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "인지 신뢰도를 반영한 험지 보행용 불확실성 인식 월드 모델 'UA-WMP'"
+        },
+        {
+          "event_id": "24ce88e6889d",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "결함 위치 파악·역의존성 추론 기반 가구 수리 VLA 'Repair2Skill'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-002",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "Psi_0.1",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "d66cba7f2ac54623",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "Psi_0.1",
+          "significance": 0.78,
+          "confidence": 0.92,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "장시간 휴머노이드 전신 조작 조향 VLA·월드모델 하이브리드 'Ψ0.1' 공개",
+          "detail_ko": "실시간 액션 청크 예측에 강한 VLA와 도메인 외 일반화에 강한 월드모델의 장점을 결합한 휴머노이드 파운데이션 모델 Ψ0.1이 공개됐어요. 시간 조건부 이미지 월드모델 예측기를 먼저 학습해 조향 가능성을 높였으며, 장시간 전신 이동-조작(loco-manipulation) 과제에서 최대 5분간의 자율 실행을 달성했다고 보고해요. 추론 지연이 긴 월드모델의 한계를 보완하면서 VLA의 OOD 취약점을 줄이는 하이브리드 설계로 휴머노이드 장기 제어 아키텍처에 시사점이 커요.",
+          "headline_en": "Psi_0.1 introduces a steerable hybrid humanoid VLA and world model for long-horizon loco-manipulation",
+          "detail_en": "Psi_0.1 combines VLA action-chunk efficiency with world-model generalization via a time-conditioned image world model predictor, enabling up to five minutes of autonomous execution on long-horizon whole-body humanoid loco-manipulation.",
+          "keywords_hit": [
+            "long-horizon",
+            "VLA"
+          ],
+          "rationale": "휴머노이드 장시간 전신 조작(최대 5분 자율 실행)을 위한 VLA+월드모델 하이브리드 파운데이션 모델 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "a91864593629",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "미래 월드 변화 신호로 액션 관련 인지를 접지하는 월드 액션 모델 'FWC-WAM'"
+        },
+        {
+          "event_id": "97b2a4983d6c",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "고속 비전·물체 운동 추정으로 빠르게 가속하는 물체를 파지하는 VLA 'PEACH'"
+        },
+        {
+          "event_id": "95dc47ef05b0",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "단일 패스 깊이 기하 가이드를 결합한 상호작용 인식 로봇 월드 모델 'GRIPWorld'"
+        },
+        {
+          "event_id": "1ab5182916c2",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "월드 액션 모델(WAM)의 리플레이 없는 연속 모방학습과 모듈별 망각 분석"
+        },
+        {
+          "event_id": "38af6712becc",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "플로우를 한 번 계산해 여러 액션 청크에 재사용하는 제로-스텝 정책 '0-Flow'"
+        },
+        {
+          "event_id": "4b0f89144c86",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "인지 신뢰도를 반영한 험지 보행용 불확실성 인식 월드 모델 'UA-WMP'"
+        },
+        {
+          "event_id": "24ce88e6889d",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "결함 위치 파악·역의존성 추론 기반 가구 수리 VLA 'Repair2Skill'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-003",
+      "topic": "robot-memory",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": "DejaVenu",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "505ce2999cce5e9d",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "robot-memory",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "DejaVenu",
+          "significance": 0.68,
+          "confidence": 0.89,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "변화하는 환경의 이동 로봇용 비기하 동적 공간 메모리 'DejaVenu' 제안",
+          "detail_ko": "장기 자율 주행 환경에서 조밀한 3D 기하 지도 대신 특징 공간(feature space)에 공간 메모리를 구성하는 DejaVenu가 제안됐어요. 포즈·깊이 오차가 누적되고 의미 갱신 비용이 큰 기존 3D 지도 의존을 줄이고, 오픈-어휘 인지·VLM 이해·학습된 내비게이션 정책과 결합해 환경 변화에 적응하는 동적 메모리를 지향해요. 장기 로봇 하네스에서 기하 지도 유지 부담을 낮추고 에피소드·공간 메모리를 경량화하는 설계 대안으로 주목할 만해요.",
+          "headline_en": "DejaVenu proposes metric-free dynamic spatial memory in feature space for mobile robots",
+          "detail_en": "DejaVenu replaces dense 3D geometric maps with a feature-space spatial memory paired with open-vocabulary perception, vision-language understanding, and learned navigation policies for changing environments.",
+          "keywords_hit": [],
+          "rationale": "VLM·오픈어휘 인지와 결합된 장기 로봇 동적 공간 메모리 연구로 harnesses(robot-memory)에 해당.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "71ffa3bb01c4",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "웹 외부 스킬 검색·적응과 월드 모델 기반 스킬 선택을 결합한 'HandoffSelect'"
+        },
+        {
+          "event_id": "264f8cab6550",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "경량 LoRA 어댑터 희소 조합으로 시연에서 재사용 액션 컴포넌트를 학습"
+        },
+        {
+          "event_id": "a73db11bcff6",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "재사용 모션 프리미티브로 상태 변화 도구 조작 스킬을 학습하는 'ToolCraft'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-004",
+      "topic": "robot-harness",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": null,
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "804ae4a245dccfa1",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "robot-harness",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": null,
+          "significance": 0.8,
+          "confidence": 0.93,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "장시간 에이전트 로봇의 맥락 인식 실패 복구 시스템 제안",
+          "detail_ko": "자연어 목표를 장시간 수행하는 에이전트 로봇에서 VLM 기반 태스크 플래닝, 기호적(symbolic) 계획 검증, 프리미티브 액션 실행을 결합한 맥락 인식 실패 복구 시스템이 제안됐어요. 단순히 계획·실행 실패를 탐지하는 데 그치지 않고, 현재 과제와 실패 맥락을 추론해 기존 계획을 수선할지, 재계획할지, 중단할지를 결정하며 교정 파라미터를 현재 물리 상태에 접지(grounding)해요. 로봇 하네스의 핵심 축인 실행 검증과 fail-stop/복구 의사결정 루프를 정면으로 다룬 연구예요.",
+          "headline_en": "Context-aware failure recovery framework for long-horizon agentic robot task execution",
+          "detail_en": "This agentic robot system combines VLM-based task planning, symbolic plan validation, and primitive execution to reason over task and failure context when choosing between plan repair, replanning, or termination with state-grounded parameters.",
+          "keywords_hit": [
+            "robot harness",
+            "long-horizon"
+          ],
+          "rationale": "VLM 플래닝+기호 검증+맥락 기반 실패 복구(수선/재계획/중단)를 통합한 로봇 하네스 핵심 연구.",
+          "discard_reason": null
+        },
+        {
+          "item_id": "e5614122d0c557c6",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "robot-harness",
+          "variant": null,
+          "lab": "unitree",
+          "new_entity": null,
+          "event_type": "research",
+          "version": null,
+          "significance": 0.76,
+          "confidence": 0.92,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "고속 동역학 제어에서 LLM 직접 제어 vs 코드 정책 vs PPO 분리 검증",
+          "detail_ko": "프론티어 LLM이 모터 명령 수준의 고속 제어를 못하는 원인을 '추론 속도'와 '동역학 접지(grounding) 부족'으로 분리해 검증한 연구가 공개됐어요. 시뮬레이션 환경의 Unitree G1 휴머노이드가 자전거 슬라럼을 주행하는 고속 동역학 과제를 두고 직접 제어(Direct Control), 코드 정책(Code as Policy), PPO 세 가지 설정을 비교 평가해요. 로봇 하네스에서 프론티어 모델이 저수준 제어에 개입할 때 코드 생성·하위 RL 정책 위임의 경계를 어떻게 그어야 할지 실증 근거를 제공해요.",
+          "headline_en": "Separating speed and grounding in fast dynamics: Direct Control vs Code as Policy vs PPO on Unitree G1",
+          "detail_en": "Using a simulated Unitree G1 humanoid riding a bicycle through a slalom, this study separates inference latency from dynamics grounding by comparing direct LLM control, Code as Policy, and PPO.",
+          "keywords_hit": [
+            "Unitree"
+          ],
+          "rationale": "프론티어 모델 로봇 제어에서 직접 제어 vs Code-as-Policy vs PPO를 Unitree G1으로 실증 비교한 핵심 하네스 연구.",
+          "discard_reason": null
+        },
+        {
+          "item_id": "c126905750afe5c4",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "robot-harness",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": null,
+          "significance": 0.64,
+          "confidence": 0.88,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "VLM·통증 메모리 기반 휴머노이드 관점 인식 위해 예측 기법 제안",
+          "detail_ko": "비정형 환경에서 활동하는 휴머노이드가 오픈-셋 물체와의 충돌로 발생할 물리적 피해와 통증 위험을 장면 이미지에서 직접 예측하는 안전 메커니즘이 제안됐어요. 로봇 자체 손상뿐 아니라 충돌 대상 생명체나 로봇 위치에 놓인 인간의 관점을 반사실적으로 추론해 VLM이 0~10 척도로 위험도를 산정하고 통증 메모리와 결합해요. 휴머노이드 하네스의 안전 경계(safety boundaries) 계층에 VLM 기반 사전 위험 평가와 기억을 통합하는 시도로 볼 수 있어요.",
+          "headline_en": "VLM-based perspective-aware visual harm anticipation with pain memory for humanoid safety",
+          "detail_en": "This method uses a VLM to rate collision damage and pain risks (0-10) for open-set objects from scene images using counterfactual perspective-taking and pain memory for humanoid safety.",
+          "keywords_hit": [],
+          "rationale": "VLM과 통증 메모리를 결합한 휴머노이드 물리 안전 위험 예측 연구로 harnesses 안전 경계에 해당.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "7c86bc9a780d",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "검증 가능한 물리 마일스톤으로 에이전틱 로봇 RL 커리큘럼 정체를 복구하는 'CADRE'"
+        },
+        {
+          "event_id": "7dd9d4b881ae",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "저비용 오픈 가중치 LLM으로 경쟁력 있는 로봇 에이전트를 구현하는 코드 실행 하네스 'ManipISA'"
+        },
+        {
+          "event_id": "78975430ab3b",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "자율 로봇 VLM·VLA 추론 및 데이터 중복 제거 시스템 파이프라인 서베이"
+        },
+        {
+          "event_id": "9217a48f4eea",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "RGB-D 재구성 시뮬레이션에서 실행 직전 액션 후보를 병렬 검증하는 'SimWorld as Policy'"
+        },
+        {
+          "event_id": "bd92effe1dde",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "강화학습으로 System 2 VLM 계획기와 System 1 저수준 정책을 정렬하는 'InSync'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-005",
+      "topic": "vla-as-tool",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": null,
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "5266c114312aba10",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "vla-as-tool",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": null,
+          "significance": 0.72,
+          "confidence": 0.9,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "생성형 행동 조건부 월드모델 기반 '예측 안전 필터링' 제안",
+          "detail_ko": "제안된 로봇 행동의 후속 결과를 시뮬레이션해 실패를 사전 차단하는 모델 예측 안전 필터(MPSF)를 생성형 행동 조건부 월드모델로 오픈 컨텍스트 환경까지 확장하는 연구가 공개됐어요. 예측 결과를 특정 안전 정책에 종속된 불투명한 스칼라 값으로 압축하던 기존 잠재 공간 안전 필터의 한계를 지적하며, 해석 가능하고 감사 가능한(auditable) 사전 검증 구조를 지향해요. 로봇 하네스의 안전 경계(safety boundaries)와 실행 전 검증 계층에 월드모델을 붙이는 실용적 설계 방향을 보여줘요.",
+          "headline_en": "World Model Predictive Safety Filtering extends auditable safety certification to open-context settings",
+          "detail_en": "This paper leverages generative action-conditioned world models to extend model predictive safety filters beyond closed-form dynamics without compressing predicted outcomes into an opaque policy-tied scalar.",
+          "keywords_hit": [],
+          "rationale": "생성형 월드모델을 로봇 행동의 사전 안전 검증 필터로 통합하는 연구로 harnesses 안전 경계 축에 직결.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "eba701a7f942",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "상위 VLM 오케스트레이터 계층 안에서 자체 VLA를 자가 학습시키는 로컬 에이전트 'PAT'"
+        },
+        {
+          "event_id": "9c4960c7ef86",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "언어 유래 가치 맵으로 생성형 정책을 추론 시점에 조향하는 'LangSteer'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-006",
+      "topic": "robot-memory",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": "DrillMem",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "c1bfe0b4ab70988e",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "robot-memory",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "DrillMem",
+          "significance": 0.79,
+          "confidence": 0.93,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "장시간 조작을 위한 계층적 메모리 점진 검색 프레임워크 'DrillMem' 공개",
+          "detail_ko": "장시간 로봇 조작에서 과거 이력을 무작정 압축하거나 키프레임만 선별할 때 생기는 정보 손실과, 비용이 큰 VLM 플래너를 반복 호출해 과거 관측을 검색하는 비효율을 해결하는 DrillMem이 공개됐어요. 결정 모델 기반의 점진적 검색(progressive retrieval)을 통해 메모리 탐색을 상위 VLM 플래닝과 분리(decouple)하고, 의사결정 시점마다 필요한 수준의 과거 근거만 계층적으로 파고들어 조회해요. 로봇 하네스의 컨텍스트·에피소드 메모리 정책과 추론 비용·지연 최적화를 동시에 겨냥한 핵심 아키텍처예요.",
+          "headline_en": "DrillMem decouples hierarchical memory inspection from VLM planning via progressive retrieval",
+          "detail_en": "DrillMem introduces decision-model-based progressive retrieval over hierarchical interaction memory for long-horizon manipulation, avoiding both lossy keyframe preselection and repeated costly VLM planner calls.",
+          "keywords_hit": [
+            "long-horizon"
+          ],
+          "rationale": "장시간 로봇 조작에서 VLM 플래너와 메모리 탐색을 분리하는 계층적 점진 검색 하네스 구조.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "71ffa3bb01c4",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "웹 외부 스킬 검색·적응과 월드 모델 기반 스킬 선택을 결합한 'HandoffSelect'"
+        },
+        {
+          "event_id": "264f8cab6550",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "경량 LoRA 어댑터 희소 조합으로 시연에서 재사용 액션 컴포넌트를 학습"
+        },
+        {
+          "event_id": "a73db11bcff6",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "재사용 모션 프리미티브로 상태 변화 도구 조작 스킬을 학습하는 'ToolCraft'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-007",
+      "topic": "robot-memory",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": null,
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "b1a587e31bb8f916",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "robot-memory",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": null,
+          "significance": 0.7,
+          "confidence": 0.88,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "임바디드 에이전트 재귀적 자기개선 실증 서베이 공개",
+          "detail_ko": "로봇이 고정된 학습 절차 안에서 실력을 높이는 수준을 넘어, 축적된 경험이 다음 학습 실험 방식 자체를 개선할 수 있는지 실증 사례를 분석한 서베이 논문이 공개됐어요. 로봇 정책, 스킬 라이브러리, 보상·커리큘럼 설계, 에이전트가 작성한 학습 코드, 하드웨어 재설계 등 전반을 가로질러 각 성능 향상이 어떤 변경 산출물과 환경 피드백에서 비롯됐는지 추적해요. 스킬·레슨 축적과 자가 진화형 로봇 하네스를 설계할 때 검증 기준을 잡는 데 유용한 정리예요.",
+          "headline_en": "Survey examines empirical robot experiments on recursive self-improvement in embodied agents",
+          "detail_en": "This survey reviews recursive self-improvement across robot policies, skill libraries, reward and curriculum design, agent-written training code, and hardware redesign, tracing reported gains to modified artifacts and feedback environments.",
+          "keywords_hit": [],
+          "rationale": "스킬 라이브러리·에이전트 작성 학습 코드 등 임바디드 에이전트 자기개선 실증 서베이로 harnesses에 해당.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "71ffa3bb01c4",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "웹 외부 스킬 검색·적응과 월드 모델 기반 스킬 선택을 결합한 'HandoffSelect'"
+        },
+        {
+          "event_id": "264f8cab6550",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "경량 LoRA 어댑터 희소 조합으로 시연에서 재사용 액션 컴포넌트를 학습"
+        },
+        {
+          "event_id": "a73db11bcff6",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "재사용 모션 프리미티브로 상태 변화 도구 조작 스킬을 학습하는 'ToolCraft'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-008",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "GRACE-VLA",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "6d7c9967ccd11f81",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "GRACE-VLA",
+          "significance": 0.71,
+          "confidence": 0.9,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "깊이 인코더 없는 기하 유도 고속 플로우 매칭 VLA 'GRACE-VLA' 제안",
+          "detail_ko": "플로우 매칭 기반 VLA의 3D 그라운딩·고속 디노이징·실행 주기를 하나로 통합하는 기하 유도 프레임워크 GRACE-VLA가 공개됐어요. 외부 3D 모듈이나 깊이 인코더, 플로우 증류 없이 동결된 VLM 위에서 3,000스텝만으로 학습한 단일 관측 기반 20스텝 순기구학(FK) 앵커가 고정밀 접촉 조작과 빠른 적응 실행을 함께 유도해요. VLA 백본의 VLM 프리필 병목과 외부 3D 파이프라인 지연 부담을 동시에 줄이는 경량화 기법으로 실전 배포에 유용해요.",
+          "headline_en": "GRACE-VLA introduces unified geometric guidance for fast contact-aware flow-matching VLAs",
+          "detail_en": "GRACE-VLA learns a single observation-only 20-step forward-kinematics anchor in 3,000 frozen-VLM steps without depth encoders or flow distillation to jointly guide contact manipulation and execution cadence.",
+          "keywords_hit": [
+            "VLA"
+          ],
+          "rationale": "플로우 매칭 VLA의 3D 그라운딩과 고속 실행을 통합하는 경량 기하 유도 모델 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "a91864593629",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "미래 월드 변화 신호로 액션 관련 인지를 접지하는 월드 액션 모델 'FWC-WAM'"
+        },
+        {
+          "event_id": "97b2a4983d6c",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "고속 비전·물체 운동 추정으로 빠르게 가속하는 물체를 파지하는 VLA 'PEACH'"
+        },
+        {
+          "event_id": "95dc47ef05b0",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "단일 패스 깊이 기하 가이드를 결합한 상호작용 인식 로봇 월드 모델 'GRIPWorld'"
+        },
+        {
+          "event_id": "1ab5182916c2",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "월드 액션 모델(WAM)의 리플레이 없는 연속 모방학습과 모듈별 망각 분석"
+        },
+        {
+          "event_id": "38af6712becc",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "플로우를 한 번 계산해 여러 액션 청크에 재사용하는 제로-스텝 정책 '0-Flow'"
+        },
+        {
+          "event_id": "4b0f89144c86",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "인지 신뢰도를 반영한 험지 보행용 불확실성 인식 월드 모델 'UA-WMP'"
+        },
+        {
+          "event_id": "24ce88e6889d",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "결함 위치 파악·역의존성 추론 기반 가구 수리 VLA 'Repair2Skill'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-009",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "Phi-WAM",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "8fe1125f1f951c30",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "Phi-WAM",
+          "significance": 0.72,
+          "confidence": 0.9,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "제어 핵심 전이 조건부 잠재 월드 액션 모델 'Φ-WAM' 제안",
+          "detail_ko": "로봇 조작을 위한 미래 예측 모델인 월드 액션 모델(WAM)이 배경이나 조명 변화 같은 제어 무관 정보까지 예측하거나 가림·접촉 모호성 아래에서 오차로 행동을 왜곡하는 문제를 겨냥한 Φ-WAM이 제안됐어요. 무엇을 예측할지와 예측된 미래가 행동 생성에 어떻게 개입해야 하는지를 함께 설계해, 제어에 직접 관련된 상태 전이에 조건화된 잠재 월드 액션 모델을 구성해요. VLA/WAM을 신뢰성 있는 하위 정책이나 예측 모듈로 쓸 때 예측 오차 전파를 줄이는 데 핵심적인 문제의식을 다뤄요.",
+          "headline_en": "Phi-WAM conditions latent world-action modeling on control-relevant transitions",
+          "detail_en": "Phi-WAM addresses control-irrelevant visual noise and prediction drift under occlusion or contact ambiguity by conditioning a latent world action model on control-relevant state transitions for robotic manipulation.",
+          "keywords_hit": [
+            "VLA"
+          ],
+          "rationale": "제어 핵심 상태 전이에 집중하는 잠재 월드 액션 모델(WAM) 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "a91864593629",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "미래 월드 변화 신호로 액션 관련 인지를 접지하는 월드 액션 모델 'FWC-WAM'"
+        },
+        {
+          "event_id": "97b2a4983d6c",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "고속 비전·물체 운동 추정으로 빠르게 가속하는 물체를 파지하는 VLA 'PEACH'"
+        },
+        {
+          "event_id": "95dc47ef05b0",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "단일 패스 깊이 기하 가이드를 결합한 상호작용 인식 로봇 월드 모델 'GRIPWorld'"
+        },
+        {
+          "event_id": "1ab5182916c2",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "월드 액션 모델(WAM)의 리플레이 없는 연속 모방학습과 모듈별 망각 분석"
+        },
+        {
+          "event_id": "38af6712becc",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "플로우를 한 번 계산해 여러 액션 청크에 재사용하는 제로-스텝 정책 '0-Flow'"
+        },
+        {
+          "event_id": "4b0f89144c86",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "인지 신뢰도를 반영한 험지 보행용 불확실성 인식 월드 모델 'UA-WMP'"
+        },
+        {
+          "event_id": "24ce88e6889d",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "결함 위치 파악·역의존성 추론 기반 가구 수리 VLA 'Repair2Skill'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-010",
+      "topic": "vla-as-tool",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": "CoRGI",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "a1215655cc1d1a1f",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "vla-as-tool",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "CoRGI",
+          "significance": 0.69,
+          "confidence": 0.9,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "추론 시점 충돌 회피 VLA 재계획 기법 'CoRGI' 제안",
+          "detail_ko": "액션 청크를 생성하는 VLA 정책이 추론 시점에 새로 등장한 장애물과 충돌하는 문제를 완화하는 충돌 인식 재계획 프레임워크 CoRGI가 제안됐어요. 적응형 유도(adaptive guidance)와 부분 실행 후 남은 액션 꼬리(tail)를 활용하는 Tail-to-Latent 초기화를 결합해, 과도한 보정으로 원래 과제 동작이 무너지지 않으면서도 안전하게 재계획을 이어가도록 해요. 동결된 VLA 하위 정책을 실행하는 로봇 하네스에서 추론 시점 안전 보정과 청크 연속성을 확보하는 기법으로 활용 가치가 높아요.",
+          "headline_en": "CoRGI enables collision-aware VLA replanning via adaptive guidance and tail-to-latent initialization",
+          "detail_en": "CoRGI modifies VLA action chunks at inference time using adaptive guidance and tail-to-latent initialization to avoid newly introduced obstacles without disrupting ongoing task motion.",
+          "keywords_hit": [
+            "VLA"
+          ],
+          "rationale": "VLA 액션 청크 실행 중 추론 시점 충돌 회피·재계획 보정 기법으로 harnesses(vla-as-tool)에 해당.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "eba701a7f942",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "상위 VLM 오케스트레이터 계층 안에서 자체 VLA를 자가 학습시키는 로컬 에이전트 'PAT'"
+        },
+        {
+          "event_id": "9c4960c7ef86",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "언어 유래 가치 맵으로 생성형 정책을 추론 시점에 조향하는 'LangSteer'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-011",
+      "topic": "robot-harness",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": "SpecMotion",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "8bd79a9a1b907da0",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "robot-harness",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "SpecMotion",
+          "significance": 0.77,
+          "confidence": 0.92,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "오픈-엔디드 로봇 모션 제어를 위한 'SpecMotion' 제안",
+          "detail_ko": "사전에 모든 시나리오를 정의할 수 없는 오픈-엔디드 환경에서 로봇이 새로운 모션 요구사항을 스스로 정식화하고 실행하도록 돕는 SpecMotion이 공개됐어요. 기존 VLA·WAM이 학습 분포 밖 모션 일반화에 약하고, VLM 기반 로봇 사용 에이전트(Robot-Use Agents, RUAs)도 사전 정의된 스킬이나 제한된 프로그램·모션 표현에 묶여 있던 인터페이스의 한계를 정면으로 짚어요. 프론티어 VLM 기반 로봇 하네스의 액션 인터페이스 표현력을 확장하려는 핵심 흐름을 보여주는 연구예요.",
+          "headline_en": "SpecMotion targets open-ended robot motion control beyond fixed RUA interfaces",
+          "detail_en": "SpecMotion addresses the limitations of VLAs, WAMs, and VLM-based Robot-Use Agents whose interfaces rely on predefined skills or rigid programmatic control, enabling autonomous formulation and execution of new motion requirements.",
+          "keywords_hit": [
+            "VLA"
+          ],
+          "rationale": "Robot-Use Agents(RUAs)의 액션 인터페이스 한계를 넘어 오픈-엔디드 모션 제어를 겨냥한 로봇 하네스 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "7c86bc9a780d",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "검증 가능한 물리 마일스톤으로 에이전틱 로봇 RL 커리큘럼 정체를 복구하는 'CADRE'"
+        },
+        {
+          "event_id": "7dd9d4b881ae",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "저비용 오픈 가중치 LLM으로 경쟁력 있는 로봇 에이전트를 구현하는 코드 실행 하네스 'ManipISA'"
+        },
+        {
+          "event_id": "78975430ab3b",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "자율 로봇 VLM·VLA 추론 및 데이터 중복 제거 시스템 파이프라인 서베이"
+        },
+        {
+          "event_id": "9217a48f4eea",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "RGB-D 재구성 시뮬레이션에서 실행 직전 액션 후보를 병렬 검증하는 'SimWorld as Policy'"
+        },
+        {
+          "event_id": "bd92effe1dde",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "강화학습으로 System 2 VLM 계획기와 System 1 저수준 정책을 정렬하는 'InSync'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-012",
+      "topic": "unassigned",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "CURRY",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "e43d7f8deaf15ef9",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": null,
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "CURRY",
+          "significance": 0.6,
+          "confidence": 0.87,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "민첩한 휴머노이드 전신 이동-조작용 시각 조건부 잔차 학습 'CURRY' 제안",
+          "detail_ko": "1인칭 시각 인지를 활용해 균형을 유지하면서 물체 접촉 타이밍을 맞추는 휴머노이드 전신 이동-조작 프레임워크 CURRY가 공개됐어요. 비용이 큰 픽셀-투-액션 시각 RL·정책 증류나 반응이 느린 저주파 모션 명령 압축의 한계를 피하기 위해 시각 조건부 잔차 학습 구조를 채택했어요. 동적 상호작용이 필요한 휴머노이드 하위 제어 정책을 경량화하는 접근으로 참고할 만해요.",
+          "headline_en": "CURRY proposes vision-conditioned residual learning for agile humanoid whole-body loco-manipulation",
+          "detail_en": "CURRY uses vision-conditioned residual learning with egocentric perception to achieve responsive contact timing and balance in agile humanoid loco-manipulation without expensive pixel-to-action visual RL.",
+          "keywords_hit": [],
+          "rationale": "휴머노이드 시각 기반 전신 이동-조작 잔차 학습 정책 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "5d11533142cf",
+          "occurred_at": "2026-12-05T18:00:00+09:00",
+          "headline_ko": "UC Berkeley BAIR, 경험적 ML 연구 자동화 검증 벤치마크 'FantasticML' 공개"
+        },
+        {
+          "event_id": "2ef3c339e460",
+          "occurred_at": "2026-12-05T03:24:42+09:00",
+          "headline_ko": "Latent Space, AI 모델 리더보드 'Artificial Analysis v5' 개편 배경 대담"
+        },
+        {
+          "event_id": "a4123720fb6d",
+          "occurred_at": "2026-12-05T02:49:23+09:00",
+          "headline_ko": "NVIDIA, 오픈 모델 추론 처리량 2배 향상을 지원하는 'NIM Tuning' 소개"
+        },
+        {
+          "event_id": "26abc460c538",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "목표·실행 수준 지시를 쌍으로 담은 33,365건 실물 휴머노이드 조작 데이터셋 'HuGEM'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-013",
+      "topic": "vla-as-tool",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": "TRACE",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "b8a5fe35be77b080",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "vla-as-tool",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "TRACE",
+          "significance": 0.74,
+          "confidence": 0.91,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "액션-투-액션 어텐션 기반 VLA 온라인 실패 탐지기 'TRACE' 제안",
+          "detail_ko": "폐루프 실행 중 오파지·정체·충돌 등으로 조용히 실패하는 VLA 정책을 실시간 감시하는 온라인 실패 탐지 기법 TRACE가 공개됐어요. 무거운 외부 VLM 호출이나 반복 액션 샘플링의 오버헤드를 피하고, 액션 청크 내부와 청크 간 미래 액션 의존성을 액션-투-액션 어텐션으로 추적해 이상 징후를 잡아내요. VLA를 하위 정책 도구로 쓰는 로봇 하네스에서 저비용 실시간 실행 감사(audit)와 조기 중단 트리거로 결합하기 좋은 구조예요.",
+          "headline_en": "TRACE detects VLA closed-loop failures online via action-to-action attention",
+          "detail_en": "TRACE tracks intra- and inter-chunk action evolution with action-to-action attention to detect silent VLA failures such as mis-grasps, stagnation, and collisions without costly external VLMs or repeated sampling.",
+          "keywords_hit": [
+            "VLA"
+          ],
+          "rationale": "VLA 폐루프 실행의 저비용 온라인 실패 탐지·검증 기법으로 harnesses 검증 축에 직결.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "eba701a7f942",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "상위 VLM 오케스트레이터 계층 안에서 자체 VLA를 자가 학습시키는 로컬 에이전트 'PAT'"
+        },
+        {
+          "event_id": "9c4960c7ef86",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "언어 유래 가치 맵으로 생성형 정책을 추론 시점에 조향하는 'LangSteer'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-014",
+      "topic": "robot-harness",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": "Genie Master-Harness",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "279131c1fd5be142",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "robot-harness",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "Genie Master-Harness",
+          "significance": 0.88,
+          "confidence": 0.95,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "지속적 다중 로봇 작업용 임바디드 연속 하네스 'Genie Master-Harness' 공개",
+          "detail_ko": "환경과 과제가 계속 바뀌는 현장에서 다중 로봇의 지속적 작업을 뒷받침하는 임바디드 연속 하네스 'Genie Master-Harness'가 arXiv에 공개됐어요. 핵심인 EEP(Embodied Execution Protocol)는 역량 호출, 정책 유도, 물리 피드백, 과제 연속성을 아우르는 확장형 양방향 인터페이스를 제공하며, 에이전트가 건네는 공간 단서와 객체 참조를 하위 정책이 직접 활용할 수 있도록 유도 인터페이스·시연 주석·정책 학습 입력을 공동 설계(co-design)했어요. 범용 추론 에이전트와 반응형 조작 정책 사이의 프로토콜과 공동 설계를 정면으로 제시해 로봇 하네스 아키텍처의 중요한 이정표가 되는 연구예요.",
+          "headline_en": "Genie Master-Harness introduces an embodied continual harness and EEP protocol for persistent multi-robot work",
+          "detail_en": "Genie Master-Harness defines the Embodied Execution Protocol (EEP), a bidirectional interface for capability invocation, policy guidance, physical feedback, and task continuity, co-designing guidance interfaces, annotations, and policy inputs.",
+          "keywords_hit": [],
+          "rationale": "양방향 실행 프로토콜(EEP)과 에이전트-정책 공동 설계를 제시한 다중 로봇 연속 하네스 핵심 논문.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "7c86bc9a780d",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "검증 가능한 물리 마일스톤으로 에이전틱 로봇 RL 커리큘럼 정체를 복구하는 'CADRE'"
+        },
+        {
+          "event_id": "7dd9d4b881ae",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "저비용 오픈 가중치 LLM으로 경쟁력 있는 로봇 에이전트를 구현하는 코드 실행 하네스 'ManipISA'"
+        },
+        {
+          "event_id": "78975430ab3b",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "자율 로봇 VLM·VLA 추론 및 데이터 중복 제거 시스템 파이프라인 서베이"
+        },
+        {
+          "event_id": "9217a48f4eea",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "RGB-D 재구성 시뮬레이션에서 실행 직전 액션 후보를 병렬 검증하는 'SimWorld as Policy'"
+        },
+        {
+          "event_id": "bd92effe1dde",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "강화학습으로 System 2 VLM 계획기와 System 1 저수준 정책을 정렬하는 'InSync'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-015",
+      "topic": "long-horizon-manip",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": "AutoStageRL",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "bafe0f1bd970d6ab",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "long-horizon-manip",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "AutoStageRL",
+          "significance": 0.7,
+          "confidence": 0.89,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "인간 영상 1편과 VLM으로 다기종 장시간 조작 RL을 학습하는 'AutoStageRL' 제안",
+          "detail_ko": "전문가의 수동 보상 설계 없이 인간 시연 영상 1편과 로봇 설명만으로 다양한 로봇 형태(embodiment)의 장시간 이동-조작 RL 정책을 학습하는 AutoStageRL이 공개됐어요. VLM을 활용해 긴 과제를 단계별 하위 과제로 자동 분해하고, 새 하위 스킬을 학습할 때 이전 스킬이 망가지지 않도록 보상과 학습을 연결하는 구조를 취해요. 새 로봇 플랫폼이나 새 장기 과제를 도입할 때 에이전트가 하위 RL 스킬을 자동 생성·적응시키는 파이프라인으로 참고 가치가 커요.",
+          "headline_en": "AutoStageRL converts a single human video into long-horizon cross-embodiment loco-manipulation RL policies",
+          "detail_en": "AutoStageRL leverages a VLM to turn one human video and a robot description into staged reinforcement learning policies for long-horizon loco-manipulation across embodiments without manual reward shaping.",
+          "keywords_hit": [
+            "long-horizon"
+          ],
+          "rationale": "VLM 기반 단계 분해로 인간 영상 1편에서 다기종 장시간 RL 정책을 자동 생성하는 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": []
+    },
+    {
+      "cluster_id": "2026-12-08-am-016",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "RouteTrap",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "def6dd4850e79f98",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "RouteTrap",
+          "significance": 0.63,
+          "confidence": 0.88,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "MoE 기반 VLA 로봇 정책의 라우팅 악용 시각 백도어 'RouteTrap' 분석",
+          "detail_ko": "입력 의존적 전문가 라우팅을 사용하는 MoE(Mixture-of-Experts) VLA 정책에서 시각 트리거로 폐루프 작업 실패를 유도하는 라우팅 인식 백도어 프레임워크 RouteTrap이 공개됐어요. 정상 입력에서의 높은 과제 성공률만으로는 시각 트리거 존재 시 전문가 라우팅과 연산의 무결성을 보장할 수 없음을 실증해요. MoE 구조 VLA를 실세계 로봇에 배포할 때 라우팅 무결성 검증과 보안 감사가 필요함을 환기하는 연구예요.",
+          "headline_en": "RouteTrap exposes routing-aware visual backdoors in MoE VLA robot policies",
+          "detail_en": "RouteTrap investigates how input-dependent expert routing in MoE VLA policies can be exploited by visual triggers to cause closed-loop task failure while preserving clean-task performance.",
+          "keywords_hit": [
+            "VLA"
+          ],
+          "rationale": "MoE 구조 VLA 정책의 시각 백도어 취약점을 분석한 로보틱스 모델 보안 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "a91864593629",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "미래 월드 변화 신호로 액션 관련 인지를 접지하는 월드 액션 모델 'FWC-WAM'"
+        },
+        {
+          "event_id": "97b2a4983d6c",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "고속 비전·물체 운동 추정으로 빠르게 가속하는 물체를 파지하는 VLA 'PEACH'"
+        },
+        {
+          "event_id": "95dc47ef05b0",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "단일 패스 깊이 기하 가이드를 결합한 상호작용 인식 로봇 월드 모델 'GRIPWorld'"
+        },
+        {
+          "event_id": "1ab5182916c2",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "월드 액션 모델(WAM)의 리플레이 없는 연속 모방학습과 모듈별 망각 분석"
+        },
+        {
+          "event_id": "38af6712becc",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "플로우를 한 번 계산해 여러 액션 청크에 재사용하는 제로-스텝 정책 '0-Flow'"
+        },
+        {
+          "event_id": "4b0f89144c86",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "인지 신뢰도를 반영한 험지 보행용 불확실성 인식 월드 모델 'UA-WMP'"
+        },
+        {
+          "event_id": "24ce88e6889d",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "결함 위치 파악·역의존성 추론 기반 가구 수리 VLA 'Repair2Skill'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-017",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "EleNav",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "5663de8f7358b410",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "EleNav",
+          "significance": 0.6,
+          "confidence": 0.87,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "코드 월드모델 기반 엘리베이터 소셜 내비게이션 제로샷 전이 'EleNav' 제안",
+          "detail_ko": "좁은 출입구와 짧은 시간 창 안에서 보행자와 통행 우선순위를 조율해야 하는 동적 엘리베이터 환경의 소셜 내비게이션 프레임워크 EleNav가 공개됐어요. 코드 월드모델(Code World Model)을 활용해 시뮬레이션에서만 학습한 예의 바른 주행 정책을 실제 로봇에 제로샷(zero-shot)으로 전이해요. 인간 공존 환경에서 월드모델 기반 시뮬레이션 학습으로 실세계 전이를 달성한 사례예요.",
+          "headline_en": "EleNav achieves sim-to-real zero-shot social navigation in elevators with a code world model",
+          "detail_en": "EleNav trains courteous pedestrian-aware navigation for dynamic elevator scenes entirely in simulation using a code world model and transfers zero-shot to a real robot.",
+          "keywords_hit": [],
+          "rationale": "코드 월드모델 기반 시뮬레이션-실세계 제로샷 소셜 내비게이션 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "a91864593629",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "미래 월드 변화 신호로 액션 관련 인지를 접지하는 월드 액션 모델 'FWC-WAM'"
+        },
+        {
+          "event_id": "97b2a4983d6c",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "고속 비전·물체 운동 추정으로 빠르게 가속하는 물체를 파지하는 VLA 'PEACH'"
+        },
+        {
+          "event_id": "95dc47ef05b0",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "단일 패스 깊이 기하 가이드를 결합한 상호작용 인식 로봇 월드 모델 'GRIPWorld'"
+        },
+        {
+          "event_id": "1ab5182916c2",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "월드 액션 모델(WAM)의 리플레이 없는 연속 모방학습과 모듈별 망각 분석"
+        },
+        {
+          "event_id": "38af6712becc",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "플로우를 한 번 계산해 여러 액션 청크에 재사용하는 제로-스텝 정책 '0-Flow'"
+        },
+        {
+          "event_id": "4b0f89144c86",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "인지 신뢰도를 반영한 험지 보행용 불확실성 인식 월드 모델 'UA-WMP'"
+        },
+        {
+          "event_id": "24ce88e6889d",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "결함 위치 파악·역의존성 추론 기반 가구 수리 VLA 'Repair2Skill'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-018",
+      "topic": "vla-as-tool",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": "Sight-RLT",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "121c1e58c2e52e59",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "vla-as-tool",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "Sight-RLT",
+          "significance": 0.67,
+          "confidence": 0.89,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "동결 VLA에서 제어 핵심 RL 토큰을 추출하는 'Sight-RLT' 제안",
+          "detail_ko": "동결된 VLA 모델의 내부 특징에서 미세 조작 온라인 강화학습에 꼭 필요한 제어 관련 정보를 추출·집계하는 프레임워크 Sight-RLT가 공개됐어요. 단순히 은닉 특징을 복원하는 방식의 한계를 넘어 은닉 풀링(hidden pooling)을 핵심 리드아웃으로 삼아 경량 제어기가 VLA 표현을 효과적으로 활용하도록 설계했어요. 대형 VLA를 재학습하지 않고 경량 온라인 RL 하위 정책과 결합해 정밀 조작 성능을 끌어올리는 실용적 방법론이에요.",
+          "headline_en": "Sight-RLT extracts control-oriented RL tokens from frozen VLA features",
+          "detail_en": "Sight-RLT uses hidden pooling to extract and aggregate control-relevant readouts from frozen VLA models, enabling lightweight online reinforcement learning controllers for fine manipulation.",
+          "keywords_hit": [
+            "VLA"
+          ],
+          "rationale": "동결된 VLA 특징을 경량 온라인 RL 제어기로 연결하는 연구로 harnesses(vla-as-tool)에 해당.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "eba701a7f942",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "상위 VLM 오케스트레이터 계층 안에서 자체 VLA를 자가 학습시키는 로컬 에이전트 'PAT'"
+        },
+        {
+          "event_id": "9c4960c7ef86",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "언어 유래 가치 맵으로 생성형 정책을 추론 시점에 조향하는 'LangSteer'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-019",
+      "topic": "roboprobe",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": null,
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "5d09975d4c5248cb",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "roboprobe",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": null,
+          "significance": 0.56,
+          "confidence": 0.86,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "시각-언어 내비게이션 정지 오류 정밀 진단 원장 기법 제안",
+          "detail_ko": "자연어 경로 지시를 수행하는 로봇이 언제 멈춰야 하는지와 어떤 오류가 정지 결정을 바꾸는지 진단하는 에피소드별 감사 원장 기법이 공개됐어요. 성공 구역 미진입, 진입 후 구역 밖 정지, 과주행 후 내부 정지 등 세 가지 실패 유형을 분리해 Room-Across-Room 시연에서 분석한 결과, 병목은 지시문 문구가 아니라 검색 프로토콜에 있음을 밝혔어요. 임바디드 에이전트 평가에서 단순 성공률을 넘어 실패 원인을 세분화하는 진단 방법론으로 참고할 만해요.",
+          "headline_en": "Exact stopping diagnostics audit Vision-and-Language Navigation failure modes",
+          "detail_en": "Using a per-episode ledger on Room-Across-Room demonstrations, this work separates three VLN stopping failure modes and finds the bottleneck lies in the retrieval protocol rather than instruction wording.",
+          "keywords_hit": [],
+          "rationale": "시각-언어 내비게이션의 종료 판정 오류를 감사하는 진단·평가 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "9326d907d9b8",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "VLA·WAM 개입 시점과 도구 호출 복구 궤적을 쌍으로 담은 데이터셋 'RoboIntervene'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-020",
+      "topic": "robot-harness",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": "BennuFork",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "cdda2805d5719c3b",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "robot-harness",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "BennuFork",
+          "significance": 0.84,
+          "confidence": 0.94,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "개발 시점 코딩 에이전트 병렬 포크로 LLM-프리 로봇 정책을 만드는 'BennuFork' 공개",
+          "detail_ko": "매 스텝 대형 모델을 호출해 추론 시점 연산을 소모하는 대신, 개발 시점에 코딩 에이전트 세션을 병렬로 분기(fork)해 LLM 없는 로봇 제어기를 작성하는 BennuFork가 공개됐어요. 핵심 프로토콜 'Sprout-and-Graft'는 과제당 장기 실행 트렁크(trunk) 세션이 정체될 때 동결된 코드에서 서로 다른 브리프를 가진 새 에이전트(sprout)를 포크해 트렁크의 결론을 검증 가능한 가설로 다루게 해요. 추론 지연·비용 없이 프론티어 코딩 에이전트의 탐색 능력을 로봇 정책 개발로 전환하는 새로운 하네스 패러다임을 제시해요.",
+          "headline_en": "BennuFork scales parallel coding-agent forks at development time to produce LLM-free robot policies",
+          "detail_en": "BennuFork shifts frontier model compute to development time via its Sprout-and-Graft protocol, forking parallel coding-agent sprouts from stalled trunk sessions to synthesize LLM-free robot controllers.",
+          "keywords_hit": [],
+          "rationale": "코딩 에이전트 병렬 포크(Sprout-and-Graft)로 LLM-프리 로봇 정책을 합성하는 혁신적 로봇 하네스 논문.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "7c86bc9a780d",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "검증 가능한 물리 마일스톤으로 에이전틱 로봇 RL 커리큘럼 정체를 복구하는 'CADRE'"
+        },
+        {
+          "event_id": "7dd9d4b881ae",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "저비용 오픈 가중치 LLM으로 경쟁력 있는 로봇 에이전트를 구현하는 코드 실행 하네스 'ManipISA'"
+        },
+        {
+          "event_id": "78975430ab3b",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "자율 로봇 VLM·VLA 추론 및 데이터 중복 제거 시스템 파이프라인 서베이"
+        },
+        {
+          "event_id": "9217a48f4eea",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "RGB-D 재구성 시뮬레이션에서 실행 직전 액션 후보를 병렬 검증하는 'SimWorld as Policy'"
+        },
+        {
+          "event_id": "bd92effe1dde",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "강화학습으로 System 2 VLM 계획기와 System 1 저수준 정책을 정렬하는 'InSync'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-021",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "MaD-WAM",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "a2e181186d9eba1a",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "MaD-WAM",
+          "significance": 0.72,
+          "confidence": 0.9,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "통합 마스크 이산 월드-액션 모델 'MaD-WAM' 공개",
+          "detail_ko": "시각 동역학 예측과 로봇 행동 제어를 공유 비디오-액션 시퀀스의 조건부 완성 문제로 통합한 마스크 이산 월드-액션 모델 MaD-WAM이 공개됐어요. 단일 트랜스포머가 공유 범주형 예측기로 이산 비디오 토큰과 액션 토큰을 함께 복원하며, 이를 통해 양방향 조건부 완성을 하나의 생성 메커니즘 안에서 처리해요. 예측과 제어를 별도 헤드로 나누지 않고 통합 생성 백본으로 묶으려는 차세대 WAM 아키텍처 흐름을 보여줘요.",
+          "headline_en": "MaD-WAM unifies visual dynamics and robot control via masked discrete world-action modeling",
+          "detail_en": "MaD-WAM formulates prediction and control as conditional completion of a shared discrete video-action token sequence using a single Transformer with a shared categorical predictor.",
+          "keywords_hit": [],
+          "rationale": "단일 트랜스포머로 이산 비디오·액션 토큰을 양방향 완성하는 통합 월드-액션 모델 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "a91864593629",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "미래 월드 변화 신호로 액션 관련 인지를 접지하는 월드 액션 모델 'FWC-WAM'"
+        },
+        {
+          "event_id": "97b2a4983d6c",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "고속 비전·물체 운동 추정으로 빠르게 가속하는 물체를 파지하는 VLA 'PEACH'"
+        },
+        {
+          "event_id": "95dc47ef05b0",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "단일 패스 깊이 기하 가이드를 결합한 상호작용 인식 로봇 월드 모델 'GRIPWorld'"
+        },
+        {
+          "event_id": "1ab5182916c2",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "월드 액션 모델(WAM)의 리플레이 없는 연속 모방학습과 모듈별 망각 분석"
+        },
+        {
+          "event_id": "38af6712becc",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "플로우를 한 번 계산해 여러 액션 청크에 재사용하는 제로-스텝 정책 '0-Flow'"
+        },
+        {
+          "event_id": "4b0f89144c86",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "인지 신뢰도를 반영한 험지 보행용 불확실성 인식 월드 모델 'UA-WMP'"
+        },
+        {
+          "event_id": "24ce88e6889d",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "결함 위치 파악·역의존성 추론 기반 가구 수리 VLA 'Repair2Skill'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-022",
+      "topic": "perception-tools",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": "AP-SysID",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "29d3957472d5f168",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "perception-tools",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "AP-SysID",
+          "significance": 0.64,
+          "confidence": 0.88,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "정밀 조작을 위한 6만 파라미터 경량 능동 물리 식별 모듈 'AP-SysID' 제안",
+          "detail_ko": "겉보기가 같아도 질량 분포와 마찰력이 다른 물체를 정밀 조작하기 위해 물리 식별과 행동 계획을 분리한 모듈형 프레임워크 AP-SysID가 제안됐어요. 6만(60K) 파라미터 미만의 경량 MLP를 사용해 '상호작용-식별-계획' 원칙에 따라 상호작용 이력에서 마찰력과 평면 질량 중심을 온라인으로 추정해요. 정적 RGB 관측만으로는 알 수 없는 물리 속성을 경량 도구 모듈로 분리해 상위 플래너·하네스에 넘겨주는 perception-as-tools 설계로 유용해요.",
+          "headline_en": "AP-SysID decouples active online physical identification from manipulation planning with a sub-60K MLP",
+          "detail_en": "Following an interact-identify-plan principle, AP-SysID uses a lightweight MLP under 60K parameters to estimate friction and planar center of mass from interaction history separately from downstream planning.",
+          "keywords_hit": [],
+          "rationale": "물리 속성 식별을 60K 미만 경량 모듈로 분리해 조작 계획에 제공하는 perception-as-tools 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "4b0639ca0d7b",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "제로샷 VLM 공간 추론·능동 인지 기반 혼잡 장면 파지 후 인출(Post-Grasp Retrieval)"
+        },
+        {
+          "event_id": "7ab90b6876fe",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "로봇 팔 스윕 자가 캘리브레이션·정규 3D 리프팅 기반 카메라 전이 'Wand3D'"
+        },
+        {
+          "event_id": "fa3f70cf3bda",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "1인칭 인간 영상에서 3D 관절 어포던스·궤적을 학습하는 'EgoArt'"
+        },
+        {
+          "event_id": "b1e5cc8d0afc",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "SAM 3·SAM 3D·SAM-6D와 품질-다양성 탐색으로 미지 물체 파지를 6분 만에 자율 학습"
+        },
+        {
+          "event_id": "3e687b72f658",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "VLM·이미지 생성기 프리뷰를 실행 가능한 정리 포즈로 컴파일하는 'OrganizeIt'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-023",
+      "topic": "unassigned",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "STIER",
+      "occurred_at": "2026-12-07T14:00:00+09:00",
+      "items": [
+        {
+          "item_id": "0568e6213b8903f8",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": null,
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "STIER",
+          "significance": 0.63,
+          "confidence": 0.88,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "로봇 학습용 스테레오 앵커 4D 손 복원 프레임워크 'STIER' 제안",
+          "detail_ko": "고비용 텔레오퍼레이션 없이 1인칭 인간 영상에서 공간적으로 정확한 손 움직임 라벨을 추출하기 위한 STIER가 공개됐어요. 단안 복원의 절대 스케일·깊이 모호성을 해결하기 위해 보정된 스테레오 뷰의 기하 제약을 활용하며, 다양한 기기와 시점·시간에 걸쳐 착용자 손의 정체성 연관을 유지하는 메트릭 4D 손 복원을 수행해요. 인간 1인칭 영상을 로봇 조작 파운데이션 모델 학습 데이터로 확장하는 데이터 파이프라인 기술로 주목할 만해요.",
+          "headline_en": "STIER performs stereo-anchored metric 4D hand reconstruction from egocentric video for robot learning",
+          "detail_en": "STIER uses calibrated stereo geometric constraints and cross-view wearer-hand association to recover metric 4D hand motion from egocentric videos as scalable supervision for robot learning.",
+          "keywords_hit": [],
+          "rationale": "1인칭 인간 영상에서 로봇 학습용 정밀 4D 손 동작 라벨을 추출하는 데이터·인지 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "5d11533142cf",
+          "occurred_at": "2026-12-05T18:00:00+09:00",
+          "headline_ko": "UC Berkeley BAIR, 경험적 ML 연구 자동화 검증 벤치마크 'FantasticML' 공개"
+        },
+        {
+          "event_id": "2ef3c339e460",
+          "occurred_at": "2026-12-05T03:24:42+09:00",
+          "headline_ko": "Latent Space, AI 모델 리더보드 'Artificial Analysis v5' 개편 배경 대담"
+        },
+        {
+          "event_id": "a4123720fb6d",
+          "occurred_at": "2026-12-05T02:49:23+09:00",
+          "headline_ko": "NVIDIA, 오픈 모델 추론 처리량 2배 향상을 지원하는 'NIM Tuning' 소개"
+        },
+        {
+          "event_id": "26abc460c538",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "목표·실행 수준 지시를 쌍으로 담은 33,365건 실물 휴머노이드 조작 데이터셋 'HuGEM'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-024",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "DPC",
+      "occurred_at": "2026-12-05T03:41:07+09:00",
+      "items": [
+        {
+          "item_id": "88823fed4713545e",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "DPC",
+          "significance": 0.7,
+          "confidence": 0.89,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "비디오 생성 모델을 JEPA형 월드모델로 전환하는 'Denoising Predictive Coding' 제안",
+          "detail_ko": "픽셀 공간이나 사전 고정된 복원용 VAE 특징 위에서 예측하던 기존 확률적 월드모델의 한계를 넘어, 표현과 동역학을 엔드투엔드로 함께 학습하는 DPC(Denoising Predictive Coding)가 공개됐어요. 비디오 생성 모델을 JEPA(Joint-Embedding Predictive Architecture) 형태의 월드모델로 전환해 부분 관측 환경의 고수준 구조를 포착하도록 설계했어요. 정책 학습과 플래닝에 쓸 수 있는 차세대 잠재 월드모델 표현 학습 방향을 제시하는 연구예요.",
+          "headline_en": "Denoising Predictive Coding turns video generative models into end-to-end JEPA world models",
+          "detail_en": "DPC converts a video generative model into a Joint-Embedding Predictive Architecture so stochastic world-model representations are learned end-to-end with dynamics rather than fixed VAE features.",
+          "keywords_hit": [],
+          "rationale": "비디오 생성 모델을 엔드투엔드 JEPA 월드모델로 전환하는 연구로 embodied_models에 해당.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "d67bf4942bcc",
+          "occurred_at": "2026-12-03T17:23:13+09:00",
+          "headline_ko": "궤적 단계 인식을 SFT·RL 2단계 학습에 결합한 효율적 VLA 학습 'StriPE'"
+        },
+        {
+          "event_id": "f45e7d3a89c9",
+          "occurred_at": "2026-12-03T17:51:17+09:00",
+          "headline_ko": "단일 로봇 학습 정책을 미지 로봇·카메라에 제로샷 전이하는 'CrossWAM'"
+        },
+        {
+          "event_id": "c6cc4786d1ac",
+          "occurred_at": "2026-12-03T18:20:34+09:00",
+          "headline_ko": "민첩한 휴머노이드 제어를 위한 미분 가능 월드 모델의 1차 기울기 왜곡 해소"
+        },
+        {
+          "event_id": "c3ce5b074de3",
+          "occurred_at": "2026-12-03T22:04:10+09:00",
+          "headline_ko": "784개 정책 분석: 모방·VLA 정책 실패의 74~95%는 접촉이 아닌 자유 공간 이동 구간에서 발생"
+        },
+        {
+          "event_id": "16b5e358bae6",
+          "occurred_at": "2026-12-03T22:43:02+09:00",
+          "headline_ko": "VLM 사전학습 역량이 VLA 액션 성능으로 얼마나 전이되는지 해부한 'VLM-VLA'"
+        },
+        {
+          "event_id": "3f1ea71e4604",
+          "occurred_at": "2026-12-03T23:01:56+09:00",
+          "headline_ko": "제어 스텝별 추론 시점·내용·길이를 동적 조절하는 적응형 CoT VLA"
+        },
+        {
+          "event_id": "874c26fb537e",
+          "occurred_at": "2026-12-03T23:23:46+09:00",
+          "headline_ko": "시각 진척도 혼동(aliasing)을 해소하는 VLA·1인칭 영상 통합 학습 'CREST'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-025",
+      "topic": "long-horizon-manip",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": "TempoLAM",
+      "occurred_at": "2026-12-05T03:10:48+09:00",
+      "items": [
+        {
+          "item_id": "b3777f4db5c8c0a8",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "long-horizon-manip",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "TempoLAM",
+          "significance": 0.73,
+          "confidence": 0.91,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "이벤트 유지·적응형 템포 정렬 장시간 조작 프레임워크 'TempoLAM' 공개",
+          "detail_ko": "하나의 의미적 이벤트가 여러 액션 청크에 걸쳐 이어지고 실행 템포도 상호작용 상태에 따라 달라지는 장시간 조작 문제를 다루는 TempoLAM이 공개됐어요. 인과적 이벤트 콘텐츠 인코더(ECE)가 현재 관측·지시문·과거 이벤트 메모리를 바탕으로 활성 이벤트를 안정적으로 유지하면서 적응형 시간 조건화를 결합해요. 장시간 조작에서 상위 이벤트 의도와 하위 액션 청크 사이의 시간축 불일치를 해소하는 구조로 로봇 하네스 실행 체이닝에 시사점이 커요.",
+          "headline_en": "TempoLAM aligns stable event content and adaptive temporal conditioning for long-horizon manipulation",
+          "detail_en": "TempoLAM introduces a causal Event Content Encoder using current observations, instructions, and past-event memory alongside adaptive temporal conditioning to bridge semantic events and multi-chunk execution.",
+          "keywords_hit": [
+            "long-horizon"
+          ],
+          "rationale": "장시간 조작에서 의미 이벤트 메모리와 다중 액션 청크 템포를 정렬하는 프레임워크 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "9912946e250c",
+          "occurred_at": "2026-12-04T02:02:40+09:00",
+          "headline_ko": "샘플링된 정책 경로를 무학습 접합해 새 실행 경로를 탐색하는 'Splicing'"
+        },
+        {
+          "event_id": "ab42ea473a34",
+          "occurred_at": "2026-12-03T14:00:00+09:00",
+          "headline_ko": "단계 주석 없는 시연에서 계약 기반 페이즈 그래프를 구축하는 'Situated Learning'"
+        },
+        {
+          "event_id": "35529ade0647",
+          "occurred_at": "2026-12-02T03:58:24+09:00",
+          "headline_ko": "객체 관계 추정으로 진척도 추적·재접지하는 장기 조작 정책 'Relate2Act'"
+        },
+        {
+          "event_id": "c844d119a315",
+          "occurred_at": "2026-12-02T14:00:00+09:00",
+          "headline_ko": "구간별 선형 혼합 쿠프만 연산자 기반 장기 시각-운동 정책 'MoK'"
+        },
+        {
+          "event_id": "d14d12b68445",
+          "occurred_at": "2026-12-02T14:00:00+09:00",
+          "headline_ko": "트리 구조 시간 계층 디퓨전 기반 장기 온라인 계획 'THD'"
+        },
+        {
+          "event_id": "d3c38f38a91a",
+          "occurred_at": "2026-12-02T14:00:00+09:00",
+          "headline_ko": "장기 기호 계획을 연속 로봇 자세로 선견 정제하는 'Plan2Pose'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-026",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "LiteVA",
+      "occurred_at": "2026-12-05T01:10:25+09:00",
+      "items": [
+        {
+          "item_id": "bb71dca919d69d66",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "LiteVA",
+          "significance": 0.65,
+          "confidence": 0.89,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "954만 파라미터 실시간 산업 조작 특화 비전-액션 정책 'LiteVA' 공개",
+          "detail_ko": "상위 스케줄러가 이미 과제를 지정하는 산업 워크셀 환경에서 수십억 파라미터 VLA의 자유 언어 그라운딩이 불필요하다는 점에 착안한 954만(9.54M) 파라미터 경량 정책 LiteVA가 공개됐어요. 자유 형식 언어 대신 정규 태스크 ID를 사용하고 사전학습된 ConvNeXt V2 Atto 인코더와 프리픽스 혼합 구조를 결합해 용량을 시각 인지 및 실시간 제어에 집중했어요. 상위 에이전트나 스케줄러가 태스크 ID만 내려주는 계층형 로봇 하네스에서 초경량 하위 정책 옵션으로 참고할 만해요.",
+          "headline_en": "LiteVA offers a 9.54M-parameter task-conditioned vision-action policy for real-time industrial manipulation",
+          "detail_en": "LiteVA replaces free-form language with a canonical task ID and pairs a pretrained ConvNeXt V2 Atto encoder with prefix mixture, focusing its 9.54M parameters on perception and real-time control.",
+          "keywords_hit": [
+            "VLA"
+          ],
+          "rationale": "자유 언어 대신 태스크 ID를 쓰는 9.54M 초경량 실시간 비전-액션 정책 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "d67bf4942bcc",
+          "occurred_at": "2026-12-03T17:23:13+09:00",
+          "headline_ko": "궤적 단계 인식을 SFT·RL 2단계 학습에 결합한 효율적 VLA 학습 'StriPE'"
+        },
+        {
+          "event_id": "f45e7d3a89c9",
+          "occurred_at": "2026-12-03T17:51:17+09:00",
+          "headline_ko": "단일 로봇 학습 정책을 미지 로봇·카메라에 제로샷 전이하는 'CrossWAM'"
+        },
+        {
+          "event_id": "c6cc4786d1ac",
+          "occurred_at": "2026-12-03T18:20:34+09:00",
+          "headline_ko": "민첩한 휴머노이드 제어를 위한 미분 가능 월드 모델의 1차 기울기 왜곡 해소"
+        },
+        {
+          "event_id": "c3ce5b074de3",
+          "occurred_at": "2026-12-03T22:04:10+09:00",
+          "headline_ko": "784개 정책 분석: 모방·VLA 정책 실패의 74~95%는 접촉이 아닌 자유 공간 이동 구간에서 발생"
+        },
+        {
+          "event_id": "16b5e358bae6",
+          "occurred_at": "2026-12-03T22:43:02+09:00",
+          "headline_ko": "VLM 사전학습 역량이 VLA 액션 성능으로 얼마나 전이되는지 해부한 'VLM-VLA'"
+        },
+        {
+          "event_id": "3f1ea71e4604",
+          "occurred_at": "2026-12-03T23:01:56+09:00",
+          "headline_ko": "제어 스텝별 추론 시점·내용·길이를 동적 조절하는 적응형 CoT VLA"
+        },
+        {
+          "event_id": "874c26fb537e",
+          "occurred_at": "2026-12-03T23:23:46+09:00",
+          "headline_ko": "시각 진척도 혼동(aliasing)을 해소하는 VLA·1인칭 영상 통합 학습 'CREST'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-027",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "AM-TEC",
+      "occurred_at": "2026-12-04T22:20:59+09:00",
+      "items": [
+        {
+          "item_id": "3e143f5cdf9b42df",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "AM-TEC",
+          "significance": 0.67,
+          "confidence": 0.89,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "VLA 다중 감각 토큰 전문가 선택 라우팅 기법 'AM-TEC' 제안",
+          "detail_ko": "VLA 모델에 다중 시점 영상이나 촉각 같은 사전학습 희소 모달리티를 추가할 때 오히려 성능이 떨어지는 현상을 해결하는 액션 관련 멀티모달 토큰 라우팅 기법 AM-TEC이 제안됐어요. 과제 단계마다 행동 생성에 중요한 감각 토큰이 달라진다는 점에 주목해 모든 감각 토큰을 균일 처리하는 대신 전문가 선택(Expert Choice) 방식으로 선별 라우팅해요. 멀티카메라·촉각 센서를 통합하는 범용 로봇 정책의 입력 효율과 성능을 끌어올리는 데 유용한 기법이에요.",
+          "headline_en": "AM-TEC routes action-relevant multimodal tokens via expert choice in VLA models",
+          "detail_en": "AM-TEC addresses performance drops from multi-view or scarce tactile inputs in VLAs by selectively routing action-relevant sensory tokens across task stages via expert choice.",
+          "keywords_hit": [
+            "VLA"
+          ],
+          "rationale": "VLA에서 다중 시점·촉각 토큰을 단계별로 선별 라우팅하는 멀티모달 효율화 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "d67bf4942bcc",
+          "occurred_at": "2026-12-03T17:23:13+09:00",
+          "headline_ko": "궤적 단계 인식을 SFT·RL 2단계 학습에 결합한 효율적 VLA 학습 'StriPE'"
+        },
+        {
+          "event_id": "f45e7d3a89c9",
+          "occurred_at": "2026-12-03T17:51:17+09:00",
+          "headline_ko": "단일 로봇 학습 정책을 미지 로봇·카메라에 제로샷 전이하는 'CrossWAM'"
+        },
+        {
+          "event_id": "c6cc4786d1ac",
+          "occurred_at": "2026-12-03T18:20:34+09:00",
+          "headline_ko": "민첩한 휴머노이드 제어를 위한 미분 가능 월드 모델의 1차 기울기 왜곡 해소"
+        },
+        {
+          "event_id": "c3ce5b074de3",
+          "occurred_at": "2026-12-03T22:04:10+09:00",
+          "headline_ko": "784개 정책 분석: 모방·VLA 정책 실패의 74~95%는 접촉이 아닌 자유 공간 이동 구간에서 발생"
+        },
+        {
+          "event_id": "16b5e358bae6",
+          "occurred_at": "2026-12-03T22:43:02+09:00",
+          "headline_ko": "VLM 사전학습 역량이 VLA 액션 성능으로 얼마나 전이되는지 해부한 'VLM-VLA'"
+        },
+        {
+          "event_id": "3f1ea71e4604",
+          "occurred_at": "2026-12-03T23:01:56+09:00",
+          "headline_ko": "제어 스텝별 추론 시점·내용·길이를 동적 조절하는 적응형 CoT VLA"
+        },
+        {
+          "event_id": "874c26fb537e",
+          "occurred_at": "2026-12-03T23:23:46+09:00",
+          "headline_ko": "시각 진척도 혼동(aliasing)을 해소하는 VLA·1인칭 영상 통합 학습 'CREST'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-028",
+      "topic": "robot-harness",
+      "domain": "harnesses",
+      "lab": null,
+      "event_type": "research",
+      "version": "AgentHOI",
+      "occurred_at": "2026-12-04T22:12:28+09:00",
+      "items": [
+        {
+          "item_id": "aa45d6368cfc0cb4",
+          "relevant": true,
+          "domain": "harnesses",
+          "entity_key": "robot-harness",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "AgentHOI",
+          "significance": 0.76,
+          "confidence": 0.92,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "제어기 재학습 없이 휴머노이드-물체 상호작용 스킬을 확장하는 'AgentHOI' 공개",
+          "detail_ko": "휴머노이드 로봇이 사전 정의된 스킬을 넘어 새로운 물체 상호작용을 수행하면서도 하위 제어기를 재학습하지 않도록 설계한 프롬프트 기반 에이전트 프레임워크 AgentHOI가 공개됐어요. 전방-후방 표현(forward-backward representations)과 비지도 강화학습으로 신체·물체 상태를 공유 잠재 공간에 임베딩한 상호작용 행동 파운데이션 모델(BFM)에 스킬 획득·재사용 에이전트를 결합해, 고유수용감각과 물체 포즈만으로 보상·목표·모션 프롬프트를 따르게 해요. 재학습 없는(training-free) 스킬 조합과 하위 BFM 프롬프팅 구조를 보여줘 휴머노이드 하네스 설계에 시사점이 커요.",
+          "headline_en": "AgentHOI pairs a promptable interaction behavior foundation model with an agent for humanoid-object interaction",
+          "detail_en": "AgentHOI integrates an unsupervised RL behavior foundation model using forward-backward representations with a skill-acquisition agent, following reward, goal, and motion prompts without retraining the controller.",
+          "keywords_hit": [],
+          "rationale": "제어기 재학습 없이 프롬프트 기반 BFM과 스킬 획득 에이전트를 결합한 휴머노이드 하네스 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "e88839cee200",
+          "occurred_at": "2026-12-03T16:41:55+09:00",
+          "headline_ko": "영속 Python 워크스페이스 코드 하네스로 인지 도구를 조합하는 VLM 'EviPilot'"
+        },
+        {
+          "event_id": "5d2a46dcfb6e",
+          "occurred_at": "2026-12-03T21:30:51+09:00",
+          "headline_ko": "배포 제어 대신 에이전트가 시뮬레이터를 구축해 정책을 개선하는 'Agentic Hill Climbing'"
+        },
+        {
+          "event_id": "96ca03747204",
+          "occurred_at": "2026-12-03T22:09:29+09:00",
+          "headline_ko": "로봇 하네스 개선을 위한 4단계 증거 기반 궤적 진단 워크플로"
+        },
+        {
+          "event_id": "6c6535a150d8",
+          "occurred_at": "2026-12-04T01:30:21+09:00",
+          "headline_ko": "오픈소스 모델 사후학습으로 로컬 실시간 로봇-유즈 에이전트를 구현한 'Fast-RUA'"
+        },
+        {
+          "event_id": "b308bb7d4801",
+          "occurred_at": "2026-12-04T03:43:37+09:00",
+          "headline_ko": "코딩 에이전트가 시뮬레이션 데이터 생성 코드를 반복 개선하는 'Agentic Data Curation'"
+        },
+        {
+          "event_id": "bd3b91362eeb",
+          "occurred_at": "2026-12-04T03:46:26+09:00",
+          "headline_ko": "프롬프트로 물리 기반 하드웨어 설계·제어기를 무학습 공동 최적화하는 'L2D'"
+        },
+        {
+          "event_id": "6f405d114621",
+          "occurred_at": "2026-12-04T03:58:38+09:00",
+          "headline_ko": "무학습 프론티어 모델과 로봇 하네스 결합 패러다임을 체계화한 'Agentic Policies' 튜토리얼"
+        },
+        {
+          "event_id": "8dfdf97e26cf",
+          "occurred_at": "2026-12-04T03:59:09+09:00",
+          "headline_ko": "VLA 내부 어텐션·밸류·은닉 상태 진화로 실패를 조기 예측하는 'WAIT' 내성 특징"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-029",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "Phi-WAM",
+      "occurred_at": "2026-12-04T13:13:08+09:00",
+      "items": [
+        {
+          "item_id": "920dfcba67760b88",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "Phi-WAM",
+          "significance": 0.72,
+          "confidence": 0.9,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "제어 핵심 전이 조건부 잠재 월드 액션 모델 'Φ-WAM' 제안",
+          "detail_ko": "로봇 조작을 위한 미래 예측 모델인 월드 액션 모델(WAM)이 배경이나 조명 변화 같은 제어 무관 정보까지 예측하거나 가림·접촉 모호성 아래에서 오차로 행동을 왜곡하는 문제를 겨냥한 Φ-WAM이 제안됐어요. 무엇을 예측할지와 예측된 미래가 행동 생성에 어떻게 개입해야 하는지를 함께 설계해, 제어에 직접 관련된 상태 전이에 조건화된 잠재 월드 액션 모델을 구성해요. VLA/WAM을 신뢰성 있는 하위 정책이나 예측 모듈로 쓸 때 예측 오차 전파를 줄이는 데 핵심적인 문제의식을 다뤄요.",
+          "headline_en": "Phi-WAM conditions latent world-action modeling on control-relevant transitions",
+          "detail_en": "Phi-WAM addresses control-irrelevant visual noise and prediction drift under occlusion or contact ambiguity by conditioning a latent world action model on control-relevant state transitions for robotic manipulation.",
+          "keywords_hit": [
+            "VLA"
+          ],
+          "rationale": "arXiv:2612.06836 중복 수집 건(제어 핵심 전이 조건부 잠재 월드 액션 모델 Φ-WAM).",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "d67bf4942bcc",
+          "occurred_at": "2026-12-03T17:23:13+09:00",
+          "headline_ko": "궤적 단계 인식을 SFT·RL 2단계 학습에 결합한 효율적 VLA 학습 'StriPE'"
+        },
+        {
+          "event_id": "f45e7d3a89c9",
+          "occurred_at": "2026-12-03T17:51:17+09:00",
+          "headline_ko": "단일 로봇 학습 정책을 미지 로봇·카메라에 제로샷 전이하는 'CrossWAM'"
+        },
+        {
+          "event_id": "c6cc4786d1ac",
+          "occurred_at": "2026-12-03T18:20:34+09:00",
+          "headline_ko": "민첩한 휴머노이드 제어를 위한 미분 가능 월드 모델의 1차 기울기 왜곡 해소"
+        },
+        {
+          "event_id": "c3ce5b074de3",
+          "occurred_at": "2026-12-03T22:04:10+09:00",
+          "headline_ko": "784개 정책 분석: 모방·VLA 정책 실패의 74~95%는 접촉이 아닌 자유 공간 이동 구간에서 발생"
+        },
+        {
+          "event_id": "16b5e358bae6",
+          "occurred_at": "2026-12-03T22:43:02+09:00",
+          "headline_ko": "VLM 사전학습 역량이 VLA 액션 성능으로 얼마나 전이되는지 해부한 'VLM-VLA'"
+        },
+        {
+          "event_id": "3f1ea71e4604",
+          "occurred_at": "2026-12-03T23:01:56+09:00",
+          "headline_ko": "제어 스텝별 추론 시점·내용·길이를 동적 조절하는 적응형 CoT VLA"
+        },
+        {
+          "event_id": "874c26fb537e",
+          "occurred_at": "2026-12-03T23:23:46+09:00",
+          "headline_ko": "시각 진척도 혼동(aliasing)을 해소하는 VLA·1인칭 영상 통합 학습 'CREST'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-030",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "Frozen Eyes",
+      "occurred_at": "2026-12-04T08:35:16+09:00",
+      "items": [
+        {
+          "item_id": "1dc090837683b64f",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "Frozen Eyes",
+          "significance": 0.66,
+          "confidence": 0.89,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "동결 시각 인코더를 192차원 단일 상태로 압축하는 고속 잠재 플래닝 'Frozen Eyes' 제안",
+          "detail_ko": "동결된 사전학습 시각 인코더 기반 월드모델이 조밀한 패치 특징을 상상 궤적 전체로 전파하면서 생기는 탐색 병목을 해소하는 Frozen Eyes가 공개됐어요. 시각 백본을 완전히 동결한 채 보상 없는 상호작용 데이터로 태스크별 어댑터와 행동 조건부 예측기를 공동 학습해 시각 특징을 단일 192차원 상태로 압축하고도 효과적인 잠재 플래닝이 가능함을 보였어요. 월드모델 기반 실시간 플래닝의 연산·지연 비용을 크게 줄이는 경량화 설계로 주목할 만해요.",
+          "headline_en": "Frozen Eyes compresses frozen visual features into a 192-D state for fast latent world-model planning",
+          "detail_en": "Frozen Eyes jointly trains a task adapter and action-conditioned predictor on reward-free interaction data to compress dense frozen visual encoder patches into a single 192-dimensional state for rapid planning.",
+          "keywords_hit": [],
+          "rationale": "동결 시각 인코더 기반 월드모델의 고속 잠재 플래닝(192차원 압축) 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "d67bf4942bcc",
+          "occurred_at": "2026-12-03T17:23:13+09:00",
+          "headline_ko": "궤적 단계 인식을 SFT·RL 2단계 학습에 결합한 효율적 VLA 학습 'StriPE'"
+        },
+        {
+          "event_id": "f45e7d3a89c9",
+          "occurred_at": "2026-12-03T17:51:17+09:00",
+          "headline_ko": "단일 로봇 학습 정책을 미지 로봇·카메라에 제로샷 전이하는 'CrossWAM'"
+        },
+        {
+          "event_id": "c6cc4786d1ac",
+          "occurred_at": "2026-12-03T18:20:34+09:00",
+          "headline_ko": "민첩한 휴머노이드 제어를 위한 미분 가능 월드 모델의 1차 기울기 왜곡 해소"
+        },
+        {
+          "event_id": "c3ce5b074de3",
+          "occurred_at": "2026-12-03T22:04:10+09:00",
+          "headline_ko": "784개 정책 분석: 모방·VLA 정책 실패의 74~95%는 접촉이 아닌 자유 공간 이동 구간에서 발생"
+        },
+        {
+          "event_id": "16b5e358bae6",
+          "occurred_at": "2026-12-03T22:43:02+09:00",
+          "headline_ko": "VLM 사전학습 역량이 VLA 액션 성능으로 얼마나 전이되는지 해부한 'VLM-VLA'"
+        },
+        {
+          "event_id": "3f1ea71e4604",
+          "occurred_at": "2026-12-03T23:01:56+09:00",
+          "headline_ko": "제어 스텝별 추론 시점·내용·길이를 동적 조절하는 적응형 CoT VLA"
+        },
+        {
+          "event_id": "874c26fb537e",
+          "occurred_at": "2026-12-03T23:23:46+09:00",
+          "headline_ko": "시각 진척도 혼동(aliasing)을 해소하는 VLA·1인칭 영상 통합 학습 'CREST'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-031",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": null,
+      "occurred_at": "2026-12-04T05:44:59+09:00",
+      "items": [
+        {
+          "item_id": "d4a32edfc633b79b",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": null,
+          "significance": 0.68,
+          "confidence": 0.9,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "물리 일관성 기반 VLA 학습-프리 시각 토큰 압축 기법 제안",
+          "detail_ko": "수십억 파라미터 VLA 백본의 조밀한 시각 토큰 처리 지연을 줄이기 위해, 기존 VLM식 시각 현저성(saliency)이나 텍스트-이미지 정렬 대신 물리 일관성(physical consistency)을 기준으로 토큰을 압축하는 학습-프리(training-free) 기법이 공개됐어요. 시각 중심 프루닝이 물리 제어에 필수적인 관측 정보를 놓칠 수 있다는 한계를 짚고 자원 제약 로봇에서의 실시간 배포 안정성을 높이는 데 초점을 맞췄어요. VLA 추론 지연을 줄이면서도 조작 강건성을 유지하려는 온보드 최적화 흐름에 맞닿아 있어요.",
+          "headline_en": "Physical consistency-guided training-free token compression for robust VLA models",
+          "detail_en": "Rather than relying on visual saliency or text-image alignment, this training-free token compression method preserves physically consistent visual tokens to cut VLA inference latency on resource-constrained robots.",
+          "keywords_hit": [
+            "training-free",
+            "VLA"
+          ],
+          "rationale": "자원 제약 로봇용 학습-프리 물리 일관성 기반 VLA 시각 토큰 압축 연구.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "d67bf4942bcc",
+          "occurred_at": "2026-12-03T17:23:13+09:00",
+          "headline_ko": "궤적 단계 인식을 SFT·RL 2단계 학습에 결합한 효율적 VLA 학습 'StriPE'"
+        },
+        {
+          "event_id": "f45e7d3a89c9",
+          "occurred_at": "2026-12-03T17:51:17+09:00",
+          "headline_ko": "단일 로봇 학습 정책을 미지 로봇·카메라에 제로샷 전이하는 'CrossWAM'"
+        },
+        {
+          "event_id": "c6cc4786d1ac",
+          "occurred_at": "2026-12-03T18:20:34+09:00",
+          "headline_ko": "민첩한 휴머노이드 제어를 위한 미분 가능 월드 모델의 1차 기울기 왜곡 해소"
+        },
+        {
+          "event_id": "c3ce5b074de3",
+          "occurred_at": "2026-12-03T22:04:10+09:00",
+          "headline_ko": "784개 정책 분석: 모방·VLA 정책 실패의 74~95%는 접촉이 아닌 자유 공간 이동 구간에서 발생"
+        },
+        {
+          "event_id": "16b5e358bae6",
+          "occurred_at": "2026-12-03T22:43:02+09:00",
+          "headline_ko": "VLM 사전학습 역량이 VLA 액션 성능으로 얼마나 전이되는지 해부한 'VLM-VLA'"
+        },
+        {
+          "event_id": "3f1ea71e4604",
+          "occurred_at": "2026-12-03T23:01:56+09:00",
+          "headline_ko": "제어 스텝별 추론 시점·내용·길이를 동적 조절하는 적응형 CoT VLA"
+        },
+        {
+          "event_id": "874c26fb537e",
+          "occurred_at": "2026-12-03T23:23:46+09:00",
+          "headline_ko": "시각 진척도 혼동(aliasing)을 해소하는 VLA·1인칭 영상 통합 학습 'CREST'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-032",
+      "topic": "vla-models",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "research",
+      "version": "Psi_0.1",
+      "occurred_at": "2026-12-04T04:05:29+09:00",
+      "items": [
+        {
+          "item_id": "9f8fb46c8a33ac8e",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": "vla-models",
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "research",
+          "version": "Psi_0.1",
+          "significance": 0.78,
+          "confidence": 0.92,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "장시간 휴머노이드 전신 조작 조향 VLA·월드모델 하이브리드 'Ψ0.1' 공개",
+          "detail_ko": "실시간 액션 청크 예측에 강한 VLA와 도메인 외 일반화에 강한 월드모델의 장점을 결합한 휴머노이드 파운데이션 모델 Ψ0.1이 공개됐어요. 시간 조건부 이미지 월드모델 예측기를 먼저 학습해 조향 가능성을 높였으며, 장시간 전신 이동-조작(loco-manipulation) 과제에서 최대 5분간의 자율 실행을 달성했다고 보고해요. 추론 지연이 긴 월드모델의 한계를 보완하면서 VLA의 OOD 취약점을 줄이는 하이브리드 설계로 휴머노이드 장기 제어 아키텍처에 시사점이 커요.",
+          "headline_en": "Psi_0.1 introduces a steerable hybrid humanoid VLA and world model for long-horizon loco-manipulation",
+          "detail_en": "Psi_0.1 combines VLA action-chunk efficiency with world-model generalization via a time-conditioned image world model predictor, enabling up to five minutes of autonomous execution on long-horizon whole-body humanoid loco-manipulation.",
+          "keywords_hit": [
+            "long-horizon",
+            "VLA"
+          ],
+          "rationale": "arXiv:2612.06431 중복 수집 건(장시간 휴머노이드 전신 조작 조향 하이브리드 모델 Ψ0.1).",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f3809c4e6eb2",
+          "occurred_at": "2026-12-05T00:30:06+09:00",
+          "headline_ko": "Multiverse Computing, 엣지 환경용 소형 피지컬 AI 모델 'Ash' 공개"
+        },
+        {
+          "event_id": "d67bf4942bcc",
+          "occurred_at": "2026-12-03T17:23:13+09:00",
+          "headline_ko": "궤적 단계 인식을 SFT·RL 2단계 학습에 결합한 효율적 VLA 학습 'StriPE'"
+        },
+        {
+          "event_id": "f45e7d3a89c9",
+          "occurred_at": "2026-12-03T17:51:17+09:00",
+          "headline_ko": "단일 로봇 학습 정책을 미지 로봇·카메라에 제로샷 전이하는 'CrossWAM'"
+        },
+        {
+          "event_id": "c6cc4786d1ac",
+          "occurred_at": "2026-12-03T18:20:34+09:00",
+          "headline_ko": "민첩한 휴머노이드 제어를 위한 미분 가능 월드 모델의 1차 기울기 왜곡 해소"
+        },
+        {
+          "event_id": "c3ce5b074de3",
+          "occurred_at": "2026-12-03T22:04:10+09:00",
+          "headline_ko": "784개 정책 분석: 모방·VLA 정책 실패의 74~95%는 접촉이 아닌 자유 공간 이동 구간에서 발생"
+        },
+        {
+          "event_id": "16b5e358bae6",
+          "occurred_at": "2026-12-03T22:43:02+09:00",
+          "headline_ko": "VLM 사전학습 역량이 VLA 액션 성능으로 얼마나 전이되는지 해부한 'VLM-VLA'"
+        },
+        {
+          "event_id": "3f1ea71e4604",
+          "occurred_at": "2026-12-03T23:01:56+09:00",
+          "headline_ko": "제어 스텝별 추론 시점·내용·길이를 동적 조절하는 적응형 CoT VLA"
+        },
+        {
+          "event_id": "874c26fb537e",
+          "occurred_at": "2026-12-03T23:23:46+09:00",
+          "headline_ko": "시각 진척도 혼동(aliasing)을 해소하는 VLA·1인칭 영상 통합 학습 'CREST'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-033",
+      "topic": "unassigned",
+      "domain": "ai_frontier",
+      "lab": "huggingface",
+      "event_type": "announcement",
+      "version": null,
+      "occurred_at": "2026-12-07T09:00:00+09:00",
+      "items": [
+        {
+          "item_id": "40bcf391c440e771",
+          "relevant": true,
+          "domain": "ai_frontier",
+          "entity_key": null,
+          "variant": null,
+          "lab": "huggingface",
+          "new_entity": null,
+          "event_type": "announcement",
+          "version": null,
+          "significance": 0.55,
+          "confidence": 0.75,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "Hugging Face, 'Harness Adapters for All, Now!' 공식 블로그 공개",
+          "detail_ko": "Hugging Face 공식 블로그에 'Harness Adapters for All, Now!' 포스트가 게시됐어요. 수집 피드 본문 요약이 비어 있어 세부 구현은 원문 확인이 필요하지만, 하네스 어댑터(Harness Adapters) 생태계 개방·확산을 알리는 공식 기술 공지로 아카이브해 둬요.",
+          "headline_en": "Hugging Face publishes 'Harness Adapters for All, Now!' blog post",
+          "detail_en": "Hugging Face published an official blog post titled 'Harness Adapters for All, Now!' (feed summary empty; details require viewing the post).",
+          "keywords_hit": [],
+          "rationale": "Hugging Face 공식 블로그의 하네스 어댑터 관련 공지(피드 요약 공란으로 0.55 기록).",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "5d11533142cf",
+          "occurred_at": "2026-12-05T18:00:00+09:00",
+          "headline_ko": "UC Berkeley BAIR, 경험적 ML 연구 자동화 검증 벤치마크 'FantasticML' 공개"
+        },
+        {
+          "event_id": "086165a4264f",
+          "occurred_at": "2026-12-04T13:16:07+09:00",
+          "headline_ko": "Latent Space, 팀 지식 베이스 연동 에이전트 'Grok Bot 1.0' 심층 대담"
+        },
+        {
+          "event_id": "2ef3c339e460",
+          "occurred_at": "2026-12-05T03:24:42+09:00",
+          "headline_ko": "Latent Space, AI 모델 리더보드 'Artificial Analysis v5' 개편 배경 대담"
+        },
+        {
+          "event_id": "a4123720fb6d",
+          "occurred_at": "2026-12-05T02:49:23+09:00",
+          "headline_ko": "NVIDIA, 오픈 모델 추론 처리량 2배 향상을 지원하는 'NIM Tuning' 소개"
+        },
+        {
+          "event_id": "26abc460c538",
+          "occurred_at": "2026-12-04T14:00:00+09:00",
+          "headline_ko": "목표·실행 수준 지시를 쌍으로 담은 33,365건 실물 휴머노이드 조작 데이터셋 'HuGEM'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-08-am-034",
+      "topic": "claude-code",
+      "domain": "ai_frontier",
+      "lab": "anthropic",
+      "event_type": "commentary",
+      "version": "Transcribe 2",
+      "occurred_at": "2026-12-08T06:46:56+09:00",
+      "items": [
+        {
+          "item_id": "ebacc5aff535fb1f",
+          "relevant": true,
+          "domain": "ai_frontier",
+          "entity_key": "claude-code",
+          "variant": null,
+          "lab": "anthropic",
+          "new_entity": null,
+          "event_type": "commentary",
+          "version": "Transcribe 2",
+          "significance": 0.35,
+          "confidence": 0.85,
+          "is_minor": false,
+          "official": false,
+          "headline_ko": "Simon Willison, Cohere Transcribe 2 오픈 음성 모델 공개 및 Claude Code 원격 개발 사례 공유",
+          "detail_ko": "Simon Willison이 Apache 2.0 라이선스로 공개된 Cohere Transcribe 2 음성인식 모델군(풀 4.32GB, 나노 933MB)을 활용해 실시간 전사 웹앱을 제작한 사례를 공유했어요. 모바일에서 소식을 접한 뒤 Claude Code Remote Control과 Claude Opus 5.5로 원격 코딩 세션을 실행해 앱을 구축한 워크플로우를 소개했어요. 커뮤니티 후기 글이므로 0.4 상한 규칙에 따라 참고 기록으로만 남겨요.",
+          "headline_en": "Simon Willison shares live transcription web app for Cohere Transcribe 2 built via Claude Code Remote Control",
+          "detail_en": "Simon Willison notes Cohere's Apache 2.0 Transcribe 2 speech-to-text models (4.32GB full, 933MB nano) and describes kicking off a Claude Code Remote Control session with Claude Opus 5.5 from his phone to build a live transcription app.",
+          "keywords_hit": [
+            "Anthropic / OpenAI"
+          ],
+          "rationale": "Cohere Transcribe 2 공개 소식과 Claude Code Remote Control 활용기를 다룬 커뮤니티 글(0.4 상한 적용).",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": []
+    }
+  ]
+}
