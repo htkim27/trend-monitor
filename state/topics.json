@@ -6,8 +6,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-08T07:05:41+09:00",
-    "status_ko": "다중 로봇 지속 작업을 위한 양방향 실행 프로토콜(EEP)과 에이전트-정책 공동 설계를 제시한 Genie Master-Harness와, 개발 시점 코딩 에이전트 병렬 포크(Sprout-and-Graft)로 LLM-프리 제어기를 만드는 BennuFork가 발표됐어요. 여기에 맥락 인식 실패 복구, 오픈-엔디드 모션 제어 SpecMotion, 프롬프트 기반 휴머노이드 AgentHOI, 고속 동역학에서의 직접 제어 vs 코드 정책 vs PPO 비교, VLM 통증 메모리 안전 예측까지 더해져 로봇 하네스의 프로토콜·개발 시점 합성·복구·안전 전 축이 한층 두꺼워졌어요."
+    "last_update_at": "2026-12-09T07:06:01+09:00",
+    "status_ko": "'단순 에이전트, 강한 도구' 철학으로 범용 코딩 에이전트를 장시간 모바일 조작 폐루프 제어기로 쓰는 CARIO, 가중치 동결 상태에서 재귀 에이전트가 공유 스킬·파이썬 도구·실행 설정을 개정하는 R²SI, 그리고 RUA의 80% 디코딩 지연 병목을 3D 적층 DRAM 칩과 하네스 공동 설계로 푸는 RUAcc-3D가 동시 발표됐어요. LLM 에이전트의 VLA 가중치 직접 패치, 피지컬 AI 추론 인프라 자가개선 Anydev-Auto, 순차 분해 탈옥 공격 분석, 무인 자동 리셋 Sisyphus, 단말-엣지-클라우드 분할 컴퓨팅 서베이까지 더해져 코딩 에이전트 중심 로봇 하네스의 실용화·자가진화·안전 경계가 전방위로 확장되고 있어요."
   },
   "roboprobe": {
     "slug": "roboprobe",
@@ -16,8 +16,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-08T07:05:41+09:00",
-    "status_ko": "자연어 경로 지시 수행 중 세 가지 정지 실패 유형을 에피소드별 원장으로 분리해 병목이 문구가 아닌 검색 프로토콜에 있음을 밝힌 VLN 정지 진단 연구가 공개됐어요. RoboIntervene·WET-OP Bench에 이어 단순 성공률을 넘어 세부 오류 원인을 감사하는 진단 방법론이 보강되고 있어요."
+    "last_update_at": "2026-12-09T07:06:01+09:00",
+    "status_ko": "VLM 기반 로봇-유즈 에이전트를 24개 양팔 조작·분포 이동·실패 복구 과제로 교차 진단하는 e2RUA와, 길이·각도·면적·부피 수치 제약 조작을 평가하는 20개 과제 벤치마크 RoboMetriX가 공개됐어요. 여기에 심투리얼 휴머노이드 벤치마크 Humanoid World, 대화형 참조 벤치마크 ERIBench, 단계별 실패 진단 PhaseDiag, 인간 인식 지표 AsimovBM까지 더해져 로봇 하네스 평가·진단 체계가 한층 세분화됐어요."
   },
   "long-horizon-manip": {
     "slug": "long-horizon-manip",
@@ -26,8 +26,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-08T07:05:41+09:00",
-    "status_ko": "의미적 이벤트 메모리와 다중 액션 청크 템포를 정렬하는 TempoLAM과, 인간 영상 1편·VLM으로 다기종 장시간 RL 정책을 자동 분해·학습하는 AutoStageRL이 공개됐어요. 직전 무학습 경로 접합 Splicing에 이어 장시간 조작의 시간축 정렬과 자동 단계 분해 연구가 함께 진전되고 있어요."
+    "last_update_at": "2026-12-09T07:06:01+09:00",
+    "status_ko": "월드모델 다중 지평 예측으로 16스텝 명목 계획의 잔차 플로우 스킬 전문가와 재계획 시점을 라우팅하는 W-MoE, 동일 의미 지시문 재표현만으로 플래너가 실패하는 취약성 분석, 그리고 JEPA 월드모델의 장시간 목표 성능 급락(92%→17%) 원인을 규명한 학습-프리 플래닝 연구가 공개됐어요. 여기에 순응형 능동 리더 글러브 기반 Dex-DAgger까지 더해져 장시간 조작의 계획 안정성·적응형 청킹·인간 개입 보정이 함께 보강되고 있어요."
   },
   "robot-memory": {
     "slug": "robot-memory",
@@ -36,8 +36,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-08T07:05:41+09:00",
-    "status_ko": "계층적 메모리에서 결정 모델 기반 점진 검색으로 VLM 플래닝과 메모리 탐색을 분리한 DrillMem과, 조밀한 3D 지도 대신 특징 공간 동적 공간 메모리를 쓰는 DejaVenu가 공개됐어요. 임바디드 에이전트 재귀적 자기개선 실증 서베이까지 더해져 메모리 검색 비용 절감과 장기 자가 개선 구조가 본격 정립되고 있어요."
+    "last_update_at": "2026-12-09T07:06:01+09:00",
+    "status_ko": "과거 공간 경험을 객체 정체성·시공간 궤적·언어 언급으로 묶어 지시문으로 직접 조회하는 LISM과, 잠재 월드모델에 5스텝마다 예측 오차를 갱신하는 행동 게이트 외부 메모리를 붙인 온라인 재계획 기법이 공개됐어요. LLM 추론과 소형 모델 학습을 결합한 오픈월드 지식 진화 PFKE까지 더해져, 재학습 없이 에피소드·공간 경험을 축적·조회하는 메모리 구조가 정교해지고 있어요."
   },
   "vla-as-tool": {
     "slug": "vla-as-tool",
@@ -46,8 +46,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-08T07:05:41+09:00",
-    "status_ko": "액션-투-액션 어텐션으로 VLA 폐루프 실패를 저비용 온라인 탐지하는 TRACE, 추론 시점 충돌 회피 재계획 CoRGI, 생성형 월드모델 기반 예측 안전 필터링, 동결 VLA에서 RL 제어 토큰을 뽑는 Sight-RLT가 연이어 발표됐어요. 동결 VLA·WAM을 하위 정책 도구로 호출할 때의 실시간 감시·충돌 보정·안전 필터·경량 온라인 RL 결합 계층이 빠르게 완성되고 있어요."
+    "last_update_at": "2026-12-09T07:06:01+09:00",
+    "status_ko": "System 1 VLA가 행동과 서브골 진척도를 공동 예측해 VLM과 주도권을 나누고 절차적 메모리를 재사용하는 MIRA, 수정 없이 임의 VLA 궤적을 읽어 가려진 이동 물체를 선제 포착하는 독립 월드모델 AnyWM, VLA 내부 어텐션 불확실성으로 추론 시점 행동을 보정하는 학습-프리 IAG, 동결 확산 정책 적응 기법 CleanGuide가 연이어 공개됐어요. 동결 VLA·확산 정책을 하위 도구로 호출하면서 진척 피드백·외부 월드모델·어텐션 보정을 덧씌우는 모듈형 하네스 패턴이 뚜렷해지고 있어요."
   },
   "perception-tools": {
     "slug": "perception-tools",
@@ -56,8 +56,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-08T07:05:41+09:00",
-    "status_ko": "6만 파라미터 미만 경량 MLP로 상호작용 이력에서 마찰력과 평면 질량 중심을 온라인 추정해 행동 계획과 분리하는 AP-SysID가 제안됐어요. 3DWorld-Nav·Wand3D 등 시각·기하 도구 계층에 더해 정적 RGB로 알 수 없는 물리 속성 식별 도구까지 perception-as-tools 영역이 넓어지고 있어요."
+    "last_update_at": "2026-12-09T07:06:01+09:00",
+    "status_ko": "이미 학습된 기성(off-the-shelf) 로봇 정책을 새 현장에 배포할 때 비용 큰 롤아웃 없이 정책 자체 신호로 최적 외부 카메라 포즈를 사전 탐색하는 연구가 공개됐어요. 온라인 물리 속성 추정 AP-SysID와 3D 기하 도구 계층에 더해, 배포 전 카메라 시점 배치 자동화까지 perception-as-tools 영역이 넓어지고 있어요."
   },
   "gemini-robotics": {
     "slug": "gemini-robotics",
@@ -106,8 +106,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-08T07:05:41+09:00",
-    "status_ko": "VLA와 시간 조건부 이미지 월드모델을 결합해 휴머노이드 장시간 전신 조작 최대 5분 자율 실행을 보인 Ψ0.1을 비롯해, 제어 핵심 전이 기반 Φ-WAM, 통합 마스크 이산 MaD-WAM, JEPA형 월드모델 DPC, 192차원 압축 Frozen Eyes가 한꺼번에 공개됐어요. 여기에 GRACE-VLA, 물리 일관성 학습-프리 토큰 압축, 전문가 선택 라우팅 AM-TEC, 9.54M 경량 산업 정책 LiteVA, MoE 시각 백도어 RouteTrap까지 더해져 VLA·WAM의 하이브리드화·경량화·보안 검증이 다방면으로 진전되고 있어요."
+    "last_update_at": "2026-12-09T07:06:01+09:00",
+    "status_ko": "1만 시간 인간 1인칭 영상으로 사전학습해 라우티드 어텐션 행동 추론을 구현한 16B 휴머노이드 WAM 'WE-Dream', 33B 비디오 생성기를 디지털 트윈으로 물리 접지한 TwinWM, MeanFlow 원스텝 제어 Bridge-WAM, 저가 엣지용 원스텝 EdgeWAM이 한꺼번에 발표됐어요. 여기에 3D 공간 QA 56.5만 건 기반 SpaVLA, 사전학습 3D 게임 에이전트 제로샷 전이, 평생 온라인 RL 동적 MoE GrowMoE, π0.5 공간 일반화 Active Noise Maps, RoVLA·WorldBind·VM-VLA·KPE-AC·DiscoFlow까지 더해져 WAM 고속화·3D 접지·평생 학습 축이 폭발적으로 넓어지고 있어요."
   },
   "naver-physical-ai": {
     "slug": "naver-physical-ai",
@@ -124,10 +124,10 @@
     "title": "Unitree Robotics",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-04T07:06:49+09:00",
-    "status_ko": "Unitree Robotics의 공식 IsaacLab 기반 강화학습 저장소(unitree_rl_lab, ★1,483)에 최신 업데이트가 반영됐어요. 최근 Unitree G1 기반 텍스트-투-모션 물리 실행 가능성 진단 연구와 듀얼 G1 공동 운반 파이프라인에 이어 공식 시뮬레이션 RL 코드베이스도 꾸준히 갱신되고 있어요."
+    "last_update_at": "2026-12-09T07:06:01+09:00",
+    "status_ko": "522명 조종자·14만 2천 시퀀스의 BONES-SEED 데이터셋에서 리타게팅된 Unitree G1 궤적이 성별 96.0%, 조종자 재식별 97.2% Top-1을 유지한다는 분석과 함께, 16B 휴머노이드 WAM 'WE-Dream'의 단일 범용 정책 실로봇 평가 플랫폼으로도 Unitree G1이 활용됐어요. 공식 RL 저장소(unitree_rl_lab) 갱신과 맞물려 Unitree G1이 휴머노이드 데이터·파운데이션 모델 실증의 사실상 표준 하드웨어로 자리 잡고 있어요."
   },
   "yam-i2rt": {
     "slug": "yam-i2rt",
@@ -194,20 +194,20 @@
     "title": "MuJoCo / IsaacLab Sim",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-05T07:05:39+09:00",
-    "status_ko": "탐색적 시연 생성 파이프라인과 힘 피드백을 결합해 서브밀리미터 정밀 삽입을 통제 평가하는 시뮬레이션 벤치마크 FINEST가 공개됐어요. 직전 PIVOT·SplatSlopes에 이어 접촉 집약적 정밀 조립 영역의 시뮬레이션 평가 기준이 정교해지고 있어요."
+    "last_update_at": "2026-12-09T07:06:01+09:00",
+    "status_ko": "코딩 모델이 관절형 3D 에셋을 프로그램으로 작성하고 물리 시뮬레이터가 작동 가능성을 검증·피드백하는 RoboCodeVerse가 공개됐어요(시뮬레이터 제외 시 검증 통과율 51.0%→7.5%). 정밀 조립 벤치마크 FINEST에 이어 시뮬레이션 기반 로봇 조작 학습용 관절 에셋을 코드와 물리 검증 루프로 대량 확장하는 흐름이 가속되고 있어요."
   },
   "gemini": {
     "slug": "gemini",
     "title": "Gemini",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-03T07:07:01+09:00",
-    "status_ko": "Google DeepMind의 Gemini 4 Neon 발표 이후, 최근 AI Engineer CODE 대담을 통해 Gemini 4가 실제 소프트웨어 엔지니어링 작업을 수행하도록 사후학습(post-training)되는 방향이 공유됐어요. 고효율 추론과 엔지니어링 실행 역량을 갖춘 프론티어 백본으로 활용 폭이 넓어지고 있어요."
+    "last_update_at": "2026-12-09T07:06:01+09:00",
+    "status_ko": "Google DeepMind가 이미지 속 개별 요소를 분리·이동·크기 조절하며 장면 일관성을 유지하는 대화형 이미지 모델 'Nano Banana 3'를 Gemini 앱·API에 글로벌 배포했어요. 기존 Gemini 4 Neon의 소프트웨어 엔지니어링 추론 역량에 더해 멀티모달 시각 제어 API 라인업도 확장되고 있어요."
   },
   "claude": {
     "slug": "claude",
@@ -264,10 +264,10 @@
     "title": "OpenAI Codex / Agents",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-27T07:37:42+09:00",
-    "status_ko": "OpenAI가 macOS·Linux·Windows 전반에서 파일시스템·네트워크 제한을 강제하며 로컬 명령을 실행하는 'Codex 샌드박스' 내부 격리 구조를 공개했어요. 앞서 공개한 코딩 에이전트 연구 가속 실측 보고서('The jagged frontier')에 이어 실행 안전 경계 설계까지 1차 문서로 투명하게 공유하고 있어요."
+    "last_update_at": "2026-12-09T07:06:01+09:00",
+    "status_ko": "OpenAI가 코딩 에이전트 Codex를 활용해 소프트웨어 전반의 치명적 보안 취약점 위험을 평가하고 패치 배포 전 방어 수단을 검증하는 공동 대응 체계를 공개했어요. 앞서 공개한 샌드박스 격리 구조와 연구 가속 보고서에 이어 실전 보안 대응 영역으로 활용 범위를 넓히고 있어요."
   },
   "gemini-cli": {
     "slug": "gemini-cli",
