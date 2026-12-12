@@ -226,8 +226,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-12T07:05:03+09:00",
-    "status_ko": "OpenAI가 가장 난도 높은 작업을 겨냥한 신규 플래그십 모델 GPT-6.3 Astra를 공식 출시했고, Mozilla가 GPT-6 Cyber로 약 3주간 Firefox 버그 146건을 발견한 사례도 함께 공개했어요. 직전 Mazda 자동차 설계 협업에 이어 플래그십 세대 업그레이드와 대규모 보안·코드 검증 실적이 맞물리며 프론티어 에이전트 백본 상한이 한 단계 올라갔어요."
+    "last_update_at": "2026-12-13T07:01:34+09:00",
+    "status_ko": "OpenAI가 가장 난도 높은 작업을 겨냥한 신규 플래그십 모델 GPT-6.3 Astra를 공식 출시했고, 후속 매체·커뮤니티 정리를 통해 작업당 비용 3배 절감, 네이티브 오디오·비디오, 지속 모드(persistent mode) 및 Terminal-Bench 4.1 우위가 함께 확인됐어요. Artificial Analysis 기준 GPT-6.2 Astra 대비 약 4천 개 출력 토큰만 추가해 2점을 끌어올린 토큰 비용 효율이 부각되면서, 장기 실행 코딩·로봇 하네스의 최상위 백본 경쟁력이 한층 높아졌어요."
   },
   "qwen": {
     "slug": "qwen",
@@ -264,7 +264,7 @@
     "title": "OpenAI Codex / Agents",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-09T07:06:01+09:00",
     "status_ko": "OpenAI가 코딩 에이전트 Codex를 활용해 소프트웨어 전반의 치명적 보안 취약점 위험을 평가하고 패치 배포 전 방어 수단을 검증하는 공동 대응 체계를 공개했어요. 앞서 공개한 샌드박스 격리 구조와 연구 가속 보고서에 이어 실전 보안 대응 영역으로 활용 범위를 넓히고 있어요."
