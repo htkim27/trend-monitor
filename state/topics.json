@@ -154,7 +154,7 @@
     "title": "AgiBot (智元)",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-10T07:05:54+09:00",
     "status_ko": "AgiBot(智元) 공식 GitHub(AgibotTech)에서 C++ 기반 Agibot_D1_Max 저장소가 업데이트됐어요. 직전 덱스터러스 핸드 OmniHand Pro 2025 펌웨어(agilink_omnihand_pro_firmware)와 A3/A3U용 MuJoCo 모델 공개에 이어 하드웨어·SDK 오픈소스 활동이 꾸준히 이어지고 있어요."

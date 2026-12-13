@@ -1,32 +1,28 @@
 # 리딩 그룹 방향성 레이더 (Robotics & Frontier AI)
-기준일: 2026-11-30 (매주 월요일 오전 자동 갱신)
+기준일: 2026-12-14 (매주 월요일 오전 자동 갱신)
 
 ## 그룹 간 공통 흐름
-- **VLA·코드 하이브리드와 평가 하네스 표준화**: Ai2가 범용 VLA 시뮬레이션 평가 프레임워크(`vla-evaluation-harness`)를 공개하고(2026-11-27), 센스타임이 작업에 따라 VLA 동작 생성과 코드 제어를 선택하는 `SenseNova-RoboRSI-27B`를 내놓는 등(2026-11-30), 단일 VLA를 넘어 코드 제어·사전 예측 월드모델·표준 평가 하네스를 결합하는 흐름이 뚜렷해짐.
-- **전신 텔레오퍼레이션·시뮬레이션 RL 오픈소스 경쟁 가속**: Unitree(`Embodied Avatar V3.0 Guardian`), LimX(`tron2_rl_lab`), Booster(`booster_teleop`), NVIDIA(`isaac-sim/AutoData`) 등 주요 하드웨어·플랫폼 진영이 저지연 텔레오퍼레이션과 Isaac Lab·MuJoCo 기반 RL 학습 파이프라인을 빠르게 공개 중 (2026-11-24~27).
-- **에이전트 하네스·멀티 에이전트 실전 가이드 확산**: Hugging Face가 모델-하네스 맞춤 최적화(`Harness Adapters`, 11-20)와 멀티 에이전트 구축·평가 가이드(`Swarms, Flocks, Gangs`, 11-26)를, OpenAI가 `Codex 샌드박스` 격리 구조를(11-18) 공개하며 프론티어 에이전트 하네스 엔지니어링이 체계화됨.
+- **로봇-유즈 에이전트(RUA)·재귀 자가개선 하네스의 본격화**: 하네스 사전학습·통합·사후학습을 자동화한 `Robota-RSI`(RoboDojo 9.1%→49.4%, 2026-12-08, [arXiv](https://arxiv.org/abs/2612.13193v1)), 동결 가중치 위에서 스킬·도구·설정을 재귀 개선하는 `R²SI`(2026-12-07, [arXiv](https://arxiv.org/abs/2612.11024v1)), 이기종 범용 자가개선 하네스 `Kinex`(2026-12-09, [arXiv](https://arxiv.org/abs/2612.12448)), 행동 실행과 시각 정지를 분리한 비동기 3역할 하네스 `FlashRUA`(2026-12-09, [arXiv](https://arxiv.org/abs/2612.13580v1)), 코드 기반 실시간 제어 `PyRUA-Coder 1.0`(2026-12-11, [arXiv](https://arxiv.org/abs/2612.17172v1)) 등 12월 들어 프론티어 모델 기반 로봇 하네스가 정적 프롬프팅에서 **자가개선·비동기 실행·이기종 MCP 스킬 전이(`OpenSauce`, 2026-12-11)** 단계로 급격히 고도화됨.
+- **VLA·월드모델을 하위 도구로 제어·검증하는 계층 구조 정착**: 하위 VLA 궤적을 미리 검증해 불가 서브태스크를 기각하는 `Embodied Veto`(2026-12-08, [arXiv](https://arxiv.org/abs/2612.12911v1)), 월드모델 선예측으로 비동기 VLA 시차를 정렬하는 `WM4VLA`(2026-12-11, [arXiv](https://arxiv.org/abs/2612.17132v1)), 무학습 지시 재주입으로 동결 VLA 편향을 교정하는 기법(2026-12-09, [arXiv](https://arxiv.org/abs/2612.14234v1))과 장기 실로봇 자가개선 벤치마크 `Robot Daily Exam(RDE)`(2026-12-10, [arXiv](https://arxiv.org/abs/2612.15352v1)) 등이 이어지며 상위 추론기 + 하위 정책/월드모델 분리 패턴이 표준으로 자리잡음.
+- **프론티어 백본의 저비용·지속 실행 및 온디바이스 오픈 모델 도약**: OpenAI가 작업당 비용 3배 절감과 지속 모드(persistent mode)를 앞세운 `GPT-6.3 Astra`(2026-12-12, [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra))를 출시하고, Alibaba가 온디바이스 지능을 겨냥한 `Qwen 4`(2026-12-04, [HF Blog](https://huggingface.co/blog/qwen4))를, AllenAI가 3D 이해·접지 통합 오픈 VLM `Molmo 3`(2026-12-04, [HF Blog](https://huggingface.co/blog/allenai/molmo3))를 공개하며 클라우드·로컬 양쪽의 로봇 하네스 백본 선택지가 동시에 넓어짐.
 
 ## 주요 그룹별 현황
 ### Unitree Robotics (`lab:unitree`)
-- **최근 공식 발표**: 실시간 전신 텔레오퍼레이션 `Embodied Avatar V3.0 Guardian` 공개(2026-11-27, [YouTube](https://www.youtube.com/watch?v=QfGNLCojRvM)), `unitree_rl_mjlab` 업데이트(2026-11-25, [GitHub](https://github.com/unitreerobotics/unitree_rl_mjlab)), `unitree_robotskills` 공개(2026-11-23, [GitHub](https://github.com/unitreerobotics/unitree_robotskills)).
-- **읽히는 방향**: 외부 프론티어 모델 연결용 공식 스킬 하네스(`unitree_robotskills`)와 초저지연(최소 80ms)·고동기화(최대 99.8%) 텔레오퍼레이션 데이터 수집 파이프라인을 함께 구축하며 하드웨어+데이터+스킬 풀스택을 강화 중 (2026-11-27).
+- **최근 공식 발표**: 오픈소스 로봇 스킬 프레임워크 `Unitree RobotSkills` 공식 영상·저장소 공개(2026-12-11, [YouTube](https://www.youtube.com/watch?v=-fgTYV2K5ZQ)), G1 29자유도 분리형 전신 텔레오퍼레이션 저장소 `unifolm-decoupled-wbt` 공개(2026-12-10, [GitHub](https://github.com/unitreerobotics/unifolm-decoupled-wbt)), 1만 시간 인간 영상 사전학습 16B 휴머노이드 월드-액션 모델 `WE-Dream` 공개(2026-12-07, [arXiv](https://arxiv.org/abs/2612.10741v1)).
+- **읽히는 방향**: 하드웨어 플랫폼 위에 분리형 전신 텔레오퍼레이션(`unifolm-decoupled-wbt`), 외부 모델 연동 스킬 하네스(`Unitree RobotSkills`), 16B 월드-액션 모델(`WE-Dream`)까지 자체 풀스택을 빠르게 채우는 중 (2026-12-11).
+
+### LimX Dynamics · AgiBot (`lab:limx`, `lab:agibot`)
+- **최근 공식 발표**: LimX가 Oli 휴머노이드용 ROS-free C++·ONNX RL 배포 저장소 `humanoid-rl-deploy-cpp`(2026-12-04, [GitHub](https://github.com/limxdynamics/humanoid-rl-deploy-cpp)), IsaacLab RL(`humanoid-rl-isaaclab`, 2026-12-03, [GitHub](https://github.com/limxdynamics/humanoid-rl-isaaclab)), MuJoCo 검증(`humanoid-mujoco-sim`, 2026-12-03, [GitHub](https://github.com/limxdynamics/humanoid-mujoco-sim)), TRON2용 OpenPI(π0.5) 배포 포크 `tron2_openpi`(2026-12-01, [GitHub](https://github.com/limxdynamics/tron2_openpi))를 연달아 공개. AgiBot은 `Agibot_D1_Max` C++ 저장소 업데이트(2026-12-09, [GitHub](https://github.com/AgibotTech/Agibot_D1_Max))와 덱스터러스 핸드 펌웨어 `OmniHand Pro 2025`(2026-12-04, [GitHub](https://github.com/AgibotTech/agilink_omnihand_pro_firmware))를 공개.
+- **읽히는 방향**: 중국 휴머노이드 진영이 IsaacLab 학습→MuJoCo 검증→ROS-free ONNX/C++ 배포 및 OpenPI(π0.5) 연동까지 실전 개발자 온보딩 스택을 전면 오픈소스화하는 추세 (2026-12-09).
 
 ### Allen Institute for AI · Ai2 (`lab:allenai`)
-- **최근 공식 발표**: 범용 VLA 시뮬레이션 평가 프레임워크 `vla-evaluation-harness` 공개(2026-11-27, [GitHub](https://github.com/allenai/vla-evaluation-harness)).
-- **읽히는 방향**: 모델·벤치마크별로 파편화된 VLA 평가 파이프라인을 단일 오픈소스 하네스로 표준화하는 인프라 전략에 집중 (2026-11-27).
+- **최근 공식 발표**: 3D 이해·접지 역량을 통합한 오픈 VLM `Molmo 3` 공개(2026-12-04, [HF Blog](https://huggingface.co/blog/allenai/molmo3)), 참조 이미지 기반 심투리얼 렌더링 추론 코드 `RobotDLSS` 공개(2026-12-10, [arXiv](https://arxiv.org/abs/2612.14021)), 강화학습 기반 오픈 시각 웹 에이전트 `MolmoWeb 2` 공개(2026-12-03, [HF Blog](https://huggingface.co/blog/allenai/molmoweb2)).
+- **읽히는 방향**: 3D 공간 접지 오픈 VLM(`Molmo 3`)과 심투리얼 렌더링(`RobotDLSS`)을 함께 밀며 로봇 하네스의 오픈소스 지각·시뮬레이션 인프라 주도권을 강화 중 (2026-12-10).
 
-### NVIDIA Robotics (`lab:nvidia`)
-- **최근 공식 발표**: Cosmos 3 Nano 로컬 Diffusers 구동 가이드(2026-11-25, [Blog](https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers)), HF × Isaac Lab + Newton Sim2Real 워크플로(2026-11-25, [HF Blog](https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance)), `isaac-sim/AutoData` 업데이트(2026-11-24, [GitHub](https://github.com/isaac-sim/AutoData)).
-- **읽히는 방향**: 월드 모델(Cosmos 3) 온디바이스 경량 실행, Newton 물리 엔진·Isaac Lab 결합, 시뮬레이션 데이터 자동화(`AutoData`)로 Sim2Real 데이터 병목 해소를 추진 중 (2026-11-25).
+### NVIDIA Robotics · UC Berkeley BAIR (`lab:nvidia`, `lab:bair`)
+- **최근 공식 발표**: NVIDIA가 추론 기반 로봇 내비게이션 스택 `NVIDIA Alpamayo` 공식 공개(2026-12-04, [NVIDIA Blog](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo)) 및 오픈 모델 추론 처리량 2배 향상 `NIM Tuning`(2026-12-05, [NVIDIA Blog](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models)), NeMo 기반 컴퓨터 유즈 사후학습 가이드(2026-12-01, [NVIDIA Blog](https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents))를 발표. BAIR은 인간 선호도 정렬 미세 접촉 조작 연구(`Peel`, 2026-12-02, [BAIR](https://bair.berkeley.edu/blog/2026/12/02/peel))와 코딩·ML 연구 자동화 벤치마크 `FrontierCS 2`(2026-12-02, [BAIR](http://bair.berkeley.edu/blog/2026/12/02/fcs2))·`FantasticML`(2026-12-05, [BAIR](https://bair.berkeley.edu/blog/2026/12/05/fantasticml))을 공개.
+- **읽히는 방향**: NVIDIA는 추론형 내비게이션·고처리량 오픈 모델 서빙(`NIM Tuning`)·시뮬레이션 생태계를 확장하고, BAIR은 미세 접촉 조작과 자율 연구 평가 벤치마크로 실세계·에이전트 한계를 검증 중 (2026-12-05).
 
-### LimX · Booster · AgiBot · I2RT (`lab:limx`, `lab:booster`, `lab:agibot`, `lab:i2rt`)
-- **최근 공식 발표**: LimX `tron2_rl_lab` 공개(2026-11-27, [GitHub](https://github.com/limxdynamics/tron1-rl-deploy-arm)), Booster `booster_teleop` 공개(2026-11-25, [GitHub](https://github.com/BoosterRobotics/booster_teleop)), AgiBot 미국 로보스토어 공식 유통 계약 보도(2026-11-24, [로봇신문](https://www.irobotnews.com/news/articleView.html?idxno=49767)), I2RT `i2rt` Python SDK 지속 업데이트(2026-11-25, [GitHub](https://github.com/i2rt-robotics/i2rt)).
-- **읽히는 방향**: 중국 휴머노이드·양팔 진영이 Isaac Lab/MuJoCo RL 학습, 전신 텔레오퍼레이션, ONNX 경량 배포 스택을 오픈소스로 공개하면서 북미 유통망 확대까지 병행 중 (2026-11-27).
-
-### Embodied 모델·월드모델 다변화 (SenseTime · Robbyant · NTT · XPENG)
-- **최근 보도**: 센스타임 VLA·코드 하이브리드 `SenseNova-RoboRSI-27B`(2026-11-30, [로봇신문](https://www.irobotnews.com/news/articleView.html?idxno=49858)), 앤트그룹 로비앤트 공간 인식·자율주행 오픈소스 `LingBot-Map 2.0`/`LingBot-Navi`(2026-11-30, [로봇신문](https://www.irobotnews.com/news/articleView.html?idxno=49855)), 일본 NTT `Physics Control Adapter` 기반 영상 월드모델(2026-11-30, [로봇신문](https://www.irobotnews.com/news/articleView.html?idxno=49831)), 샤오펑 `VLA 3.0`(2026-11-27, [로봇신문](https://www.irobotnews.com/news/articleView.html?idxno=49826)).
-- **읽히는 방향**: 단일 동작 생성을 넘어 코드 제어 전환, 공간 메모리 매핑, 물리 기반 사전 결과 예측으로 Embodied 모델의 모듈화가 빠르게 진전 중 (2026-11-30).
-
-### Hugging Face · OpenAI · Google DeepMind (`lab:huggingface`, `lab:openai`, `lab:google_deepmind`)
-- **최근 공식 발표**: Hugging Face `Swarms, Flocks, Gangs`(2026-11-26, [HF Blog](https://huggingface.co/blog/training-swarms)) 및 `Harness Adapters`(2026-11-20, [HF Blog](https://huggingface.co/blog/harness-adapters-at-scale)), OpenAI `Codex 샌드박스` 내부 격리 구조 공개(2026-11-18, [OpenAI](https://openai.com/index/inside-the-codex-sandbox)).
-- **읽히는 방향**: 프론티어 에이전트 진영은 모델 자체 성능 외에 샌드박스 안전 경계, 모델별 하네스 어댑터, 멀티 에이전트 평가 체계로 무게중심을 확장 중 (2026-11-26).
+### OpenAI · Google DeepMind · Anthropic · Hugging Face · Qwen (`lab:openai`, `lab:google_deepmind`, `lab:anthropic`, `lab:huggingface`, `lab:qwen`)
+- **최근 공식 발표**: OpenAI `GPT-6.3 Astra` 출시(2026-12-12, [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra)) 및 Codex 보안 검증 체계(2026-12-09, [OpenAI](https://openai.com/index/vulnerability-response-with-ai)), Alibaba `Qwen 4` 온디바이스 오픈 모델 공개(2026-12-04, [HF Blog](https://huggingface.co/blog/qwen4)), Hugging Face `Harness Adapters for All, Now!`(2026-12-07, [HF Blog](https://huggingface.co/blog/harness-adapters-for-all))·`recall-eval` 에이전트 메모리 검색 벤치마크(2026-12-09, [HF Blog](https://huggingface.co/blog/recall-eval))·멀티 에이전트 스웜 협업 분석 2편(2026-12-11, [HF Blog](https://huggingface.co/blog/training-swarms-part-2)), Google DeepMind `Nano Banana 3`(2026-12-08, [DeepMind](https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images)) 및 사진 1장 로봇 태스크 교시 데모(2026-12-04, [YouTube](https://www.youtube.com/shorts/3fdXzARBH3s)), Anthropic 리스크 보고서 업데이트(2026-12-10, [Anthropic](https://www.anthropic.com/news/risk-report-updates)).
+- **읽히는 방향**: 프론티어 진영은 장기 실행 비용 절감(`GPT-6.3 Astra`), 온디바이스 오픈 모델(`Qwen 4`), 모델별 하네스 어댑터·메모리 검색 평가(`Harness Adapters`, `recall-eval`) 및 안전·정렬 검증으로 경쟁 축을 구체화하는 중 (2026-12-12).
