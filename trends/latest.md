@@ -1,29 +1,36 @@
-# RoboSpine 트렌드 모니터 · 2026-12-14 오전 (07:03 KST)
-수집 5 (신규) · 판정 5 · 사건 0 (신규 0, 병합 0) · 버림 5 (off_topic 5, low_significance 0) · 대기 0
+# RoboSpine 트렌드 모니터 · 2026-12-15 오전 (07:05 KST)
+수집 67 (신규) · 판정 67 · 사건 40 (신규 40, 병합 0) · 버림 27 (off_topic 26, duplicate 1, low_significance 0) · 대기 0
 
 ## 한눈에
-- **월요일 오전 arXiv 발행 전 비발행 구간으로 신규·병합 사건 0건** (수집 5건 중 군사용 드론 데이터센터 방호·Datasette 인증 플러그인 2건·RLHF 보상 모델 벤치마크 단순 푸시·스타트업 CEO 소송 보도 등 5건 전원 `off_topic` 제외)
-- **월요일 오전 정기 절차에 따라 주간 리딩 그룹 방향성 레이더(`trends/direction.md`) 2026-12-14 기준으로 갱신** (12월 상반기 핵심 흐름: 재귀 자가개선·비동기 RUA 하네스 본격화, VLA·월드모델 하위 도구 검증 패턴 정착, `GPT-6.3 Astra`·`Qwen 4`·`Molmo 3` 백본 다변화)
-- **대기(standby) 포함 전 활성 소스 정상 수집(실패 0건) · 비활성 토픽 `agibot` 아카이브 전환** (최근 7일 누적 사건 220건, 로보틱스 94.5% : 프론티어 AI 5.5%)
+- **[0.88] 휴머노이드 3계층 자가개선 하네스 'Thinker-RSI' · [0.88] OpenAI 실시간 Mac 조작 에이전트 'Skydive' · [0.87] 무튜닝 GPT-6-Astra 14종 벤치마크 'starRoboEval' 공개** (프론티어 모델의 실시간 화면·음성 인터럽트 제어와 휴머노이드 다계층 하네스, 격리된 순수 제어 평가 기준선이 나란히 발표)
+- **[0.86] 컴파일 코드+온디맨드 LLM 복구 'ReCaP' · [0.86] 상시 구동 멀티 브레인 'VENOM' · [0.86] 동결 VLA 지휘 'PLAMI' · [0.84] 공진화 'CoGrow' 등 하네스 26편 대거 축적** (VTA·RVS·가중치 공간 심투리얼 수선·LiveSpace·원격 VLA 전송 중 공격 분석·RePract·FCP·Fast-MOSAIC·SAGE-Map·TERN·BodyFutures까지 실행 효율·동시성·메모리·보안 전 축 확장)
+- **[0.82] 네이티브 기억 WAM 'WorldMemory' · [0.81] 1.41만 시간 잠재 행동 VLA 'GLA' · [0.78] 'LAXE' · [0.77] 'σ-Shift' 등 모델 10편 및 AgiBot 'x2_rl_deploy'·Booster 'Isaac-GR00T-booster' 공개** (PACE-GRPO·NetVLA·Gesture-in-the-Loop·언어 접지 지름길 분석 등이 축적됐으며, 실패 소스 0건으로 전 활성 소스 정상 수집)
 
 ## 로봇 하네스 · 아키텍처
-- 이번 회차 신규 사건 없음 *(월요일 오전 arXiv 신규 공지 전 구간)*
+- **[0.88] 휴머노이드 3계층 자가개선 하네스 'Thinker-RSI' · [0.86] 컴파일 코드+온디맨드 LLM 복구 'ReCaP' · [0.86] 상시 구동 멀티 브레인 'VENOM'** ([Thinker-RSI](https://arxiv.org/abs/2612.18668v1) · [ReCaP](https://arxiv.org/abs/2612.17848) · [VENOM](https://arxiv.org/abs/2612.18131) · [BodyFutures](https://arxiv.org/abs/2612.17733) · [HeadFreeVLN](https://arxiv.org/abs/2612.18017) · [SAEC](https://arxiv.org/abs/2612.17858)) — **Thinker-RSI**는 추론 에이전트(S2), VLA·WAM·기하 조건부 모션을 아우르는 이기종 스킬 라이브러리(S1), 실시간 제어(S0)를 통합해 휴머노이드 테이블탑 조작과 전신 이동-조작을 경험 기반으로 자가개선해요. **ReCaP**은 일상 단계를 컴파일된 Code-as-Policy로 돌려 런타임 LLM 비용을 없애고 예상치 못한 중간 교란 시에만 온디맨드 LLM 복구를 호출하며, **VENOM**은 멀티 브레인 런타임으로 실시간 인터럽트·지연 하드웨어 콜백 방어·증거 보존 메모리를 단일 타임라인에 통합했어요. 모터 과열·에너지 소모 등 자가 유발 성능 저하를 예측하는 **BodyFutures**(`0.69`), 아키텍처 변경 없이 파노라마 VLN 실세계 충돌 격차를 줄이는 **HeadFreeVLN**(`0.62`), 다중 로봇 언어 기반 감독 프레임워크 **SAEC**(`0.55`)도 함께 공개됐어요.
+- **[0.86] 동결 VLA 계획·모니터링·개입 'PLAMI' · [0.81] 비디오 파운데이션 접지 'VTA' · [0.80] 동결 플로우 VLA 무학습 보정 'RVS' · [0.79] 가중치 공간 심투리얼 수선** ([PLAMI](https://arxiv.org/abs/2612.19034v1) · [VTA](https://arxiv.org/abs/2612.19032v1) · [RVS](https://arxiv.org/abs/2612.18383v1) · [Weight-Space Repair](https://arxiv.org/abs/2612.17806) · [Action-in-Transit VLA](https://arxiv.org/abs/2612.17963)) — **PLAMI**는 동결 VLA에 하위 작업을 위임하고 구조화된 실행 보고서와 압축 시각 요약으로 상위 에이전트가 모니터링·개입하는 인터페이스를 정식화했어요. **VTA**는 비디오 파운데이션 모델의 시공간 사전지식을 에이전트 정의 하위 작업의 '시각적 사고'로 접지하고, **RVS**는 소수 시연의 디노이징 속도 잔차를 저장해 동결 플로우 VLA를 무학습·무역변환 조향해요. 재학습·실로봇 파인튜닝 없이 심투리얼 실패를 직접 고치는 가중치 공간 프로그래밍(`0.79`)과, SmolVLA·π0의 원격 청크 추론을 노리는 5종 전송 중 공격을 1,210개 LIBERO 에피소드에서 검증한 보안 연구(`0.76`)도 눈에 띄어요.
+- **[0.84] 플래너-제어기 스킬 입도 공진화 'CoGrow' · [0.75] 정밀 조립 복구 'RePract' · [0.74] 잠재 월드모델 'FCP' · [0.73] 병렬 탐색 'Fast-MOSAIC'** ([CoGrow](https://arxiv.org/abs/2612.18192) · [RePract](https://arxiv.org/abs/2612.18043) · [FCP](https://arxiv.org/abs/2612.18243v1) · [Fast-MOSAIC](https://arxiv.org/abs/2612.17692) · [CLAMPS](https://arxiv.org/abs/2612.17805)) — **CoGrow**는 상위 사전학습 플래너의 스킬 분해와 하위 제어기(신경망·코드·도구) 역량 간 입도 불일치를 협력적으로 공진화시켜 장기 작업을 해결해요. **RePract**는 동결 조립 프로그램의 미세 실패를 레이저 검사로 포착해 Real-to-Sim 적응 연습으로 복구 스킬을 재귀 자가개선하며, **FCP**는 잠재 월드모델의 미래 문맥 예측으로 롤아웃 오차 누적 없이 중간 하위 목표를 생성해요. 물리 시뮬레이터 스킬 평가를 워커에 비동기 분산하는 **Fast-MOSAIC**과 접촉 전이 불확실성을 등각 예측으로 보정하는 **CLAMPS**(`0.58`)도 추가됐어요.
+- **[0.79] 스트리밍 무학습 공간 메모리 'LiveSpace' · [0.72] 3D 매핑 'SAGE-Map' · [0.72] 다중 뷰 VLN 'TERN' · [0.68] 3단계 OVD 배포 검증 'SCOUT'** ([LiveSpace](https://arxiv.org/abs/2612.18693v1) · [SAGE-Map](https://arxiv.org/abs/2612.17922) · [TERN](https://arxiv.org/abs/2612.18284v1) · [SCOUT](https://arxiv.org/abs/2612.18078) · [ObsOcc](https://arxiv.org/abs/2612.18211v1) · [ST2Nav](https://arxiv.org/abs/2612.18219) · [RPGNav](https://arxiv.org/abs/2612.18229v1)) — **LiveSpace**는 연속 비디오 스트림에서 온라인 공간 메모리를 구축해 시야 밖 물체 질문에도 무학습 실시간 추론을 수행하고, **SAGE-Map**은 SLAM 기하와 오픈 보캐뷸러리 의미를 무학습 제안-검증 교환으로 결합해요. 단일 범용 VLM의 다중 뷰 이미지 공간 타깃 선택으로 토큰 비용을 줄인 **TERN**, 임베디드 OVD 배포를 3개 관문으로 판정하는 **SCOUT**, 투영 구조를 보존하는 스트리밍 가우시안 점유 예측 **ObsOcc**(`0.64`), 위상 VLN 메모리 **ST2Nav**(`0.60`)·**RPGNav**(`0.60`)가 지각·메모리 도구층을 보강했어요.
+- **[0.87] 벤치마크 무튜닝 GPT-6-Astra 평가 'starRoboEval' · [0.68] 비제어 파트너 타이밍 시프트 'CollaParte' · [0.64] 시간 오토마타 실행 비교** ([starRoboEval](https://arxiv.org/abs/2612.17522) · [CollaParte](https://arxiv.org/abs/2612.17541) · [Timed Automata](https://arxiv.org/abs/2612.17623)) — **starRoboEval**은 각 시뮬레이션 벤치마크를 별도 호스트 서비스로 격리해 작업 지시·카메라 이미지·로봇 상태만 전달하는 인터페이스로 Native GPT-6-Astra Policy를 14개 벤치마크에서 평가했어요. 양팔 시연에서 한쪽 팔을 독립 파트너로 분리해 타이밍 변화 대응력을 재는 **CollaParte**와, 멀티모달 실행 신호를 단일 시계 시간 오토마타로 변환해 롤아웃 간 차이를 구조 비교하는 프레임워크도 발표됐어요.
 
 ## 빅테크 · 연구 모델 실험
-- 이번 회차 신규 사건 없음
+- **[0.82] 네이티브 기억 WAM 'WorldMemory' · [0.81] 1.41만 시간 잠재 행동 VLA 'GLA' · [0.78] 통합 잠재 행동 'LAXE' · [0.77] 1스텝 WAM 'σ-Shift'** ([WorldMemory](https://arxiv.org/abs/2612.18403v1) · [GLA](https://arxiv.org/abs/2612.18079) · [LAXE](https://arxiv.org/abs/2612.17745) · [σ-Shift](https://arxiv.org/abs/2612.18007)) — **WorldMemory**는 단일 시각 확산 트랜스포머 안에 과거 이벤트 회상과 미래 장면·행동 예측을 네이티브 통합해, 장기 조작에서 시각적으로 동일한 장면에서도 이력에 맞는 행동을 고르게 해요. **GLA**는 MVP-LAM v2로 14.1k시간 이기종 영상에서 잠재 행동 감독 신호를 뽑아 범용 조작 VLA를 사전학습했고, **LAXE**는 잠재 행동 인코더와 WAM 공용 디코더로 이기종 로봇·인간 영상을 단일 잠재 공간에 통합했어요. **σ-Shift**는 플로우 기반 WAM의 무학습 1스텝 생성에서 발생하는 '종단 특이점'을 해소해 추론 지연을 낮추는 초기화 재설계를 제시했어요.
+- **[0.75] 확산 정책 온라인 RL 탐색 'PACE-GRPO' · [0.74] 다중 로봇 'NetVLA' · [0.71] 'Gesture-in-the-Loop' · [0.70] 언어 접지 지름길 분석 등 6종** ([PACE-GRPO](https://arxiv.org/abs/2612.17766) · [NetVLA](https://arxiv.org/abs/2612.17748) · [Gesture-in-the-Loop](https://arxiv.org/abs/2612.17870) · [Language Grounding](https://arxiv.org/abs/2612.18169) · [Cross-Gripper](https://arxiv.org/abs/2612.17795) · [DexGS](https://arxiv.org/abs/2612.18062)) — 출력 공간 섭동 등 3축으로 확산 로봇 정책의 온라인 GRPO 탐색을 구조화한 **PACE-GRPO**, 통신 지연·부분 관측 환경의 다중 로봇 협동 **NetVLA**, 자연스러운 인간 제스처로 VLA를 실시간 전환·조합하는 **Gesture-in-the-Loop**이 발표됐어요. 이 밖에 파인튜닝 VLA에서 언어 지시가 기록된 동작의 지름길로 변질되는 현상을 규명한 실증 연구, 손목 카메라 정책의 크로스-그리퍼 전이 전략(숨김·지움·교체) 비교(`0.67`), 정적 파지에서 역궤적을 합성하는 동적 다지 파지 **DexGS**(`0.66`)가 축적됐어요.
 
 ## 로봇 플랫폼 · 미국/중국/한국/글로벌 깃헙 & SDK
-- 이번 회차 신규 사건 없음
+- **[0.74] AgiBot, X2 T2.5용 MuJoCo·ONNX RL 정책 배포 저장소 'x2_rl_deploy' 공개** ([GitHub](https://github.com/AgibotTech/x2_rl_deploy)) — AgiBot(지위안)이 X2 T2.5 로봇용 강화학습 정책 배포 공식 리포지토리를 공개해, 동봉된 댄스 정책을 MuJoCo에서 실행하고 예제 제어기에 사용자 ONNX 정책을 직접 연결할 수 있게 했어요.
+- **[0.66] Booster Robotics, NVIDIA Isaac GR00T 연동 저장소 'Isaac-GR00T-booster' 개설** ([GitHub](https://github.com/BoosterRobotics/Isaac-GR00T-booster)) — 중국 Booster Robotics가 공식 GitHub에 NVIDIA Isaac GR00T 연동용 신규 리포지토리를 개설하며, 자사 휴머노이드 기체와 NVIDIA 파운데이션 모델 스택 간 직접 통합 움직임을 보였어요.
+- **[0.58] 상용 게임 컨트롤러 기반 초저가 범용 텔레오퍼레이션 프레임워크 'BoCon'** ([arXiv](https://arxiv.org/abs/2612.17981)) — 상용 게임 컨트롤러와 체계적 로봇 기구학 모델링을 결합해 특정 기체 종속성과 고비용 장벽을 낮춘 다자유도 매니퓰레이터 텔레오퍼레이션 프레임워크가 제안됐어요.
 
 ## 프론티어 모델 · 에이전트 (20% 슬라이스)
-- 이번 회차 신규 사건 없음
+- **[0.88] OpenAI, ChatGPT 실시간 Mac 화면 인식·조작 에이전트 'Skydive' 공개** ([OpenAI](https://openai.com/index/meet-skydive)) — OpenAI가 ChatGPT로 사용자의 Mac 화면을 실시간 보고 조작할 수 있는 컴퓨터 유즈 에이전트 'Skydive'를 공식 발표했어요. 텍스트나 음성으로 지시를 내릴 수 있고 에이전트가 작업하는 도중에도 실시간으로 개입해 안내할 수 있어, 실시간 시각 관측·음성 인터럽트 기반 에이전트 하네스 패턴이 로봇 하네스 설계와 빠르게 맞물리고 있어요.
 
 ## 트렌드 · 평소 대비
-- 급상승(24h vs 7d): 없음
+- 급상승(24h vs 7d): 없음 *(최근 7일 간 arXiv 다량 게시 지속으로 단일 토픽 초과 임계 미만)*
 - 하락/진정(24h vs 7d): 없음
-- 새로 등장(24h vs 7d): 없음 (최근 7일 누적 사건 220건, `agibot` 토픽 `archived` 전환)
-- 분야 비중(7일): 로봇 하네스 52.7% · 빅테크 모델 실험 35.0% · 플랫폼/SDK 6.8% · 프론티어 AI 5.5% (로보틱스 94.5% : 프론티어 AI 5.5%)
+- 새로 등장(24h vs 7d): 없음 (최근 7일 누적 사건 208건)
+- 분야 비중(7일): 로봇 하네스 54.3% · 빅테크 모델 실험 32.2% · 플랫폼/SDK 8.2% · 프론티어 AI 5.3% (로보틱스 94.7% : 프론티어 AI 5.3%)
 
 ## 소스 점검
-- 실패 소스 없음 (0건, 월요일 오전 `--include-standby` 자동 포함)
-- 총 392건 조회, 신규 5건 추가, 중복 384건 제외(ID 369, 심해시 15), 만료 3건
+- 실패 소스 없음 (0건)
+- 총 453건 조회, 신규 67건 추가, 중복 386건 제외(ID 367, 심해시 19), 만료 0건

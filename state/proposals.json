@@ -274,5 +274,13 @@
     "title": "Angel Robotics phorce",
     "domain": "hardware_sdk",
     "days": []
+  },
+  "universal-teleop": {
+    "key": "universal-teleop",
+    "title": "Universal Robot Teleoperation",
+    "domain": "hardware_sdk",
+    "days": [
+      "2026-12-15"
+    ]
   }
 }
