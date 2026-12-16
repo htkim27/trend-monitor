@@ -22,3 +22,4 @@
 {"run_id": "2026-12-14-am", "finished_at": "2026-12-14T07:02:56+09:00", "processed": 5, "relevant": 0, "discarded": 5, "remaining_pending": 0}
 {"run_id": "2026-12-15-am", "finished_at": "2026-12-15T07:06:06+09:00", "processed": 67, "relevant": 40, "discarded": 27, "remaining_pending": 0}
 {"run_id": "2026-12-16-am", "finished_at": "2026-12-16T07:08:22+09:00", "processed": 101, "relevant": 61, "discarded": 40, "remaining_pending": 0}
+{"run_id": "2026-12-17-am", "finished_at": "2026-12-17T07:07:20+09:00", "processed": 87, "relevant": 56, "discarded": 31, "remaining_pending": 0}
