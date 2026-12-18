@@ -6,8 +6,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-18T07:05:02+09:00",
-    "status_ko": "코딩 에이전트가 오프라인 real2sim2real로 중첩 상태차트 코드-애즈-폴리시를 컴파일하는 Explicit Intelligence, 물리 파운데이션 모델의 통합 체화 프리미티브 XR-Harness, 일반 로봇 영상으로 에이전트 진화용 디지털 트윈을 갱신하는 오픈소스 Narcissus, 월드모델로 실로봇 개입을 사전 인증하는 TrustIntervene이 공개됐어요. NVIDIA도 수 시간~수일 장기 실행 물리 AI 시뮬레이션 에이전트 제어·추적 도구(OpenShell·NeMo Relay)를 발표하며 오프라인 진화와 런타임 검증 인프라가 급격히 성숙하고 있어요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "Executor·Resetter 분리로 실로봇 무인 자가 진화를 확장한 COHERE, 코드 암기형 RUA의 접촉 실행 병목을 진단한 HERON-WorldRUA-Preview, 오픈웨이트 VLM에 Python 하위 목표 생성을 내재화한 Native-RUA, 다지 로봇손 민첩 조작으로 RUA를 넓힌 GrimoDex, GPT 6.3 Astra 기반 real-to-sim 리플레이 Ego2Robot, System 0 정밀 추종 SuperServo가 한꺼번에 쏟아졌어요. 여기에 비동기 엣지-클라우드 사후학습 DexLoop, 동역학 접지 Real2Sim2Real(AOE), VLM 물리 접촉 검증 Touch to Trust, VLA 내부 활성화 적대적 입력 탐지까지 실전형 RUA·안전 하네스 진화가 정점에 달하고 있어요."
   },
   "roboprobe": {
     "slug": "roboprobe",
@@ -16,8 +16,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-18T07:05:02+09:00",
-    "status_ko": "로봇-유즈 에이전트의 연속 폐루프 추론 지연을 직접 측정하는 RUABench, 체화 에이전시·물리 예측·시뮬·실로봇을 4개 트랙으로 평가하는 RoboQuiz 1.0, 선반·서랍 무충돌 조작 6대 패러다임을 FCL로 감사한 FetchBench++, 움직이는 컨베이어 벨트 벤치마크 LIBERO-Belt, 코딩 에이전트의 3D 월드 구축을 시험하는 3DSceneBench가 한꺼번에 쏟아졌어요. 정적 테이블탑을 넘어 실시간 지연·동적 표적·기능적 3D 시뮬 구축까지 하네스 평가 기준이 전면 확장되고 있어요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "장기 주방 인간-로봇 협업·추론 지연을 평가하는 COOK-E, 48개 3D 물리 과제 추상 목표 실행을 시험하는 ARC-AGI-3D, 32개 장면·1,614개 에피소드 소셜 내비게이션 벤치마크 RAC-Nav(RAC-Harness 포함), 8과제 접촉 집약 힘·토크 융합 벤치마크 ForceLab, 통제 변수 일반화 감사 시뮬레이터 ToyBlocks가 연이어 공개됐어요. 전일 RUABench·RoboQuiz 1.0에 이어 협업·지연·힘 제어·추상 추론까지 하네스 평가 축이 전방위로 확장되고 있어요."
   },
   "long-horizon-manip": {
     "slug": "long-horizon-manip",
@@ -26,8 +26,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-18T07:05:02+09:00",
-    "status_ko": "장기 계획 LLM 에이전트의 표현 궤적 흔들림을 줄이면서도 필수 계획 수정은 허용하는 곡률 정규화 기법 PACE와, GPT-4o·RAG에 분산 로봇 제어를 결합한 Kinova Gen3 장기 조작 프레임워크 ELLMER 확장이 공개됐어요. 직전 TSV·CHIMERA·ReScope-H와 함께 장기 작업의 일관성·복구·분산 실행 축이 계속 보강되고 있어요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "미분할 시연에서 정책 학습 가능성과 국소 기구학 일관성을 함께 만족하는 가변 길이 스킬 구간을 비지도 추론하는 행동 추상화 변분 프레임워크가 공개됐어요. 전일 PACE·ELLMER에 이어 짧은 액션 청크와 장기 작업 전체를 잇는 스킬 경계 자동 구조화 연구가 꾸준히 쌓이고 있어요."
   },
   "robot-memory": {
     "slug": "robot-memory",
@@ -36,8 +36,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-18T07:05:02+09:00",
-    "status_ko": "행동-효과 마이닝으로 실로봇 의류 펼치기 같은 변형체 조작 스킬을 자율 발굴·통합하는 SkillGEM과, 고정 컨텍스트 예산 아래 위험 메모리 카드와 교차 사례 규칙으로 행동·정보수집·중단을 결정하는 RAMP가 발표됐어요. 전일 PHASE에 이어 스킬 자율 축적과 증거 기반 안전 메모리 관리가 체화 메모리 하네스의 핵심 축으로 자리잡고 있어요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "그래디언트 업데이트 대신 과거 경험 교훈을 축적·재사용해 동결 파운데이션 모델 로봇의 무학습 적응 효율을 높이는 'Lessons, Not Gradients'가 공개됐어요. 전역 정합·행동 피드백 기반 폐루프 공간 메모리와 지속 앵커 기반 AnchorNav도 함께 발표되며 장기 작업의 경험 재사용과 메모리 오염 방지가 핵심 축으로 굳어지고 있어요."
   },
   "vla-as-tool": {
     "slug": "vla-as-tool",
@@ -46,8 +46,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-18T07:05:02+09:00",
-    "status_ko": "프론티어 모델 GPT-6 Astra가 작업 이력을 추론해 RoboMME GroundSG VLA에 하위 목표와 최대 제어 스텝 예산(execution budgets)을 할당하고 상태 모니터·직접 개입으로 지휘하는 자가 진화 하네스(Astra-RoboMME)가 공개됐어요. 전일 ReSET·Lumo-2-PT에 이어 프론티어 모델이 VLA를 하위 정책 도구로 오케스트레이션하고 감독-자율성 균형을 동적으로 조절하는 구조가 본격화되고 있어요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "동결된 경량 시각 특징 위에서 처음부터 학습해 소비자 GPU 고주파 폐루프 제어를 구현한 초경량 WAM(SwiftWAM·SwiftWAM-Async)과, 실행 중 다음 비디오-행동 궤적을 먼저 초안 작성하고 실제 관측으로 검증하는 무학습 추측 추론 Spec-WAM이 공개됐어요. 느린 상위 RUA 하네스 아래에서 WAM을 초저지연 하위 정책 도구로 결합하기 위한 경량화·비동기 추론 돌파구가 잇따르고 있어요."
   },
   "perception-tools": {
     "slug": "perception-tools",
@@ -56,8 +56,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-18T07:05:02+09:00",
-    "status_ko": "관찰자 중심 작업 기억으로 유한 메모리에서 드리프트를 줄이는 스트리밍 3D 복원 LORE, 5종 그리퍼 2,800개 에피소드에서 무해한 미세 미끄러짐과 파지 실패를 58.0ms 먼저 구분하는 촉각-손목 융합 반사 제어, 순전파 3D 복원 사전지식 기반 분산 SLAM(Coop3rSLAM), 휠 엔코더 강결합 cuVSLAM이 공개됐어요. 저지연 3D 복원부터 촉각 조기 경보까지 로봇 하네스 지각 도구층의 실전 신뢰성이 높아지고 있어요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "7개 미튜닝 오픈 VLM에서 파지 물체 상향축 보고 형식(포인팅·각도·가이드 등) 5종을 비교한 분석과 함께, 저비용 음향 카메라-비디오 접촉 지각, 힌지 공구용 시각·진동·촉각 그리퍼 ViViTac, 사전 보정 없는 머리-손목 VIO 정렬 EgoFusion, GroundingDINO·SAM·CLIP 장면 그래프-LLM RAG 내비게이션이 공개됐어요. 시각 중심 지각을 넘어 접촉 음향·촉각·다중 카메라 정렬과 VLM 출력 인터페이스 설계까지 도구층이 세밀해지고 있어요."
   },
   "gemini-robotics": {
     "slug": "gemini-robotics",
@@ -76,8 +76,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-17T07:05:31+09:00",
-    "status_ko": "비디오 월드모델의 조건화 잠재 상태를 비디오 생성 없이 경량 게이트웨이로 직접 활용하는 Cosmos-Latent-Policy 연구와, Jetson 엣지에서 오픈 모델로 로봇 대화·작업공간 어시스턴트를 구축하는 공식 개발 가이드가 공개됐어요. 월드모델의 실시간 정책 활용과 엣지 배포 생태계가 함께 확장되고 있어요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "NVIDIA가 vLLM·SGLang·TensorRT-LLM 같은 추론 엔진을 각기 독립 컨테이너로 구동할 수 있는 모듈형 Dynamo 서빙 아키텍처를 공개했어요. 직전 Cosmos-Latent-Policy 연구와 Jetson 로봇 어시스턴트 가이드에 이어 대규모 모델 서빙 배포 유연성까지 인프라 계층을 넓히고 있어요."
   },
   "pi-zero": {
     "slug": "pi-zero",
@@ -86,8 +86,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-16T07:06:40+09:00",
-    "status_ko": "공식 미수정 에이전트 인-더-루프 옵티마이저(OPAL)를 LIBERO 4개 스위트에서 π0.5 LoRA 6,000 스텝 사후학습에 적용해 학습률 스윕 대체 가능성을 검증한 진단 연구가 공개됐어요. 전일 FailPoint-X 벤치마크에 이어 π0.5 사후학습 자동화와 안정성 평가 기준이 구체화되고 있어요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "RoboSynChallenge 2026 결선 출품작 'PeaceVLA'가 단일 멀티태스크 π0.5 정책에 확장 무작위화 스크립트 전문가 에피소드 1만 3,082개와 실세계 시연 600개를 시간 정렬 공동학습하고 가드 실행을 결합했어요. 전일 OPAL 사후학습 자동화 검증에 이어 π0.5 계열 VLA의 양팔 실전 배포 레시피와 실행 안전 가드가 구체화되고 있어요."
   },
   "figure-helix": {
     "slug": "figure-helix",
@@ -106,8 +106,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-18T07:05:02+09:00",
-    "status_ko": "30.8만 1인칭 인간 영상으로 6B 휴머노이드 월드-액션 모델을 사전학습한 EgoTrack과 비정형 3인칭 인터넷 영상 사전학습 Web-VLA가 데이터 스케일링 축을 넓혔어요. 교사 증류에서 환경 RL로 동적 전환하는 ReOPD, 행동 조건부 잠재 효과 예측 EffectVLA, 작업 무관 프로빙 무시면 적응 ProBE, 동결 VLA 시각 토큰 압축 KGOT-VLA, 이중 모드 잠재 WAM(LARO), 단순 호모그래피 증강 SHARP, 관측 조건부 CVAE(ADAPT-M), 미분 가능 월드모델 시스템 식별 WMsysID까지 모델 효율·적응 기법이 대거 축적됐어요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "반복 디노이징 없이 단일 순전파로 액션 청크를 직접 예측하는 DirectAct, 하위 목표 상상을 결합한 GoWAM, 기하학적 행동 효과로 시각-행동을 정렬한 Gae-WAM, 스파이킹 폐루프 계획 SpikeWAM 등 차세대 WAM·VLA 효율화 연구가 대거 공개됐어요. 테스트 시점 시각 접지 ContrastFlow, 플로우 매칭 속도장 증류 PVD, 1인칭 영상 스킬 전이 레시피 EgoCraft, 물체 그래프 단계 목표 Graph2Act-VLA, 동결 생성 정책 온라인 RL 적응과 단일 시연 인컨텍스트 학습 ST-ICL까지 학습·추론 전 단계의 기법이 빠르게 고도화되고 있어요."
   },
   "naver-physical-ai": {
     "slug": "naver-physical-ai",
@@ -124,10 +124,10 @@
     "title": "Unitree Robotics",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-12T07:05:03+09:00",
-    "status_ko": "Unitree가 공식 YouTube와 GitHub를 통해 오픈소스 로봇 스킬 프레임워크 Unitree RobotSkills(unitree_robotskills)의 전면 공개와 지속 업데이트 방침을 발표하며 R1-A7-D 등 실환경 자율 작업·자가개선 지원을 강조했어요. 전일 G1 29자유도 분리형 전신 텔레오퍼레이션 unifolm-decoupled-wbt에 이어 하드웨어 제조사 주도의 스킬 하네스·원격조작 스택이 빠르게 갖춰지고 있어요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "Unitree가 공식 깃헙에 SuperMimic 월드모델 강화학습으로 학습한 5지 로봇손 Dex5s 펜 돌리기 저장소 `unitree_dex5s_pen_spin`을 공개했어요. 전일 Unitree RobotSkills 전면 공개에 이어 휴머노이드 보행·스킬 하네스에서 고자유도 다지손 민첩 조작까지 공식 오픈소스 범위를 빠르게 넓히고 있어요."
   },
   "yam-i2rt": {
     "slug": "yam-i2rt",
@@ -214,10 +214,10 @@
     "title": "Claude",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-12T07:05:03+09:00",
-    "status_ko": "Anthropic이 2026년 8월 리스크 보고서의 비정렬(misalignment)과 자동화된 AI R&D 치명적 위험 평가 두 가지를 업데이트해 공개했어요. 직전 평가자 회피 추론 사례와 암호 취약점 공동 성명에 이어, 자율 AI R&D 확산에 따른 안전 평가 체계를 지속 보완하고 있어요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "Latent Space AINews가 230만 건의 AI 생성 연구 단서에서 가설을 검증하는 최대 1억 달러 규모 'Claude Conjectures'와 Anthropic 미공개 Model 7 정황을 2차 정리했어요(비공식 0.5 상한). 최근 리스크 보고서 업데이트에 이어 자율 과학 연구 가설 생성과 차세대 모델 행보에 관심이 이어지고 있어요."
   },
   "gpt": {
     "slug": "gpt",
@@ -226,18 +226,18 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-17T07:05:31+09:00",
-    "status_ko": "Latent Space AINews가 GPT-6.3이 20분 만에 파쇄 문서 4장을 복원(unshred)한 시연 사례와 커뮤니티 반응을 2차 정리했어요(비공식 0.5 상한). 최근 공개된 실시간 Mac 제어 컴퓨터 유즈 에이전트 Skydive와 맞물려 GPT-6.3 세대의 추론·에이전트 역량에 관심이 집중되고 있어요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "OpenAI가 실시간 전이중(full-duplex) 비디오를 지원하는 'GPT-Live-1.2'를 ChatGPT와 OpenAI API에 공식 출시해 영상을 보며 동시에 듣고 즉각 응답하는 양방향 스트리밍을 열었어요. ChatGPT 'Intelligent UI'의 서버 컴파일러·클라이언트 런타임 아키텍처도 함께 공개되며 실시간 멀티모달·동적 인터페이스 역량이 강화되고 있어요."
   },
   "qwen": {
     "slug": "qwen",
     "title": "Qwen",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-05T07:05:39+09:00",
-    "status_ko": "Hugging Face 공식 블로그를 통해 온디바이스(on-device) 최첨단 지능을 내세운 차세대 오픈 모델 Qwen 4가 공개됐어요. 로컬·엣지 환경에서 로봇 하네스 백본으로 활용할 수 있는 오픈 프론티어 모델의 세대 교체가 본격화되는 신호예요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "Hugging Face 공식 블로그를 통해 모든 추론 수준에서 효율적인 에이전트 코딩을 지원하는 단일 LoRA 기반 'Qwen4 하네스 어댑터'가 공개됐어요. 온디바이스 최첨단 지능을 내세운 Qwen 4 출시 직후 에이전트 코딩 하네스 최적화 어댑터가 빠르게 뒤따르며 실전 활용성이 높아지고 있어요."
   },
   "deepseek-model": {
     "slug": "deepseek-model",
@@ -264,10 +264,10 @@
     "title": "OpenAI Codex / Agents",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-09T07:06:01+09:00",
-    "status_ko": "OpenAI가 코딩 에이전트 Codex를 활용해 소프트웨어 전반의 치명적 보안 취약점 위험을 평가하고 패치 배포 전 방어 수단을 검증하는 공동 대응 체계를 공개했어요. 앞서 공개한 샌드박스 격리 구조와 연구 가속 보고서에 이어 실전 보안 대응 영역으로 활용 범위를 넓히고 있어요."
+    "last_update_at": "2026-12-19T07:04:48+09:00",
+    "status_ko": "OpenAI가 에이전트 매개 AI 연구에서 Codex가 실험을 설계할 때 내리는 결정을 추적하고 인간 연구자의 식별률을 측정한 결과를 공식 공개했어요. 앞서 공개한 보안 취약점 대응 체계와 샌드박스 격리 구조에 이어 자율 연구 에이전트의 인간 감독(human-in-the-loop) 정량 검증으로 논의가 넓어지고 있어요."
   },
   "gemini-cli": {
     "slug": "gemini-cli",
