@@ -216,8 +216,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-19T07:04:48+09:00",
-    "status_ko": "Latent Space AINews가 230만 건의 AI 생성 연구 단서에서 가설을 검증하는 최대 1억 달러 규모 'Claude Conjectures'와 Anthropic 미공개 Model 7 정황을 2차 정리했어요(비공식 0.5 상한). 최근 리스크 보고서 업데이트에 이어 자율 과학 연구 가설 생성과 차세대 모델 행보에 관심이 이어지고 있어요."
+    "last_update_at": "2026-12-20T07:01:47+09:00",
+    "status_ko": "Anthropic RSO Sam McCandlish가 AI 연구 안전장치 확대를 공식 발표하며 차기 Opus 모델의 사전학습 연구를 차단하고 Claude의 LLM R&D 개선 속도를 의도적으로 늦추겠다고 밝혔어요. 최근 리스크 보고서 업데이트와 자율 과학 연구 행보에 이어 최상위 모델의 자율 AI R&D 가속을 직접 통제하는 정책 기조가 분명해졌어요."
   },
   "gpt": {
     "slug": "gpt",
@@ -226,8 +226,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-19T07:04:48+09:00",
-    "status_ko": "OpenAI가 실시간 전이중(full-duplex) 비디오를 지원하는 'GPT-Live-1.2'를 ChatGPT와 OpenAI API에 공식 출시해 영상을 보며 동시에 듣고 즉각 응답하는 양방향 스트리밍을 열었어요. ChatGPT 'Intelligent UI'의 서버 컴파일러·클라이언트 런타임 아키텍처도 함께 공개되며 실시간 멀티모달·동적 인터페이스 역량이 강화되고 있어요."
+    "last_update_at": "2026-12-20T07:01:47+09:00",
+    "status_ko": "OpenAI 모델이 Etched 칩용 Kimi-K3 추론 커널을 28시간 만에 자율 구축·최적화해 추정 성능 상한의 97%에 도달했고, Qodo 사례에서는 GPT-5.6의 코드 리뷰 1.5배 가속·토큰 50% 절감 및 GPT-6의 유효 버그 탐지 20% 향상이 공개됐어요. 직전 출시된 실시간 전이중 비디오 모델 'GPT-Live-1.2'까지 더해지며 저지연 추론·실시간 멀티모달·코딩 효율 전방위 개선이 이어지고 있어요."
   },
   "qwen": {
     "slug": "qwen",

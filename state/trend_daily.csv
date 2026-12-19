@@ -257,9 +257,9 @@ day,topic,domain,updates
 2026-12-17,vla-as-tool,harnesses,1
 2026-12-17,vla-models,embodied_models,12
 2026-12-18,ai2-robotics,embodied_models,2
-2026-12-18,claude,ai_frontier,1
+2026-12-18,claude,ai_frontier,2
 2026-12-18,codex,ai_frontier,1
-2026-12-18,gpt,ai_frontier,2
+2026-12-18,gpt,ai_frontier,4
 2026-12-18,long-horizon-manip,harnesses,1
 2026-12-18,perception-tools,harnesses,3
 2026-12-18,pi-zero,embodied_models,1

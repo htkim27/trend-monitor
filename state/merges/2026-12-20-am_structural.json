@@ -1,0 +1,196 @@
+{
+  "run_id": "2026-12-20-am",
+  "clusters": [
+    {
+      "cluster_id": "2026-12-20-am-001",
+      "topic": "gpt",
+      "domain": "ai_frontier",
+      "lab": "openai",
+      "event_type": "update",
+      "version": "GPT-5.6 / GPT-6",
+      "occurred_at": "2026-12-18T09:00:00+09:00",
+      "items": [
+        {
+          "item_id": "d0c14dbf5a76a849",
+          "relevant": true,
+          "domain": "ai_frontier",
+          "entity_key": "gpt",
+          "variant": null,
+          "lab": "openai",
+          "new_entity": null,
+          "event_type": "update",
+          "version": "GPT-5.6 / GPT-6",
+          "significance": 0.42,
+          "confidence": 0.86,
+          "is_minor": true,
+          "official": true,
+          "headline_ko": "Qodo 사례로 공개된 GPT-5.6·GPT-6 코드 리뷰 속도·토큰 효율",
+          "detail_ko": "OpenAI가 코드 리뷰 도구 Qodo의 도입 사례를 통해 GPT-5.6과 GPT-6의 실무 효율 수치를 공개했어요. GPT-5.6은 GPT-5.5 대비 코드 리뷰 속도를 1.5배 높이면서 토큰 사용량을 50% 줄였고, GPT-6은 사용자가 실제 조치하는 버그 탐지 비율을 20% 끌어올렸어요. 코딩 에이전트와 코드 생성형 로봇 하네스 백본의 토큰 효율·신호 대 잡음비 개선 추세를 보여주는 보조 지표예요.",
+          "headline_en": "Qodo reports 1.5x faster code reviews with 50% fewer tokens on GPT-5.6 and +20% actionable bug findings on GPT-6",
+          "detail_en": "OpenAI customer story noting GPT-5.6 speeds up Qodo code reviews 1.5x with 50% fewer tokens versus GPT-5.5, while GPT-6 lifts actionable bug findings by 20%.",
+          "keywords_hit": [],
+          "rationale": "GPT-5.6·GPT-6의 실무 코드 리뷰 속도·토큰 절감·버그 탐지 효율 수치를 담은 공식 고객 사례(브리핑 기준선 미만 원장 기록).",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "e2bed5f9622c",
+          "occurred_at": "2026-12-18T17:00:00+09:00",
+          "headline_ko": "OpenAI, 실시간 전이중 비디오 지원 'GPT-Live-1.2' ChatGPT·API 출시"
+        },
+        {
+          "event_id": "4992f6b9c7d1",
+          "occurred_at": "2026-12-18T17:00:00+09:00",
+          "headline_ko": "OpenAI, ChatGPT 'Intelligent UI' 서버 컴파일러·클라이언트 런타임 아키텍처 공개"
+        },
+        {
+          "event_id": "f7a598527232",
+          "occurred_at": "2026-12-16T14:10:37+09:00",
+          "headline_ko": "Latent Space AINews, GPT-6.3 문서 복원(Unshred) 시연 및 커뮤니티 반응 정리"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-20-am-002",
+      "topic": "gpt",
+      "domain": "ai_frontier",
+      "lab": "openai",
+      "event_type": "research",
+      "version": null,
+      "occurred_at": "2026-12-18T09:00:00+09:00",
+      "items": [
+        {
+          "item_id": "d89c0cd582d77935",
+          "relevant": true,
+          "domain": "ai_frontier",
+          "entity_key": "gpt",
+          "variant": null,
+          "lab": "openai",
+          "new_entity": null,
+          "event_type": "research",
+          "version": null,
+          "significance": 0.72,
+          "confidence": 0.9,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "OpenAI 모델의 Etched 칩용 Kimi-K3 추론 커널 28시간 자율 최적화",
+          "detail_ko": "OpenAI가 자사 모델을 활용해 AI 전용 칩 기업 Etched의 하드웨어에서 추론 속도를 끌어올린 결과를 공개했어요. 모델이 28시간 만에 Kimi-K3용 커널을 직접 구축·최적화해 추정 성능 상한의 97%에 도달했어요. 프론티어 모델이 저수준 시스템 커널 최적화를 자율 수행해 추론 지연을 낮추는 역량이 실증되면서, 실시간 응답이 중요한 로봇 하네스의 모델 추론 가속에도 시사점을 줘요.",
+          "headline_en": "OpenAI models autonomously build and optimize a Kimi-K3 kernel on Etched chips to 97% of estimated ceiling in 28 hours",
+          "detail_en": "OpenAI reports its models accelerated inference on Etched chips by building and optimizing a Kimi-K3 kernel in 28 hours to reach 97% of its estimated performance ceiling.",
+          "keywords_hit": [
+            "Anthropic / OpenAI"
+          ],
+          "rationale": "OpenAI 모델이 28시간 만에 Etched 칩용 Kimi-K3 커널을 추정 상한의 97%까지 자율 최적화한 공식 추론·에이전트 성과.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "e2bed5f9622c",
+          "occurred_at": "2026-12-18T17:00:00+09:00",
+          "headline_ko": "OpenAI, 실시간 전이중 비디오 지원 'GPT-Live-1.2' ChatGPT·API 출시"
+        },
+        {
+          "event_id": "4992f6b9c7d1",
+          "occurred_at": "2026-12-18T17:00:00+09:00",
+          "headline_ko": "OpenAI, ChatGPT 'Intelligent UI' 서버 컴파일러·클라이언트 런타임 아키텍처 공개"
+        },
+        {
+          "event_id": "f7a598527232",
+          "occurred_at": "2026-12-16T14:10:37+09:00",
+          "headline_ko": "Latent Space AINews, GPT-6.3 문서 복원(Unshred) 시연 및 커뮤니티 반응 정리"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-20-am-003",
+      "topic": "claude",
+      "domain": "ai_frontier",
+      "lab": "anthropic",
+      "event_type": "direction",
+      "version": "Next Opus",
+      "occurred_at": "2026-12-18T09:00:00+09:00",
+      "items": [
+        {
+          "item_id": "1e81f7a864f175c4",
+          "relevant": true,
+          "domain": "ai_frontier",
+          "entity_key": "claude",
+          "variant": "opus",
+          "lab": "anthropic",
+          "new_entity": null,
+          "event_type": "direction",
+          "version": "Next Opus",
+          "significance": 0.74,
+          "confidence": 0.92,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "Anthropic, 차기 Opus 모델의 사전학습 연구 차단 및 LLM R&D 가속 제한",
+          "detail_ko": "Anthropic의 책임 있는 스케일링 책임자(RSO) Sam McCandlish가 AI 연구 안전장치 확대 방침을 공식 발표했어요. 차기 Opus 모델에서는 사전학습(pretraining) 연구 기능을 차단하고, Claude가 LLM 자체의 연구·개발(R&D) 역량을 개선하는 속도를 의도적으로 늦추겠다는 내용이에요. 최상위 프론티어 모델의 자율 연구 능력 상한과 출시 정책 변화를 예고하는 발표라 에이전트·로봇 하네스 백본 선택 시 주시해야 해요.",
+          "headline_en": "Anthropic blocks pretraining research on its next Opus model and slows Claude's LLM R&D improvement",
+          "detail_en": "Anthropic RSO Sam McCandlish announces expanded AI research safeguards, blocking pretraining research on the next Opus model and slowing how fast Claude improves at LLM R&D.",
+          "keywords_hit": [
+            "Anthropic / OpenAI"
+          ],
+          "rationale": "Anthropic이 차기 Opus 모델의 사전학습 연구를 차단하고 LLM R&D 개선 속도를 제한하겠다고 밝힌 공식 안전·로드맵 발표.",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "f2b009241b03",
+          "occurred_at": "2026-12-18T12:39:31+09:00",
+          "headline_ko": "Latent Space, Anthropic 'Claude Conjectures'·미공개 Model 7 단서 2차 요약"
+        }
+      ]
+    },
+    {
+      "cluster_id": "2026-12-20-am-004",
+      "topic": "gpt",
+      "domain": "ai_frontier",
+      "lab": "openai",
+      "event_type": "coverage",
+      "version": "GPT-Live-1.2",
+      "occurred_at": "2026-12-19T15:17:33+09:00",
+      "items": [
+        {
+          "item_id": "6ec7d4fe59984e00",
+          "relevant": true,
+          "domain": "ai_frontier",
+          "entity_key": "gpt",
+          "variant": null,
+          "lab": "openai",
+          "new_entity": null,
+          "event_type": "coverage",
+          "version": "GPT-Live-1.2",
+          "significance": 0.45,
+          "confidence": 0.85,
+          "is_minor": true,
+          "official": false,
+          "headline_ko": "OpenAI·Google·Thinking Machines 3일 연속 실시간 전이중 AI 모델 출시 요약",
+          "detail_ko": "Latent Space AINews가 12월 18일 기준 사흘 동안 OpenAI, Google, Thinking Machines가 연달아 공개한 실시간 전이중(live duplex) 상호작용 모델 3종을 종합 정리했어요. 실시간 음성·비디오 상호작용 모델이 동시다발적으로 쏟아지며 저지연 멀티모달 API 경쟁이 본격화되는 흐름을 짚었어요. 비공식 2차 요약 기사여서 상한 기준(0.5 이하)을 적용해 원장에만 기록해요.",
+          "headline_en": "AINews recaps three live duplex interaction models released in three days by OpenAI, Google, and Thinking Machines",
+          "detail_en": "Latent Space AINews summarizes the back-to-back releases of live duplex AI models from OpenAI, Google, and Thinking Machines over three days.",
+          "keywords_hit": [
+            "Anthropic / OpenAI"
+          ],
+          "rationale": "OpenAI·Google·Thinking Machines의 실시간 전이중 모델 출시 흐름을 정리한 비공식 2차 뉴스레터(0.5 상한 적용).",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": [
+        {
+          "event_id": "e2bed5f9622c",
+          "occurred_at": "2026-12-18T17:00:00+09:00",
+          "headline_ko": "OpenAI, 실시간 전이중 비디오 지원 'GPT-Live-1.2' ChatGPT·API 출시"
+        },
+        {
+          "event_id": "4992f6b9c7d1",
+          "occurred_at": "2026-12-18T17:00:00+09:00",
+          "headline_ko": "OpenAI, ChatGPT 'Intelligent UI' 서버 컴파일러·클라이언트 런타임 아키텍처 공개"
+        }
+      ]
+    }
+  ]
+}
