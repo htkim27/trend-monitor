@@ -1,41 +1,41 @@
 {
   "arxiv_cs_ro": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200,
-    "etag": "25b0e5ef50ce05d44063b0dd5ba2eaeec3599ca90c3ccd6f5ed3ad236a3e6277"
+    "etag": "c7f9c4560390c3f22fb24014d6eada0a1eb97db0f2d58e71574dc422028ade17"
   },
   "arxiv_robot_harness": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200,
     "last_error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=15)",
     "last_error_at": "2026-12-07T12:02:36+09:00"
   },
   "deepmind_blog": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200,
-    "etag": "\"epzEqw\"",
+    "etag": "\"Q5zf1A\"",
     "last_modified": "Tue, 15 Dec 2026 18:01:30 GMT"
   },
   "nvidia_dev_blog": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 304,
     "etag": "\"8cb16232babe6bee8cd7c6a020656016\"",
     "last_modified": "Fri, 18 Dec 2026 17:40:22 GMT"
   },
   "bair_blog": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200,
     "etag": "\"a31ef-6629eef66d240-gzip\"",
     "last_modified": "Mon, 14 Dec 2026 21:43:41 GMT"
   },
   "huggingface_blog": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 304,
     "etag": "W/\"7a8d-4TwuJIA+WvL8s7eCi6YUz/hfN50\""
   },
@@ -57,10 +57,10 @@
   },
   "ieee_spectrum_robotics": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-14T07:00:22+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200,
-    "etag": "\"7e88b8a9a2ac5b4b46ac0996b5030231\"",
-    "last_modified": "Thu, 10 Dec 2026 15:32:05 GMT",
+    "etag": "\"bc893e76e68af69b0a2cc53ba2a7322d\"",
+    "last_modified": "Fri, 18 Dec 2026 15:36:24 GMT",
     "last_hit_rate": 0.167
   },
   "irobotnews_all": {
@@ -79,102 +79,102 @@
   },
   "yt_unitree": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "yt_deepmind": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "yt_nvidia": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200,
     "last_hit_rate": 0.267
   },
   "gh_roboprobe": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "gh_unitree": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "gh_i2rt": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "gh_agibot": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "gh_galaxea": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "gh_limx": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "gh_booster": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "openai_news": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "anthropic_news": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "qwen_blog": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 304,
     "etag": "W/\"6970c244-98ff\"",
     "last_modified": "Wed, 21 Jan 2026 12:10:44 GMT"
   },
   "latent_space": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200,
-    "last_modified": "Sat, 19 Dec 2026 21:56:22 GMT",
+    "last_modified": "Sun, 20 Dec 2026 21:59:39 GMT",
     "last_error": "HTTPSConnectionPool(host='latent.space', port=443): Read timed out. (read timeout=15)",
     "last_error_at": "2026-11-27T07:01:05+09:00",
     "last_hit_rate": 0.3
   },
   "simon_willison": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200,
-    "last_modified": "Sat, 19 Dec 2026 21:53:24 GMT",
+    "last_modified": "Sat, 19 Dec 2026 23:56:01 GMT",
     "last_hit_rate": 0.333
   },
   "hn_algolia_robotics": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-14T07:00:22+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200,
     "last_hit_rate": 0.133
   },
   "dream_labs": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "stanford_sail": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 304,
     "etag": "\"55e73-639d3ec345800\"",
     "last_modified": "Sun, 13 Jul 2025 18:43:44 GMT"
@@ -208,34 +208,34 @@
   },
   "yt_bostondynamics": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "gh_openpi": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "gh_bostondynamics": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "gh_isaac_sim": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   },
   "gh_allenai": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200,
     "last_error": "HTTPSConnectionPool(host='api.github.com', port=443): Read timed out. (read timeout=15)",
     "last_error_at": "2026-11-27T18:08:17+09:00"
   },
   "gh_fourier": {
     "consecutive_failures": 0,
-    "last_success_at": "2026-12-20T07:00:27+09:00",
+    "last_success_at": "2026-12-21T07:00:19+09:00",
     "last_status": 200
   }
 }

@@ -1,0 +1,39 @@
+{
+  "run_id": "2026-12-21-am",
+  "clusters": [
+    {
+      "cluster_id": "2026-12-21-am-001",
+      "topic": "unassigned",
+      "domain": "embodied_models",
+      "lab": null,
+      "event_type": "coverage",
+      "version": null,
+      "occurred_at": "2026-12-17T00:00:02+09:00",
+      "items": [
+        {
+          "item_id": "ab7ff3151f6ac190",
+          "relevant": true,
+          "domain": "embodied_models",
+          "entity_key": null,
+          "variant": null,
+          "lab": null,
+          "new_entity": null,
+          "event_type": "coverage",
+          "version": null,
+          "significance": 0.45,
+          "confidence": 0.86,
+          "is_minor": true,
+          "official": false,
+          "headline_ko": "온보드 카메라만으로 탁구를 치는 휴머노이드 시스템 'SMASH' 시연",
+          "detail_ko": "홍콩대(University of Hong Kong) 연구진과 중국 임바디드 AI 기업 Kinetix가 공동 개발한 휴머노이드 시스템 'SMASH'가 외부 센서 없이 온보드 카메라만으로 탁구를 치는 시연을 선보였다고 IEEE Spectrum이 보도했어요. 외부 인프라 없이 탑재 카메라만으로 고속 동적 작업을 수행함으로써 휴머노이드 배치 비용을 크게 낮추고 재난 현장·물류 창고·가정 등으로 적용 환경과 작업 범위를 넓힐 가능성을 제시했어요. 다만 피드 요약에는 구체적 모델 구조나 벤치마크 수치가 포함되지 않은 2차 언론 보도여서 비공식 상한 기준(0.5 이하)을 적용해 기록해요.",
+          "headline_en": "HKU and Kinetix demonstrate SMASH, the first humanoid robot playing table tennis relying solely on onboard cameras",
+          "detail_en": "IEEE Spectrum reports that researchers from the University of Hong Kong and Chinese embodied AI company Kinetix developed the SMASH humanoid system, playing table tennis using only onboard cameras to cut deployment costs and broaden real-world environments.",
+          "keywords_hit": [],
+          "rationale": "홍콩대·중국 Kinetix의 온보드 카메라 전용 탁구 휴머노이드 시스템 SMASH 시연을 다룬 IEEE Spectrum 2차 보도(비공식 0.5 상한 적용).",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": []
+    }
+  ]
+}

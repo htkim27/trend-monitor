@@ -2150,3 +2150,9 @@
 {"id": "e8be404c71f0a63a", "title_simhash": 931412109753148232, "lang": "en", "source_id": "simon_willison", "first_seen": "2026-12-20T07:00:27+09:00"}
 {"id": "545cacf34dc7e4c1", "title_simhash": 1053842330388005007, "lang": "en", "source_id": "simon_willison", "first_seen": "2026-12-20T07:00:27+09:00"}
 {"id": "acb691f532d071f9", "title_simhash": 14253084552206288080, "lang": "en", "source_id": "simon_willison", "first_seen": "2026-12-20T07:00:27+09:00"}
+{"id": "1ae0e9d29d2faec8", "title_simhash": 6040821217950920440, "lang": "en", "source_id": "ieee_spectrum_robotics", "first_seen": "2026-12-21T07:00:19+09:00", "expired": true}
+{"id": "ab7ff3151f6ac190", "title_simhash": 10363074664000555594, "lang": "en", "source_id": "ieee_spectrum_robotics", "first_seen": "2026-12-21T07:00:19+09:00"}
+{"id": "8d47848fd503dd3a", "title_simhash": 9917718991742470192, "lang": "en", "source_id": "ieee_spectrum_robotics", "first_seen": "2026-12-21T07:00:19+09:00"}
+{"id": "b34e890b7dde0a76", "title_simhash": 1769101458566628089, "lang": "en", "source_id": "simon_willison", "first_seen": "2026-12-21T07:00:19+09:00"}
+{"id": "293a93e68933a7aa", "title_simhash": 6070868989835028228, "lang": "en", "source_id": "hn_algolia_robotics", "first_seen": "2026-12-21T07:00:19+09:00"}
+{"id": "41ab887a041c5667", "title_simhash": 13212797907207279793, "lang": "en", "source_id": "hn_algolia_robotics", "first_seen": "2026-12-21T07:00:19+09:00"}

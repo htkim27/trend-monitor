@@ -564,7 +564,7 @@
     "title": "Boston Dynamics",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-26T00:22:27+09:00",
     "last_update_at": "2026-12-17T07:05:31+09:00",
     "status_ko": "Boston Dynamics가 현대차그룹 메타플랜트 아메리카(HMGMA)에서 Atlas 휴머노이드가 수행한 엔드투엔드 부품 서열(sequencing) POC 배포 테크 토크를 공식 공개했어요. MES 작업 수신, 부품 탐색·배치, 바코드 스캔, Orbit 지표 표시와 부품 낙하 같은 예외 상황의 자율 복구까지 시연하며, 상용 물류 로봇 Stretch에 이어 휴머노이드의 실공장 투입 성숙도를 끌어올리고 있어요."
@@ -584,7 +584,7 @@
     "title": "Fourier Intelligence (GRx)",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-26T00:22:27+09:00",
     "last_update_at": "2026-12-17T07:05:31+09:00",
     "status_ko": "Fourier Intelligence(FFTAI)가 공식 GitHub에서 로봇 URDF 파일을 MuJoCo용 MJCF 형식으로 변환하는 Wiki-GRx-MJCF와 GRx 로봇 모델 저장소 Wiki-GRx-Models를 연달아 업데이트했어요. GRx 휴머노이드 계열의 MuJoCo 시뮬레이션 에셋과 변환 도구 생태계를 오픈소스로 유지·확장하고 있어요."
