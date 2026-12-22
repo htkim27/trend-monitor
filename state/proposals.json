@@ -279,8 +279,6 @@
     "key": "universal-teleop",
     "title": "Universal Robot Teleoperation",
     "domain": "hardware_sdk",
-    "days": [
-      "2026-12-15"
-    ]
+    "days": []
   }
 }
