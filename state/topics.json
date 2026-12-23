@@ -6,8 +6,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-23T07:06:07+09:00",
-    "status_ko": "VLA 없이 GPT-6.3 Astra 코드 생성(도구 호출 96.0%)만으로 휴머노이드·바퀴 로봇 145개 과제 중 72개(49.66%)를 통과한 크로스-엠보디먼트 에이전트, 50Hz 휴머노이드 코드 합성과 가중치 없는 언어 재귀 자가개선 SIMON, 실행 중 실패 복구·이기종 팀 조율을 통합한 HoloAgent-1, 오픈루프 RUA를 실시간 외란·음성에 반응하게 만드는 LiveRUA가 쏟아졌어요. 여기에 4계층 WAM 역추적 TreeHarness, 물리 런타임 해부 논문, Unisis·EvoDex·CodeMotion·RING-Nav·EIH·MXI-RoboICL과 IK 솔버 숨은 의존성(82.8%→47.5%)·VLA 추론 필드 개입 분석까지 로봇 하네스 전 축이 폭발적으로 성숙하고 있어요."
+    "last_update_at": "2026-12-24T07:04:50+09:00",
+    "status_ko": "동결 SAM 3 지각과 L0~L5 계약 런타임으로 상위 에이전시와 하위 물리 책임을 분리한 LongRua-Mech, 디코딩 중 언어·힘 피드백을 인터리빙하는 풀듀플렉스 ForceDuplex, 2026 BEHAVIOR 챌린지 우승 해법 Scaling by Structure가 공개됐어요. 여기에 자율 탐색·스킬 조합 휴머노이드 HomeBody, 오픈 VLM 추론 지연(>4s)을 준실시간으로 줄이는 FlashRobo, 촉각 ICL TouchICL, 실험실 마감 제약 TempoPlan, 셸 전용 자율 초음파 에이전트까지 실전 로봇 하네스 설계가 폭발적으로 확장되고 있어요."
   },
   "roboprobe": {
     "slug": "roboprobe",
@@ -16,8 +16,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-23T07:06:07+09:00",
-    "status_ko": "코딩 에이전트의 로봇 프로그램이 고정 벤치마크를 포화시키며 숨은 물리 가정에 과적합하는 문제를 드러내는 능동 테스트 RoboNemesis와, 8개 과학 분야 45개 물리 기반 실험으로 프론티어 코딩 에이전트 8종을 검증하는 LabAtlas가 공개됐어요. 수동적 성공률 집계를 넘어 능동 반례 탐색과 과학 실험 물리 검증으로 로봇 하네스 평가가 고도화되고 있어요."
+    "last_update_at": "2026-12-24T07:04:50+09:00",
+    "status_ko": "7개 RUA 하네스를 3개 모델·4종 로봇·4,410 에피소드로 교차 비교한 RUA-Arena, 20개 휴머노이드 과제에서 코딩 에이전트 전신 물리 추론을 평가하는 BoTBench·BoTSys, 계약 기반 메모리 로코-매니퓰레이션 벤치마크 CoMeBench가 쏟아졌어요. 비리셋 음성 전환 Talk2Switch와 3DGS 90개 장면 장기 이동성 RoamBench까지 더해지며 하네스·계약·실시간 인터럽트 중심 평가 체계가 빠르게 정립되고 있어요."
   },
   "long-horizon-manip": {
     "slug": "long-horizon-manip",
@@ -26,8 +26,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-23T07:06:07+09:00",
-    "status_ko": "시각 토큰과 전체 어텐션 업데이트의 방향 정렬 약화로 VLA 실행 실패를 학습 없이 감지하는 진단 프레임워크, 불안정 시야 장기 조작용 순·역동역학 JEPA 월드모델 DR-JEPA, 마일스톤별 연산 요구를 조합 서빙하는 Mixture of Components(MoC)가 공개됐어요. 장기 조작에서 실행 중 실패 조기 감지와 플릿 추론 효율 최적화 계층이 동시에 보강되고 있어요."
+    "last_update_at": "2026-12-24T07:04:50+09:00",
+    "status_ko": "시연 데이터의 단순 성공 여부 대신 물체 질량·마찰 편차 하에서 폐루프로 스트레스 테스트해 취약한 성공을 검출·복구하는 정책 무관 물리 건강검진 프레임워크가 공개됐어요. 직전 실행 중 실패 감지와 조합 서빙에 이어 학습 이전 시연 데이터 자체의 물리 강건성 검증 계층까지 보강되고 있어요."
   },
   "robot-memory": {
     "slug": "robot-memory",
@@ -36,8 +36,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-23T07:06:07+09:00",
-    "status_ko": "RoboMME RouteStick에서 평균 행동 오차 대신 결정적 순간의 물리 여유로 메모리를 배분해 성공률을 17/128에서 53/128로 끌어올린 폐루프 역수주법과, 휴머노이드 핵심 시점 선행 예측 메모리 WAM REARVIEW, 시각 앵커·구간 동역학 스트리밍 메모리 WeaveMem이 공개됐어요. 학습 없는 예측형 KV 오프로딩 CadenceKV와 연속 물리량 계층 공간 메모리 FLaME까지 더해지며 장기 메모리 압축·서빙 원리가 정교해지고 있어요."
+    "last_update_at": "2026-12-24T07:04:50+09:00",
+    "status_ko": "휴머노이드 VLA에서 전신 시각 탐색과 공간 메모리 회상을 통합한 MemSeek, 시각 유사도 대신 실행 단계 키로 경험을 검색하는 Alignment-Keyed Replay, 코딩 에이전트가 폐루프 다지손 파지 코드 스킬 라이브러리를 자율 구축하는 AgenDexGrasp가 추가됐어요. 장기 조작에서 검색 키 정밀화와 코드 스킬 축적 패턴이 동시에 고도화되고 있어요."
   },
   "vla-as-tool": {
     "slug": "vla-as-tool",
@@ -46,8 +46,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-23T07:06:07+09:00",
-    "status_ko": "사전학습 VLA와 경량 RL 토큰(RLT) 정책을 단계 전환하며 어려운 구간에만 멀티모달 티처 에이전트를 호출하는 PARIS, 범용 VLM 추론과 반응형 다지손 WLA를 분리한 DexWLA, 동결 조작 정책의 OOD 레이아웃을 추론 시 보정하는 ShiftBack이 공개됐어요. 동결된 VLA·WLA 하위 정책을 상위 에이전트와 보정 래퍼로 감싸는 실전 아키텍처가 빠르게 표준화되고 있어요."
+    "last_update_at": "2026-12-24T07:04:50+09:00",
+    "status_ko": "행동 후보를 2D 이미지에 투영해 외부 검증기 없이 VLA 자체 우도로 테스트 시점 스케일링을 수행하는 LVP, 동결 VLA 표현과 단일 시연으로 마일스톤·미끄러짐을 구분하는 PIVOT, VLA 실행 호라이즌을 학습하는 PlanSpan, 동결 CoT-VLN 아래 반응형 제어기를 두는 계층 구조가 발표됐어요. 동결 VLA·VLM을 감싸는 검증·진행도 추정·호라이즌 제어·반응형 실행 래퍼 패턴이 촘촘해지고 있어요."
   },
   "perception-tools": {
     "slug": "perception-tools",
@@ -56,8 +56,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-23T07:06:07+09:00",
-    "status_ko": "머리 카메라 시점이 교란될 때 LIBERO 3개 VLA 백본 성공률이 94~97%에서 38~67%로 급락함을 보이고, 불확실성 기반 능동 시점 탐색으로 동결 VLA 성능을 복구하는 UGVS가 공개됐어요. 재학습 없이 능동 시야 탐색 도구만으로 동결 정책의 시점 강건성을 회복하는 실전 지각-하네스 패턴이에요."
+    "last_update_at": "2026-12-24T07:04:50+09:00",
+    "status_ko": "중심와 레이트레이싱으로 비전 토큰을 8.9배 줄이고 학습 처리량을 4.4배 높인 FOVI-Dex, 비조작 팔 손목 카메라로 능동 근접 시야를 확보하는 양팔 VLA PER, 3D 시각 기하로 촉각을 추론하는 4DTac, 관절 물체 3D 키포인트 궤적 유도 HingeTrace가 연달아 공개됐어요. 능동 시점 제어와 3D 기하·의사 촉각 중간 표현이 지각-도구 계층의 핵심 축으로 자리잡고 있어요."
   },
   "gemini-robotics": {
     "slug": "gemini-robotics",
@@ -76,8 +76,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-23T07:06:07+09:00",
-    "status_ko": "NVIDIA가 공개한 실내 내비게이션용 VLA 모델 Alpamayo 2 Edge for Robotics가 사전 지도 기반 기존 모듈형 스택(Nav2)을 대체할 수 있는지 현실적인 폐루프 환경에서 독립 검증한 비교 연구가 발표됐어요. 빅테크 로보틱스 VLA의 벤치마크 수치를 실전 모듈형 스택과 직접 대조하는 객관적 평가가 늘고 있어요."
+    "last_update_at": "2026-12-24T07:04:50+09:00",
+    "status_ko": "LIBERO-Spatial 폐루프 평가에서 NVIDIA Cosmos Policy의 타임스텝 임베더(특히 첫 번째 프로젝션)만 4비트 양자화해도 성공률이 97/100에서 0/100으로 붕괴함을 밝힌 계층 격리 분석이 발표됐어요. 직전 Alpamayo 2 Edge의 Nav2 대조 검증에 이어 빅테크 로보틱스 정책의 엣지 경량화·실전 배포 취약점이 정밀 진단되고 있어요."
   },
   "pi-zero": {
     "slug": "pi-zero",
@@ -106,8 +106,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-23T07:06:07+09:00",
-    "status_ko": "카메라를 끈 블라인드 정책이 LIBERO 62.5~82.1%를 푸는 반면 증강 없는 시각 정책은 조명·배경 변화 시 30.1~67.6%p 뒤처짐을 폭로한 블라인드 플로어 연구와, 비디오 캔버스 내 픽셀 타일로 행동을 생성하는 Act by Drawing·경량 예측 인터페이스 AcrossWAM2.0(LIBERO-10 87.7%)·CPAR 등 WAM 신구조가 대거 공개됐어요. 여기에 StateVLA·PLATO·JEPA 조합 일반화·Ego-LAM·Scaling Embodiments·AfterImage·HATSUNE·ReTime·QH Align·DyFlow·BDM·VLA-PIM까지 3D 기하·효율 추론·온라인 적응 전반이 촘촘히 진화하고 있어요."
+    "last_update_at": "2026-12-24T07:04:50+09:00",
+    "status_ko": "통합 멀티모달 모델 Omni 기반 월드모델 폐루프 RL 스케일링, 과거 KV 선행 가동 PipeKV, 재계획 간 디노이징 상각 병렬화, 행동 유도 운동을 반영한 AT-RoPE, 작업공간 오차 기반 CausalCache가 공개됐어요. 이와 함께 시각 보상 오프라인 순위와 실제 RL 성과의 괴리 실증, 힘 유도 노이즈 조향 ForceSteer, OOD 시각 메타학습 COMET, 대조 정렬 SLOVA, DexDual·Grasp2Use·ArcDP·SLoHa까지 추론 가속·접촉 적응·평가 검증이 전방위로 확장됐어요."
   },
   "naver-physical-ai": {
     "slug": "naver-physical-ai",
@@ -134,10 +134,10 @@
     "title": "I2RT · YAM Arm",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-11-25T22:56:56+09:00",
-    "status_ko": ""
+    "last_update_at": "2026-12-24T07:04:50+09:00",
+    "status_ko": "I2RT 양팔 YAM 로봇암의 카메라 캘리브레이션·멀티모달 수집·텔레오퍼레이션과 디지털 트윈 기반 정책 평가를 통합 지원하는 오픈소스 툴킷 Raiden 및 Raiden-Sim이 공개됐어요. 실기기와 시뮬레이션에서 동일한 평가 파이프라인을 제공해 YAM 기반 조작 정책·하네스 벤치마킹 진입 장벽을 크게 낮췄어요."
   },
   "lerobot": {
     "slug": "lerobot",
@@ -196,8 +196,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-22T07:04:56+09:00",
-    "status_ko": "NVIDIA가 Hugging Face 공식 블로그를 통해 Isaac Sim 시뮬레이션과 Jetson Orin Nano 엣지 보드에서 자연어 프롬프트로 Microduck 로봇을 제어하는 에이전트 워크플로우(From Prompt to Action)를 공개했어요. 시뮬레이션 검증에서 엣지 하드웨어 배포까지 프롬프트 기반 에이전트 제어 파이프라인을 연결하는 레퍼런스가 넓어지고 있어요."
+    "last_update_at": "2026-12-24T07:04:50+09:00",
+    "status_ko": "NVIDIA 공식 isaac-sim 조직이 실행 커맨드·검증 리비전·GPU 점검을 포함한 Isaac Lab 쇼케이스 저장소 isaaclab_demos를 공개했고, 다관절·변형체 결합 접촉 동역학 로보틱스 시뮬레이터 EnJade도 발표됐어요. 시뮬레이션 기반 에이전틱 로보틱스 검증 인프라가 재현성과 변형체 물리 영역으로 확장되고 있어요."
   },
   "gemini": {
     "slug": "gemini",
@@ -254,20 +254,20 @@
     "title": "Claude Code",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-08T07:05:41+09:00",
-    "status_ko": "Simon Willison이 모바일에서 Claude Code Remote Control과 Claude Opus 5.5 원격 세션을 띄워 Cohere Transcribe 2 실시간 전사 웹앱을 제작한 실전 활용기를 공유했어요. 기존 NAVER D2의 저자-검증자 분리 패턴 등에 이어 원격 제어형 코딩 에이전트 워크플로우 사례가 축적되고 있어요."
+    "last_update_at": "2026-12-24T07:04:50+09:00",
+    "status_ko": "Anthropic Claude Code 리드 Boris Cherny가 사내 병합 코드 중 Claude 작성 비중이 100%에 근접했고 6개월 장기 로드맵을 폐기해 빠른 반복 개선에 집중하고 있다는 발언이 커뮤니티에 인용됐어요. 기존 원격 제어 세션과 저자-검증자 분리 패턴에 이어 코딩 에이전트 기반 개발 프로세스 전환이 가속되는 흐름이에요."
   },
   "codex": {
     "slug": "codex",
     "title": "OpenAI Codex / Agents",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-19T07:04:48+09:00",
-    "status_ko": "OpenAI가 에이전트 매개 AI 연구에서 Codex가 실험을 설계할 때 내리는 결정을 추적하고 인간 연구자의 식별률을 측정한 결과를 공식 공개했어요. 앞서 공개한 보안 취약점 대응 체계와 샌드박스 격리 구조에 이어 자율 연구 에이전트의 인간 감독(human-in-the-loop) 정량 검증으로 논의가 넓어지고 있어요."
+    "last_update_at": "2026-12-24T07:04:50+09:00",
+    "status_ko": "OpenAI 개발자 경험 리드 Vaibhav Srivastav가 Latent Space 대담에서 에이전틱 코딩의 3가지 신규 상호작용 모드(Persistent Mode, Skydive, Dots)와 모범 사례를 해설했어요. 앞서 공개된 자율 연구 에이전트 인간 감독 정량 검증과 맞물려 에이전틱 코딩 워크플로우 패턴이 세분화되고 있어요."
   },
   "gemini-cli": {
     "slug": "gemini-cli",
