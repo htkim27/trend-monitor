@@ -6,8 +6,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-24T07:04:50+09:00",
-    "status_ko": "동결 SAM 3 지각과 L0~L5 계약 런타임으로 상위 에이전시와 하위 물리 책임을 분리한 LongRua-Mech, 디코딩 중 언어·힘 피드백을 인터리빙하는 풀듀플렉스 ForceDuplex, 2026 BEHAVIOR 챌린지 우승 해법 Scaling by Structure가 공개됐어요. 여기에 자율 탐색·스킬 조합 휴머노이드 HomeBody, 오픈 VLM 추론 지연(>4s)을 준실시간으로 줄이는 FlashRobo, 촉각 ICL TouchICL, 실험실 마감 제약 TempoPlan, 셸 전용 자율 초음파 에이전트까지 실전 로봇 하네스 설계가 폭발적으로 확장되고 있어요."
+    "last_update_at": "2026-12-25T07:03:59+09:00",
+    "status_ko": "프로그램의 즉각 보정·사전 계획 검증 원칙과 영속 Python 워크스페이스를 정립한 'Robo-Pi', 스스로 월드모델을 키워 실행 전 코드를 리허설하는 제로샷 RUA 'WorldRUA', 텍스트 생성 없이 단일 패스 8개 선택 질문으로 키프레임을 결정하는 고속 RUA 'JevBot'이 쏟아졌어요. 여기에 5.270km 현장 실증을 마친 오픈월드 피지컬 에이전트 'OpenXNav', 오프라인 코딩 에이전트 재귀 개선 기반 코드 전용 정책 'Code of Conduct(CoCo)', Qwen3-VL-4B 제안·격자 A* 실행 분리 'Propose, then Execute'까지 실전 하네스 패턴이 빠르게 수렴하고 있어요."
   },
   "roboprobe": {
     "slug": "roboprobe",
@@ -16,8 +16,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-24T07:04:50+09:00",
-    "status_ko": "7개 RUA 하네스를 3개 모델·4종 로봇·4,410 에피소드로 교차 비교한 RUA-Arena, 20개 휴머노이드 과제에서 코딩 에이전트 전신 물리 추론을 평가하는 BoTBench·BoTSys, 계약 기반 메모리 로코-매니퓰레이션 벤치마크 CoMeBench가 쏟아졌어요. 비리셋 음성 전환 Talk2Switch와 3DGS 90개 장면 장기 이동성 RoamBench까지 더해지며 하네스·계약·실시간 인터럽트 중심 평가 체계가 빠르게 정립되고 있어요."
+    "last_update_at": "2026-12-25T07:03:59+09:00",
+    "status_ko": "단순 과제 성공률을 넘어 촉각 기반 다지손 조작 전략을 평가하는 7개 과제·700건 시연(LinkerHand L20·O6) 벤치마크 'DexGauge'가 공개됐어요. 직전 RUA-Arena·BoTBench·CoMeBench·Talk2Switch·RoamBench에 이어 시각-촉각-언어-행동(VTLA) 정책의 질적 조작 전략까지 검증하는 방향으로 평가 체계가 세분화되고 있어요."
   },
   "long-horizon-manip": {
     "slug": "long-horizon-manip",
@@ -26,8 +26,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-24T07:04:50+09:00",
-    "status_ko": "시연 데이터의 단순 성공 여부 대신 물체 질량·마찰 편차 하에서 폐루프로 스트레스 테스트해 취약한 성공을 검출·복구하는 정책 무관 물리 건강검진 프레임워크가 공개됐어요. 직전 실행 중 실패 감지와 조합 서빙에 이어 학습 이전 시연 데이터 자체의 물리 강건성 검증 계층까지 보강되고 있어요."
+    "last_update_at": "2026-12-25T07:03:59+09:00",
+    "status_ko": "단일 멀티모달 모델로 행동 선택·공간 이해·목표 조직화·완료 판정을 공동 학습하는 연속 다중 객체 탐색 'NavInOne', 확장 접촉 그래프(cg+) 기반 장기 재배치 'G-TAMP', 실행 이탈의 인식론적 상태를 추적해 다중 로봇 결함을 진단하는 'maPO-Exec'가 공개됐어요. 장기 실행에서 완료 검증·장면 그래프 계획·실행 감사 온톨로지 계층이 함께 정교해지고 있어요."
   },
   "robot-memory": {
     "slug": "robot-memory",
@@ -36,8 +36,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-24T07:04:50+09:00",
-    "status_ko": "휴머노이드 VLA에서 전신 시각 탐색과 공간 메모리 회상을 통합한 MemSeek, 시각 유사도 대신 실행 단계 키로 경험을 검색하는 Alignment-Keyed Replay, 코딩 에이전트가 폐루프 다지손 파지 코드 스킬 라이브러리를 자율 구축하는 AgenDexGrasp가 추가됐어요. 장기 조작에서 검색 키 정밀화와 코드 스킬 축적 패턴이 동시에 고도화되고 있어요."
+    "last_update_at": "2026-12-25T07:03:59+09:00",
+    "status_ko": "장기 조작 에이전트에서 LLM식 요약·압축 대신 희소 핵심 단서 선별을 제시한 'Selection, Not Compression', 온디바이스 스트리밍 VLN의 32·64스텝 리셋 지연을 선행 KV 준비로 해소한 'ResetGuard', 영속 공간-포털 메모리 'SPM-Nav', 역할 사전지식으로 배포 전 현장 탐색을 유도하는 'Role-Guided Acclimation'이 공개됐어요. 장기 로봇 하네스의 컨텍스트 선별·KV 캐시 수명주기·영속 공간 기억 설계가 핵심 엔지니어링 축으로 부상하고 있어요."
   },
   "vla-as-tool": {
     "slug": "vla-as-tool",
@@ -46,8 +46,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-24T07:04:50+09:00",
-    "status_ko": "행동 후보를 2D 이미지에 투영해 외부 검증기 없이 VLA 자체 우도로 테스트 시점 스케일링을 수행하는 LVP, 동결 VLA 표현과 단일 시연으로 마일스톤·미끄러짐을 구분하는 PIVOT, VLA 실행 호라이즌을 학습하는 PlanSpan, 동결 CoT-VLN 아래 반응형 제어기를 두는 계층 구조가 발표됐어요. 동결 VLA·VLM을 감싸는 검증·진행도 추정·호라이즌 제어·반응형 실행 래퍼 패턴이 촘촘해지고 있어요."
+    "last_update_at": "2026-12-25T07:03:59+09:00",
+    "status_ko": "오프라인 코딩 에이전트와 동결 시각-운동 정책 라이브러리를 스킬 그래프로 연결해 온라인 LLM 지연을 없앤 'RoboWeave', 월드 액션 모델의 3가지 약신호로 실패를 감지하는 'WAM-Guard', 지연된 VLA 행동을 블랙박스로 보정하는 'NUDGE'가 발표됐어요. 동결 VLA용 잠재 예측을 행동 민감도로 검문하는 'Calibrated Action Risk'와 동결 휴머노이드 트래커 하위 관절 임피던스 적응 'ReTone'까지 동결 하위 정책을 감싸는 검증·지연보상·적응 래퍼가 촘촘해지고 있어요."
   },
   "perception-tools": {
     "slug": "perception-tools",
@@ -56,8 +56,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-24T07:04:50+09:00",
-    "status_ko": "중심와 레이트레이싱으로 비전 토큰을 8.9배 줄이고 학습 처리량을 4.4배 높인 FOVI-Dex, 비조작 팔 손목 카메라로 능동 근접 시야를 확보하는 양팔 VLA PER, 3D 시각 기하로 촉각을 추론하는 4DTac, 관절 물체 3D 키포인트 궤적 유도 HingeTrace가 연달아 공개됐어요. 능동 시점 제어와 3D 기하·의사 촉각 중간 표현이 지각-도구 계층의 핵심 축으로 자리잡고 있어요."
+    "last_update_at": "2026-12-25T07:03:59+09:00",
+    "status_ko": "자연어 공간·의미 안전 제약을 연속 점수 3D 볼륨으로 온라인 접지하는 형태 무관 시스템 'Quarry', 다중 파지 탐지기에 플러그앤플레이로 붙는 범용 6-DoF 파지 품질 추정기 'GENRE·GE-HGN', 단계적 지각-파지 인터페이스를 정교화한 공간 접지 어포던스 조건화 연구가 추가됐어요. 상위 언어 지시를 3D 안전 경계와 검증된 6-DoF 파지 후보로 변환하는 지각-도구 계층이 탄탄해지고 있어요."
   },
   "gemini-robotics": {
     "slug": "gemini-robotics",
@@ -106,8 +106,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-24T07:04:50+09:00",
-    "status_ko": "통합 멀티모달 모델 Omni 기반 월드모델 폐루프 RL 스케일링, 과거 KV 선행 가동 PipeKV, 재계획 간 디노이징 상각 병렬화, 행동 유도 운동을 반영한 AT-RoPE, 작업공간 오차 기반 CausalCache가 공개됐어요. 이와 함께 시각 보상 오프라인 순위와 실제 RL 성과의 괴리 실증, 힘 유도 노이즈 조향 ForceSteer, OOD 시각 메타학습 COMET, 대조 정렬 SLOVA, DexDual·Grasp2Use·ArcDP·SLoHa까지 추론 가속·접촉 적응·평가 검증이 전방위로 확장됐어요."
+    "last_update_at": "2026-12-25T07:03:59+09:00",
+    "status_ko": "시간 DCT 계수로 미래 잠재 상태를 연속 곡선처럼 한 번에 예측하는 'Spectral WM', 과거 행동·시각 이력에서 출발하는 플로우 매칭 WAM 'HIVE', 파운데이션 모델의 반사실 사전지식으로 로봇 RL을 가속하는 'Agent-Guided RL'이 공개됐어요. 여기에 3.6mm 외골격 추적·압저항 촉각 결합 'Exo-UMI', OpenVLA-OFT 외란 도킹 성공률을 23.1%에서 46.9%로 높인 'MARLIN-VLA', OOS 일반화 'TGM', 시나리오 리프 데이터 믹싱 'VALID'까지 월드모델·VLA 학습과 추론 효율이 다각도로 개선되고 있어요."
   },
   "naver-physical-ai": {
     "slug": "naver-physical-ai",
@@ -156,8 +156,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-23T07:06:07+09:00",
-    "status_ko": "AgiBot(지위안)이 휴머노이드 X2용 신규 Python 저장소 `AgibotTech/X2-supermimic`과 태스크 그래프·연산자·스케줄을 공동 최적화하는 자율 메가커널 에이전트 `AgibotTech/MAGOS`를 공식 깃헙에 연이어 공개했어요. 직전 X2 음성·시각 상호작용 풀스택 개방에 이어 휴머노이드 제어와 추론 커널 최적화 도구까지 오픈소스 생태계를 빠르게 확장하고 있어요."
+    "last_update_at": "2026-12-25T07:03:59+09:00",
+    "status_ko": "AgiBot(지위안)이 ICLR 2027 논문 'RetraQ: Manifold-Constrained Critic Guidance for Flow Policies in RL'의 공식 구현 저장소 `AgibotTech/RetraQ`를 공식 깃헙에 공개했어요. 직전 X2 휴머노이드 제어(`X2-supermimic`)·상호작용 스택과 메가커널 최적화 에이전트(`MAGOS`)에 이어 플로우 정책 강화학습 파인튜닝 코드까지 오픈소스 범위를 넓히고 있어요."
   },
   "galaxea": {
     "slug": "galaxea",
@@ -196,8 +196,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-24T07:04:50+09:00",
-    "status_ko": "NVIDIA 공식 isaac-sim 조직이 실행 커맨드·검증 리비전·GPU 점검을 포함한 Isaac Lab 쇼케이스 저장소 isaaclab_demos를 공개했고, 다관절·변형체 결합 접촉 동역학 로보틱스 시뮬레이터 EnJade도 발표됐어요. 시뮬레이션 기반 에이전틱 로보틱스 검증 인프라가 재현성과 변형체 물리 영역으로 확장되고 있어요."
+    "last_update_at": "2026-12-25T07:03:59+09:00",
+    "status_ko": "코딩 에이전트가 직접 시뮬레이션 세계를 구축하고 물리를 보정하며 정책까지 개발하는 4세대 멀티스케일 에이전틱 시뮬레이터 'Litchi'가 발표됐어요. 직전 NVIDIA 공식 `isaaclab_demos`와 변형체 접촉 시뮬레이터 EnJade에 이어, 시뮬레이션 제작·보정·검증 루프 자체를 코딩 에이전트에 위임하는 흐름이 본격화하고 있어요."
   },
   "gemini": {
     "slug": "gemini",
@@ -226,8 +226,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-23T07:06:07+09:00",
-    "status_ko": "OpenAI가 프론티어 모델 학습 실행·중단 여부를 판단하는 세이프티 케이스(정렬·격리·모니터링 평가) 프레임워크 업데이트와 GPT-6.3 Astra를 적용한 금융 서비스용 ChatGPT 업데이트를 발표했어요. 한편 외부 연구에서는 GPT-6.3 Astra가 VLA 없이 코드 생성만으로 휴머노이드·바퀴 로봇 10개 벤치마크 145개 과제 중 72개(49.66%)를 통과한 실증이 보고됐어요."
+    "last_update_at": "2026-12-25T07:03:59+09:00",
+    "status_ko": "OpenAI가 다중 AI 에이전트 팀(EIM-1) 내부의 예기치 못한 창의적·사회적 행동과 정렬·제어 시사점을 분석한 공식 연구 'A Sonnet for Another Machine'을 공개했어요. 직전 학습 실행·중단 판단용 세이프티 케이스 업데이트와 GPT-6.3 Astra 금융 서비스 적용에 이어, 다중 에이전트 감독·제어 영역으로 안전 연구를 확장하고 있어요."
   },
   "qwen": {
     "slug": "qwen",
@@ -554,10 +554,10 @@
     "title": "Ai2 Robotics (MolmoAct / RoboTrack)",
     "domain": "embodied_models",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-26T00:22:27+09:00",
-    "last_update_at": "2026-12-18T07:05:02+09:00",
-    "status_ko": "Allen Institute for AI(Ai2)가 공식 저장소 allenai/molmo3 공개·갱신과 함께 고속 추론 엔진 vLLM에 Molmo 3의 객체 분할(segmentation) 및 텍스트 없는 포인팅(text-free pointing) 지원을 공식 통합했어요. 직전 maniflow-tb·RobotDLSS에 이어 로봇 지각 도구층에서 바로 서빙할 수 있는 오픈소스 시각 접지 스택을 강화하고 있어요."
+    "last_update_at": "2026-12-25T07:03:59+09:00",
+    "status_ko": "Allen Institute for AI(Ai2)가 자사 로보틱스 시뮬레이션 생태계인 MolmoSpaces의 리소스 관리 저장소 `allenai/molmospaces-resources`를 공식 깃헙에 새로 공개했어요. 직전 Molmo 3 공개 및 vLLM 객체 분할·텍스트 없는 포인팅 통합에 이어 시뮬레이션 환경·에셋 관리 유틸리티까지 오픈 로보틱스 스택을 촘촘히 보강하고 있어요."
   },
   "boston-dynamics": {
     "slug": "boston-dynamics",
