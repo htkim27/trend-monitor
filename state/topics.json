@@ -6,8 +6,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-25T07:03:59+09:00",
-    "status_ko": "프로그램의 즉각 보정·사전 계획 검증 원칙과 영속 Python 워크스페이스를 정립한 'Robo-Pi', 스스로 월드모델을 키워 실행 전 코드를 리허설하는 제로샷 RUA 'WorldRUA', 텍스트 생성 없이 단일 패스 8개 선택 질문으로 키프레임을 결정하는 고속 RUA 'JevBot'이 쏟아졌어요. 여기에 5.270km 현장 실증을 마친 오픈월드 피지컬 에이전트 'OpenXNav', 오프라인 코딩 에이전트 재귀 개선 기반 코드 전용 정책 'Code of Conduct(CoCo)', Qwen3-VL-4B 제안·격자 A* 실행 분리 'Propose, then Execute'까지 실전 하네스 패턴이 빠르게 수렴하고 있어요."
+    "last_update_at": "2026-12-26T07:04:27+09:00",
+    "status_ko": "Qwen3.8-27B를 7개 시뮬레이터·5개 물리 엔진·10개 로봇 형태·13,890개 시나리오 온라인 RL로 학습한 'RUA-R1', 고정 가중치 코딩 에이전트의 폐루프 재귀 자가개선으로 PhyRC 2027 Phase 1에서 우승한 'LoopRUA', OpenETA 기반 27B 모델 'η0(ETA0)'(LIBERO 2,083건 궤적으로 RoboCasa 25.0%→50.4%)가 잇달아 공개됐어요. 여기에 결정론적 물리 계산으로 장기 복구를 접지하는 'GroundedRUA', 자가개선 프론티어 분해 하네스 'STARS*', 오픈소스 도구 편입 패러다임 'OCE', LLM·인간 피드백 궤적 보정 'COLD', CoT 공유 협업 내비게이션 'MAC-Nav', 스트리밍 병렬 제어 'SSPARC'까지 RUA 스케일링과 실전 복구 패턴이 빠르게 성숙하고 있어요."
   },
   "roboprobe": {
     "slug": "roboprobe",
@@ -16,8 +16,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-25T07:03:59+09:00",
-    "status_ko": "단순 과제 성공률을 넘어 촉각 기반 다지손 조작 전략을 평가하는 7개 과제·700건 시연(LinkerHand L20·O6) 벤치마크 'DexGauge'가 공개됐어요. 직전 RUA-Arena·BoTBench·CoMeBench·Talk2Switch·RoamBench에 이어 시각-촉각-언어-행동(VTLA) 정책의 질적 조작 전략까지 검증하는 방향으로 평가 체계가 세분화되고 있어요."
+    "last_update_at": "2026-12-26T07:04:27+09:00",
+    "status_ko": "7개 프론티어 모델을 동일 도구 호출 하네스로 양팔 5지손 실세계 33개 과제·4,305회 시행 평가한 대형 벤치마크 'WEDex'(최고 GPT-6.3 Astra 45.2%)가 발표됐어요. 여기에 EngineAI T800 Pro 18개 과제·62단계·1,800건 시연 기반 전신 휴머노이드 벤치마크 'AWKN-Mark'와 화면 에이전트 클릭·로봇 모션 실패 원인을 분리 감사하는 'SkydivetoLab'까지, 실세계 다지손·전신·GUI-로봇 계층별 진단 평가가 본격화하고 있어요."
   },
   "long-horizon-manip": {
     "slug": "long-horizon-manip",
@@ -36,8 +36,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-25T07:03:59+09:00",
-    "status_ko": "장기 조작 에이전트에서 LLM식 요약·압축 대신 희소 핵심 단서 선별을 제시한 'Selection, Not Compression', 온디바이스 스트리밍 VLN의 32·64스텝 리셋 지연을 선행 KV 준비로 해소한 'ResetGuard', 영속 공간-포털 메모리 'SPM-Nav', 역할 사전지식으로 배포 전 현장 탐색을 유도하는 'Role-Guided Acclimation'이 공개됐어요. 장기 로봇 하네스의 컨텍스트 선별·KV 캐시 수명주기·영속 공간 기억 설계가 핵심 엔지니어링 축으로 부상하고 있어요."
+    "last_update_at": "2026-12-26T07:04:27+09:00",
+    "status_ko": "텍스트 요약 메모리를 넘어 구조화 실행 피드백으로 시각·촉각·힘 기반 재사용 도구와 과제 경험을 함께 진화시키는 'Obs2Act'가 공개됐어요. 또한 부분 관측 이력 의존 조작에서 디노이징 목적 함수의 집합 행동 편향을 진단하고 메모리 감독을 재설계한 'R3M-WAM'이 더해지며, 장기 하네스의 메모리 연구가 단순 컨텍스트 관리를 넘어 도구 공진화와 이력 감독 설계로 확장되고 있어요."
   },
   "vla-as-tool": {
     "slug": "vla-as-tool",
@@ -46,8 +46,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-25T07:03:59+09:00",
-    "status_ko": "오프라인 코딩 에이전트와 동결 시각-운동 정책 라이브러리를 스킬 그래프로 연결해 온라인 LLM 지연을 없앤 'RoboWeave', 월드 액션 모델의 3가지 약신호로 실패를 감지하는 'WAM-Guard', 지연된 VLA 행동을 블랙박스로 보정하는 'NUDGE'가 발표됐어요. 동결 VLA용 잠재 예측을 행동 민감도로 검문하는 'Calibrated Action Risk'와 동결 휴머노이드 트래커 하위 관절 임피던스 적응 'ReTone'까지 동결 하위 정책을 감싸는 검증·지연보상·적응 래퍼가 촘촘해지고 있어요."
+    "last_update_at": "2026-12-26T07:04:27+09:00",
+    "status_ko": "동결된 System 2 비전-언어 플래너와 동결 System 1 VLA·WAM·시각운동 정책을 4계층으로 합성하는 양팔 하네스 'Auriga-Atom'과, 재학습 없이 기존 WAM의 실시간 청킹 추론을 AutoAct·FC-VJP·XSO로 가속하는 'SwiftRTC'가 발표됐어요. 시뮬레이션 학습 VLA의 정밀 삽입 손안 오프셋을 추론 시점에 보정하는 'Virtual Hand'와 객체 중심 SE(3)-등변 키포즈 가이드 'EquiKey'까지 동결 하위 정책의 계층 합성·가속·추론 보정 계층이 빠르게 두터워지고 있어요."
   },
   "perception-tools": {
     "slug": "perception-tools",
@@ -106,8 +106,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-25T07:03:59+09:00",
-    "status_ko": "시간 DCT 계수로 미래 잠재 상태를 연속 곡선처럼 한 번에 예측하는 'Spectral WM', 과거 행동·시각 이력에서 출발하는 플로우 매칭 WAM 'HIVE', 파운데이션 모델의 반사실 사전지식으로 로봇 RL을 가속하는 'Agent-Guided RL'이 공개됐어요. 여기에 3.6mm 외골격 추적·압저항 촉각 결합 'Exo-UMI', OpenVLA-OFT 외란 도킹 성공률을 23.1%에서 46.9%로 높인 'MARLIN-VLA', OOS 일반화 'TGM', 시나리오 리프 데이터 믹싱 'VALID'까지 월드모델·VLA 학습과 추론 효율이 다각도로 개선되고 있어요."
+    "last_update_at": "2026-12-26T07:04:27+09:00",
+    "status_ko": "동일한 638M 플로우 매칭 액션 전문가와 시연 조건으로 Q-VLA(Qwen3-VL-8B)와 W-WAM(Wan2.2-TI2V-5B)을 통제 비교해 WAM의 우세를 입증한 연구와, 행동 중심 자기지도 차기 잠재 예측 사전학습 'ORIGIN-0'이 주목받았어요. 4D 의미 점유장 WAM 'VoxWAM', 추론 시점 미래 상상을 강화한 'JASPER', 물리 일관성 정렬 후학습 'WorldPACE'와 함께 다중 과제 플로우 VLA 증류 'MF-OPD', 가중치 공간 프로그래밍 'WSP4VLA', 웨어러블 중간학습 'Hi-H2H', 동결 촉각 잔차 'SuTaR', 3DGS 데이터 엔진 'SplatWorlds', 1인칭 고속 라벨링 'Blink'까지 WAM·VLA 모델과 데이터 파이프라인 전반이 폭넓게 진화하고 있어요."
   },
   "naver-physical-ai": {
     "slug": "naver-physical-ai",
@@ -174,7 +174,7 @@
     "title": "LimX Dynamics",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-22T07:04:56+09:00",
     "status_ko": "LimX Dynamics가 SMPL-X·BVH·Xsens·OptiTrack 인간 모션을 CPU만으로 실시간 역기구학 변환해 자사 휴머노이드(OLI EDU·Luna) 포함 17종 이상 로봇에 적용하는 일반 모션 리타게팅 포크(limxdynamics/GMR)를 공식 공개했어요. 기존 ROS-free C++·ONNX 배포 스택과 IsaacLab·MuJoCo 시뮬레이션 저장소에 이어 모방 학습용 실시간 모션 리타게팅 파이프라인까지 오픈소스 생태계를 채워가고 있어요."
@@ -196,8 +196,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-25T07:03:59+09:00",
-    "status_ko": "코딩 에이전트가 직접 시뮬레이션 세계를 구축하고 물리를 보정하며 정책까지 개발하는 4세대 멀티스케일 에이전틱 시뮬레이터 'Litchi'가 발표됐어요. 직전 NVIDIA 공식 `isaaclab_demos`와 변형체 접촉 시뮬레이터 EnJade에 이어, 시뮬레이션 제작·보정·검증 루프 자체를 코딩 에이전트에 위임하는 흐름이 본격화하고 있어요."
+    "last_update_at": "2026-12-26T07:04:27+09:00",
+    "status_ko": "에이전틱 시뮬레이터 Litchi의 핵심 과제 지향 물리 엔진·개발 하네스인 'LitchiCore'와, MiniMax H3 비디오 생성에 명시적 3D 가이던스를 결합해 헤드·손목 뷰를 동기화 렌더링하는 하이브리드 신경 시뮬레이터 'MoRA-World'가 공개됐어요. 과제별 필수 물리 솔버만 모듈화하는 real-to-sim-to-real 엔진과 3D 가이던스 신경 시뮬레이터가 함께 확장되며 병렬 정책 학습·검증 인프라가 다층화되고 있어요."
   },
   "gemini": {
     "slug": "gemini",
