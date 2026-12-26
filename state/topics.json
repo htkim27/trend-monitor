@@ -84,7 +84,7 @@
     "title": "Physical Intelligence (π0)",
     "domain": "embodied_models",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-23T07:06:07+09:00",
     "status_ko": "LIBERO에 파인튜닝된 Physical Intelligence π0.5를 24개 시뮬레이션 실험(10,059 에피소드)으로 체계 검증해, 높은 벤치마크 성공률이 실제 지시 추종인지 기억된 행동 선택인지 해부한 실증 연구가 공개됐어요. π0.5 계열 VLA의 실전 배포에 앞서 언어 지시 일반화 한계를 정밀하게 진단하는 기준선이에요."
@@ -124,7 +124,7 @@
     "title": "Unitree Robotics",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-23T07:06:07+09:00",
     "status_ko": "시뮬레이션 Unitree G1에서 추가 모션 캡처 없이 정책 인지 방식으로 휴머노이드 모션 라이브러리를 반복 자가 확장하는 PACEM 연구가 공개됐어요. Unitree 공식 스킬·다지손 저장소 개방과 맞물려 G1을 표준 테스트베드로 한 모션 라이브러리 자가 증강 연구가 이어지고 있어요."
@@ -204,7 +204,7 @@
     "title": "Gemini",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-23T07:06:07+09:00",
     "status_ko": "Google DeepMind가 AI 에이전트에 내장해 실시간으로 보안 위협을 감독하는 내장 보안 감시 에이전트(built-in security oversight agent)의 초기 평가를 공식 공개했어요. 직전 Gemini Live Duplex 1·Gemini Titanium 공개에 이어 자율 에이전트의 실시간 보안 거버넌스 계층으로 영역을 넓히고 있어요."
@@ -216,8 +216,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-23T07:06:07+09:00",
-    "status_ko": "Anthropic이 신규 프론티어 모델을 내부 역량 연구 투입 전 14일간 보류하는 AI 자가개선 속도 제한 파일럿 결과를 공식 발표했어요. 한편 비공식 매체와 커뮤니티에서는 동일 가격으로 지능·효율을 크게 끌어올린 Claude Opus 5.6·Sonnet 5.6 출시(Artificial Analysis 65점 1위 인용)와 차기 Opus 사전학습 연구 차단 정책을 둘러싼 논란이 함께 주목받고 있어요."
+    "last_update_at": "2026-12-27T07:01:28+09:00",
+    "status_ko": "Anthropic이 신규 프론티어 모델을 내부 역량 연구 투입 전 14일간 보류하는 AI 자가개선 속도 제한 파일럿 결과를 공식 발표했어요. 비공식 매체와 커뮤니티에서는 Claude Opus 5.6·Sonnet 5.6 출시가 주목받는 가운데, Anthropic 숄토 더글러스가 Opus 5.6의 규칙·가드레일 과잉 준수가 내부 생산성을 저해한다며 스스로 만든 규칙 정리와 제약 점검 필요성을 언급했어요."
   },
   "gpt": {
     "slug": "gpt",
