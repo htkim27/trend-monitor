@@ -1,0 +1,76 @@
+{
+  "run_id": "2026-12-28-am",
+  "clusters": [
+    {
+      "cluster_id": "2026-12-28-am-001",
+      "topic": "gemini",
+      "domain": "ai_frontier",
+      "lab": "google_deepmind",
+      "event_type": "policy",
+      "version": "Carbon / Neon",
+      "occurred_at": "2026-12-27T23:50:31+09:00",
+      "items": [
+        {
+          "item_id": "0f1ee0be9447fd03",
+          "relevant": true,
+          "domain": "ai_frontier",
+          "entity_key": "gemini",
+          "variant": "neon",
+          "lab": "google_deepmind",
+          "new_entity": null,
+          "event_type": "policy",
+          "version": "Carbon / Neon",
+          "significance": 0.7,
+          "confidence": 0.96,
+          "is_minor": false,
+          "official": true,
+          "headline_ko": "Google DeepMind, Gemini Carbon·Neon에 암호해독 악용 방지 전용 안전장치 도입",
+          "detail_ko": "Google DeepMind가 최신 Gemini 모델(Carbon·Neon)을 대상으로 널리 쓰이는 암호 체계를 깨거나 계산 복잡도 가정을 약화하는 데 악용하지 못하도록 전용 암호해독(cryptanalysis) 안전장치 배포와 생성형 AI 금지 사용 정책 개정을 발표했어요. 이번 조치는 AI 기반 암호해독 위험 가속에 대응한 12월 2일 미국 NSA·CISA·ONCD의 양자내성암호 전환 권고 및 주요 AI 연구소 공동 서약의 후속으로 진행됐어요. 방어적 보안 작업(양자내성암호 포팅·보안 리뷰)과 교과서·수학 증명 연구(AlphaProof Code의 Signal 프로토콜 형식 검증 등)는 계속 지원하되 이중용도 가드레일의 오탐 거부를 줄이기 위해 지속 개선할 계획이라고 밝혔어요. 프론티어 모델의 보안 가드레일이 암호·수학 추론 영역까지 세분화되는 흐름이어서, Gemini Carbon·Neon을 백본으로 쓰는 에이전트·로봇 하네스 개발 시 가드레일 오탐 여부를 함께 점검할 필요가 있어요.",
+          "headline_en": "Google DeepMind rolls out dedicated cryptanalysis safeguards for Gemini Carbon and Neon",
+          "detail_en": "Google DeepMind updated its Generative AI Prohibited Use Policy and began rolling out dedicated cryptanalysis safeguards on its latest Gemini models (Carbon and Neon) to prevent breaking widely used cryptographic schemes, while preserving defensive security and academic math proof workflows.",
+          "keywords_hit": [],
+          "rationale": "Google DeepMind 공식 블로그의 최신 프론티어 모델(Gemini Carbon·Neon) 전용 안전장치 및 정책 개정 발표(ai_frontier 브리핑 기준선 0.65 이상).",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": []
+    },
+    {
+      "cluster_id": "2026-12-28-am-002",
+      "topic": "wheeled-humanoid",
+      "domain": "hardware_sdk",
+      "lab": null,
+      "event_type": "commentary",
+      "version": null,
+      "occurred_at": "2026-12-24T23:00:03+09:00",
+      "items": [
+        {
+          "item_id": "3d47c2339fb414b9",
+          "relevant": true,
+          "domain": "hardware_sdk",
+          "entity_key": null,
+          "variant": null,
+          "lab": null,
+          "new_entity": {
+            "key": "wheeled-humanoid",
+            "title": "Wheeled Humanoid Platforms"
+          },
+          "event_type": "commentary",
+          "version": null,
+          "significance": 0.35,
+          "confidence": 0.85,
+          "is_minor": true,
+          "official": false,
+          "headline_ko": "IEEE Spectrum, 이족 보행 휴머노이드의 비용·안전 한계와 바퀴형 플랫폼 회귀 흐름 분석",
+          "detail_ko": "IEEE Spectrum이 화려한 시연에도 불구하고 이족 보행 휴머노이드가 아직 대규모 상용 현장에 배치되지 못한 배경으로 비용, 복잡성, 그리고 지속적인 균형 유지가 필요한 구조적 전도 위험을 짚었어요. 특히 사람 주변에서 작업하는 환경에서는 넘어질 경우의 안전 리스크가 잠재 고객의 도입을 가로막고 있으며, 이에 따라 업계가 다리 대신 바퀴형 상반신 휴머노이드로 한 걸음 물러나는 흐름이 나타나고 있다고 분석했어요. 매니퓰레이션 중심의 로봇 하네스 설계 관점에서도 이족 보행 제어 부담을 덜고 바퀴 기반 이동·양팔 작업 플랫폼을 우선 타깃하는 실용적 배포 트렌드를 보여주는 업계 논평이에요.",
+          "headline_en": "IEEE Spectrum examines why humanoid robots are stepping back from legs toward wheeled platforms",
+          "detail_en": "IEEE Spectrum analyzes why high cost, mechanical complexity, and falling risks around humans have stalled large-scale commercial deployment of legged humanoids, prompting a practical shift toward wheeled humanoid designs.",
+          "keywords_hit": [],
+          "rationale": "휴머노이드 로봇 플랫폼 폼팩터(이족 보행 vs 바퀴형) 전환에 대한 언론 분석 기사(비공식 방향성 0.5 상한 적용).",
+          "discard_reason": null
+        }
+      ],
+      "existing_candidates": []
+    }
+  ]
+}

@@ -74,7 +74,7 @@
     "title": "NVIDIA GR00T / Cosmos",
     "domain": "embodied_models",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-24T07:04:50+09:00",
     "status_ko": "LIBERO-Spatial 폐루프 평가에서 NVIDIA Cosmos Policy의 타임스텝 임베더(특히 첫 번째 프로젝션)만 4비트 양자화해도 성공률이 97/100에서 0/100으로 붕괴함을 밝힌 계층 격리 분석이 발표됐어요. 직전 Alpamayo 2 Edge의 Nav2 대조 검증에 이어 빅테크 로보틱스 정책의 엣지 경량화·실전 배포 취약점이 정밀 진단되고 있어요."
@@ -134,7 +134,7 @@
     "title": "I2RT · YAM Arm",
     "domain": "hardware_sdk",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-24T07:04:50+09:00",
     "status_ko": "I2RT 양팔 YAM 로봇암의 카메라 캘리브레이션·멀티모달 수집·텔레오퍼레이션과 디지털 트윈 기반 정책 평가를 통합 지원하는 오픈소스 툴킷 Raiden 및 Raiden-Sim이 공개됐어요. 실기기와 시뮬레이션에서 동일한 평가 파이프라인을 제공해 YAM 기반 조작 정책·하네스 벤치마킹 진입 장벽을 크게 낮췄어요."
@@ -204,10 +204,10 @@
     "title": "Gemini",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-23T07:06:07+09:00",
-    "status_ko": "Google DeepMind가 AI 에이전트에 내장해 실시간으로 보안 위협을 감독하는 내장 보안 감시 에이전트(built-in security oversight agent)의 초기 평가를 공식 공개했어요. 직전 Gemini Live Duplex 1·Gemini Titanium 공개에 이어 자율 에이전트의 실시간 보안 거버넌스 계층으로 영역을 넓히고 있어요."
+    "last_update_at": "2026-12-28T07:02:49+09:00",
+    "status_ko": "Google DeepMind가 최신 Gemini 모델(Carbon·Neon)에 암호해독 악용을 막는 전용 안전장치 배포와 생성형 AI 금지 사용 정책 개정을 공식 발표했어요. 앞서 공개한 에이전트 내장 보안 감시 에이전트(built-in security oversight agent) 초기 평가와 맞물려, 프론티어 모델의 실시간 보안 거버넌스와 이중용도 가드레일을 빠르게 세분화하는 흐름이에요."
   },
   "claude": {
     "slug": "claude",
@@ -254,7 +254,7 @@
     "title": "Claude Code",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-24T07:04:50+09:00",
     "status_ko": "Anthropic Claude Code 리드 Boris Cherny가 사내 병합 코드 중 Claude 작성 비중이 100%에 근접했고 6개월 장기 로드맵을 폐기해 빠른 반복 개선에 집중하고 있다는 발언이 커뮤니티에 인용됐어요. 기존 원격 제어 세션과 저자-검증자 분리 패턴에 이어 코딩 에이전트 기반 개발 프로세스 전환이 가속되는 흐름이에요."
@@ -264,7 +264,7 @@
     "title": "OpenAI Codex / Agents",
     "domain": "ai_frontier",
     "origin": "seed",
-    "state": "active",
+    "state": "archived",
     "created_at": "2026-11-25T22:56:56+09:00",
     "last_update_at": "2026-12-24T07:04:50+09:00",
     "status_ko": "OpenAI 개발자 경험 리드 Vaibhav Srivastav가 Latent Space 대담에서 에이전틱 코딩의 3가지 신규 상호작용 모드(Persistent Mode, Skydive, Dots)와 모범 사례를 해설했어요. 앞서 공개된 자율 연구 에이전트 인간 감독 정량 검증과 맞물려 에이전틱 코딩 워크플로우 패턴이 세분화되고 있어요."

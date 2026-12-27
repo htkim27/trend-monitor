@@ -280,5 +280,13 @@
     "title": "Universal Robot Teleoperation",
     "domain": "hardware_sdk",
     "days": []
+  },
+  "wheeled-humanoid": {
+    "key": "wheeled-humanoid",
+    "title": "Wheeled Humanoid Platforms",
+    "domain": "harnesses",
+    "days": [
+      "2026-12-28"
+    ]
   }
 }

@@ -323,8 +323,10 @@ day,topic,domain,updates
 2026-12-24,robot-memory,harnesses,5
 2026-12-24,vla-as-tool,harnesses,4
 2026-12-24,vla-models,embodied_models,11
+2026-12-24,wheeled-humanoid,hardware_sdk,1
 2026-12-25,roboprobe,harnesses,3
 2026-12-25,robot-harness,harnesses,7
 2026-12-25,vla-as-tool,harnesses,4
 2026-12-25,vla-models,embodied_models,13
 2026-12-26,claude,ai_frontier,1
+2026-12-27,gemini,ai_frontier,1
