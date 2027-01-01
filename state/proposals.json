@@ -288,5 +288,21 @@
     "days": [
       "2026-12-28"
     ]
+  },
+  "openmotion": {
+    "key": "openmotion",
+    "title": "OpenMotion Legged Infrastructure",
+    "domain": "harnesses",
+    "days": [
+      "2027-01-01"
+    ]
+  },
+  "grok": {
+    "key": "grok",
+    "title": "Grok (SpaceX Super Intelligence)",
+    "domain": "harnesses",
+    "days": [
+      "2027-01-01"
+    ]
   }
 }
