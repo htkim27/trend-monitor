@@ -6,8 +6,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2027-01-01T13:44:10+09:00",
-    "status_ko": "단일 모델 안에서 추론 경험을 빠른 습관 모드로 통합하고 실패 감지 시 숙고 모드로 전환하는 'Second Nature', 동결 VLM 은닉 상태에서 B-스플라인 궤적을 직접 디코딩하는 'PreMo', 산업용 다중 작업 공유 런타임 'CellRUA', 단일 손목·발목 XYZ 궤적 기반 전신 제어, Real-to-Sim-to-Real 프레임워크 'RoGeTA', 정책-제어기 계약 'ABBpy', 'DeSimplex', 'Pain' 인터페이스 등이 대거 공개됐어요. Robot-Use Agent의 추론 지연 단축, 액션 인터페이스 경량화, 다중 작업 동시성·안전 경계 설계가 전방위로 가속하고 있어요."
+    "last_update_at": "2027-01-02T10:34:40+09:00",
+    "status_ko": "단일 멀티모달 모델 안에 Thinker-Actor 구조를 통합해 고속 실행과 숙고 계획을 분리한 'Neso-Flash', MJCF·URDF 명세서에서 Python 로봇 드라이버 API를 시뮬레이터 검증 루프로 자동 합성하는 'Auto-Adapter', 동결 VLM용 능동 접촉 탐색·안착 검증 'InsertHarness'와 시각-촉각 인컨텍스트 하네스 'DexTactile-Harness'가 연이어 공개됐어요. 또한 스틱 피겨 궤적으로 휴머노이드 전신을 프로그래밍하는 'StickRUA', 물리 상태 기반 2단계 파지 복구 'RecoverScope', 동적 타깃 지연 보정 'KalmanAgent'까지 더해지며 RUA 하네스의 지연·드라이버 자동화·촉각·휴머노이드 확장이 전방위로 가속하고 있어요."
   },
   "roboprobe": {
     "slug": "roboprobe",
@@ -16,8 +16,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2027-01-01T13:44:10+09:00",
-    "status_ko": "저수준 도구 호출 기반 Robot-Use Agent가 과중량 물체·잠긴 서랍·전원 꺼진 가전 등 연쇄 물리 함정에서 실패를 진단하고 연속 제어로 복구하는지 시험하는 벤치마크 'RoboMurphy'(101개 양팔 태스크·202개 장면)가 공개됐어요. 직전 WEDex·AWKN-Mark·SkydivetoLab에 이어 정상 조작을 넘어선 폐루프 실패 복구 평가가 핵심 축으로 부상하고 있어요."
+    "last_update_at": "2027-01-02T10:34:40+09:00",
+    "status_ko": "시각 불확실성과 위임·권한 경계를 함께 저울질하는 2x2 진단 벤치마크 'AuthActBench', 실행 중 지시 수정과 환경 변화에 대한 적응력을 평가하는 'RoGE', 동기식 GPU 추론 지연을 50Hz 오디오-비주얼 제어 명령 가용성에 직접 과금하는 'MidMotion'이 새로 공개됐어요. 직전 연쇄 물리 함정 벤치마크 'RoboMurphy'에 이어 권한 안전·동적 재계획·실시간 지연 예산으로 로봇 하네스 평가 축이 다각화되고 있어요."
   },
   "long-horizon-manip": {
     "slug": "long-horizon-manip",
@@ -26,18 +26,18 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2027-01-01T13:44:10+09:00",
-    "status_ko": "젠가 구조 기반의 접촉 집약적 장기 양팔 매니퓰레이션 벤치마크 'TOWER'와, 계층적 월드 모델용 학습 없는 단기 서브골 실행 기법 'SHSE', 작업 삽입 시 전환·복구 비용으로 LLM 서브골을 조율하는 'RASP'가 새롭게 공개됐어요. 물리적 인과가 누적되는 장기 작업에서 재계획 안정성·인터럽트 복구·평가 기준이 함께 고도화되고 있어요."
+    "last_update_at": "2027-01-02T10:34:40+09:00",
+    "status_ko": "모방학습·강화학습·LLM 에이전트를 역량별로 분업한 장기 양팔 덱스터러스 조작 프레임워크 'DexFacet'과, 최신 VLM의 확률적 계획과 실행을 제1원리 스킬 및 타입드 비헤이비어 트리로 분리하는 'LFO-BTG'가 공개됐어요. 직전 'TOWER'·'SHSE'·'RASP'에 이어 장기 작업의 역량 분해와 결정론적 심볼릭 실행 계층 설계가 함께 고도화되고 있어요."
   },
   "robot-memory": {
     "slug": "robot-memory",
     "title": "Embodied Memory & Skills",
     "domain": "harnesses",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-26T07:04:27+09:00",
-    "status_ko": "텍스트 요약 메모리를 넘어 구조화 실행 피드백으로 시각·촉각·힘 기반 재사용 도구와 과제 경험을 함께 진화시키는 'Obs2Act'가 공개됐어요. 또한 부분 관측 이력 의존 조작에서 디노이징 목적 함수의 집합 행동 편향을 진단하고 메모리 감독을 재설계한 'R3M-WAM'이 더해지며, 장기 하네스의 메모리 연구가 단순 컨텍스트 관리를 넘어 도구 공진화와 이력 감독 설계로 확장되고 있어요."
+    "last_update_at": "2027-01-02T10:34:40+09:00",
+    "status_ko": "인간 텔레오퍼레이션 시연을 텍스트 장기 지식 베이스로 증류해 코드 작성 로봇 에이전트에 공급하는 'TermiAgent-RSI(GCWM 1.5)', 시뮬레이션 약점 진단과 적응형 커리큘럼으로 RUA 학습 루프를 닫는 'RoboLesson', 태스크 유도 온디맨드 계층 메모리 'OnCue', RoboMME 메모리 붕괴를 해결하는 가시성 인지 KV 캐시 'StateKV', 단일 손목 카메라 공간 메모리 'MemoWrist'가 한꺼번에 발표됐어요. 평소 대비 +3.65건 급상승하며 로봇 하네스의 장기 기억·지식 증류·KV 캐시 관리가 핵심 격전지로 떠올랐어요."
   },
   "vla-as-tool": {
     "slug": "vla-as-tool",
@@ -46,8 +46,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2027-01-01T13:44:10+09:00",
-    "status_ko": "System 2 프론티어 VLM과 System 1 빠른 정책을 공동 진화 래퍼와 Mixture-of-Policies로 결합해 VLM 검증 비용과 지시 불일치를 줄인 'Reflex-RUA'와, 동결 로봇 정책에 대한 선택적 보정의 순효과를 학습 없이 측정하는 'AirDive'가 공개됐어요. 동결 VLA·서브폴리시를 도구로 호출하는 계층적 하네스의 비용·지연 최적화와 선택적 개입 평가 체계가 정교해지고 있어요."
+    "last_update_at": "2027-01-02T10:34:40+09:00",
+    "status_ko": "경보 트리거 VLM 복구와 매칭 반사실 지도(SAFER-accel)로 다중 동결 VLA 서브폴리시를 라우팅하는 'ARMS'와, 측정 가능한 공간·모션 제약 및 조건부 스킬 역량 모델로 상위 대뇌-하위 소뇌 협업을 정식화한 'ConCap'이 공개됐어요. 직전 'Reflex-RUA'·'AirDive'에 이어 동결 VLA를 서브폴리시 도구로 오케스트레이션하고 복구 직후 정책을 라우팅하는 계층 하네스 구조가 정교해지고 있어요."
   },
   "perception-tools": {
     "slug": "perception-tools",
@@ -56,8 +56,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2027-01-01T13:44:10+09:00",
-    "status_ko": "3D 모델만 주어진 미학습 물체의 탐지·분할·6D 자세 추정을 계층적 가설 추론으로 통합한 제로샷 인식 프레임워크 'Metric6D'가 발표됐어요. 조기 정체성 확정으로 인한 오차를 줄이며, 로봇 하네스의 3D 안전 경계·6-DoF 파지 도구 계층과 맞물려 미학습 물체 포즈 신뢰도를 높이고 있어요."
+    "last_update_at": "2027-01-02T10:34:40+09:00",
+    "status_ko": "코딩 에이전트가 직접 최적화한 슈퍼쿼드릭 기하학 기반 파지 프로그램 'GraspProg'가 학습 기반 파지 모델에 필적하는 성능을 보였고, MANO 정규 표현 기반 학습 없는 크로스-임바디먼트 파지 생성 'DexGenTransfer'와 자가 가림 변형체 어포던스 'OccluAfford'가 공개됐어요. 직전 제로샷 6D 포즈 추정 'Metric6D'와 맞물려 로봇 하네스의 Perception-as-Tools 계층에서 프로그램 합성과 크로스-임바디먼트 파지 도구가 빠르게 확장되고 있어요."
   },
   "gemini-robotics": {
     "slug": "gemini-robotics",
@@ -84,10 +84,10 @@
     "title": "Physical Intelligence (π0)",
     "domain": "embodied_models",
     "origin": "seed",
-    "state": "archived",
+    "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2026-12-23T07:06:07+09:00",
-    "status_ko": "LIBERO에 파인튜닝된 Physical Intelligence π0.5를 24개 시뮬레이션 실험(10,059 에피소드)으로 체계 검증해, 높은 벤치마크 성공률이 실제 지시 추종인지 기억된 행동 선택인지 해부한 실증 연구가 공개됐어요. π0.5 계열 VLA의 실전 배포에 앞서 언어 지시 일반화 한계를 정밀하게 진단하는 기준선이에요."
+    "last_update_at": "2027-01-02T10:34:40+09:00",
+    "status_ko": "단일 Intel Arc Pro B70 GPU에서 `vla.cpp` SYCL 백엔드로 π0.5를 실시간 서빙해 10 디노이즈 스텝 기준 BF16 52.8ms(p50), FoldQuant W4A4+2비트 하이브리드 24.0ms를 달성하고 움직이는 장면의 한계를 RTX 5090과 비교 검증한 벤치마크가 공개됐어요. 직전 LIBERO 10,059 에피소드 지시 추종 분석에 이어 비-NVIDIA 엣지 GPU에서의 실전 저지연 서빙 기준선이 구체화되고 있어요."
   },
   "figure-helix": {
     "slug": "figure-helix",
@@ -106,8 +106,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2027-01-01T13:44:10+09:00",
-    "status_ko": "월드 모델(WoVR)이 성공으로 판정한 VLA 롤아웃의 27.0%가 LIBERO 실제 재실행에서 실패한다는 정량 분석과 함께, 동적 메모리 라우팅 경량 WAM 'TideWAM', 외부 로봇 사전학습 없는 단일 GPU 휴머노이드 전신 정책 'Dobot Robotics', 특이 부분공간 보호 연속 병합 'BasisMerge'가 발표됐어요. 깔끔한 시연 기반 VLA 4대 실패 모드, 플로우 매칭 시각 섭동 강인성 경계, 비디오 플래너 역동역학 'IRL4IDM'까지 WAM·VLA의 실세계 검증과 경량화·병합 연구가 폭넓게 이어지고 있어요."
+    "last_update_at": "2027-01-02T10:34:40+09:00",
+    "status_ko": "별도 액션 헤드·도구 하네스 없이 Qwen3.5-9B에 FSQ 이산 토큰으로 30Hz 양팔 행동과 자연어 추론을 단일 스트림 통합한 9B 모델 'Ora(ROMA)'와, 21,968시간 무라벨 영상으로 사전학습한 크로스-임바디먼트 잠재 행동 모델 'OpenLAM', 물리 시뮬레이터와 생성형 월드 모델을 연동한 'Dual-Sim', 순기구학 3D 속도 기반 'KineBridge-WAM'이 발표됐어요. 또한 실패 재실행 후학습('RoboITT'·'CFG-DAgger'), 중첩 표류 억제 증류('FlowTether'), 온디바이스 혼합 정밀도 배포와 힘 민감 'PiVLA'까지 VLA·WAM의 아키텍처 통합과 실전 배포 연구가 폭넓게 이어지고 있어요."
   },
   "naver-physical-ai": {
     "slug": "naver-physical-ai",
@@ -126,8 +126,8 @@
     "origin": "seed",
     "state": "active",
     "created_at": "2026-11-25T22:56:56+09:00",
-    "last_update_at": "2027-01-01T13:44:10+09:00",
-    "status_ko": "Unitree 공식 GitHub이 Dex5-S 다지 덱스터러스 핸드용 단안 비전 기반 텔레오퍼레이션 오픈소스(`unitree_dex5s_vision_teleop`, Python)를 공개했어요. 고가 모션캡처 장갑 없이 단일 카메라만으로 덱스터러스 핸드 원격 조작과 시연 수집을 지원하며 Unitree 다지손 생태계 진입 장벽을 낮추고 있어요."
+    "last_update_at": "2027-01-02T10:34:40+09:00",
+    "status_ko": "Unitree 공식 유튜브 채널이 Dex5-S 다지 덱스터러스 핸드의 펜 돌리기 스킬(`unitree_dex5s_pen_spin`)과 단안 비전 텔레오퍼레이션(`unitree_dex5s_vision_teleop`) 완전 오픈소스 공개 영상을 올렸어요. 고가 모션캡처 장갑 없는 비전 텔레오퍼레이션에 고난도 인핸드 펜 돌리기 저장소까지 개방하며 Unitree 다지손 생태계의 재현성과 진입 장벽을 크게 낮추고 있어요."
   },
   "yam-i2rt": {
     "slug": "yam-i2rt",

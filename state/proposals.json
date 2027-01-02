@@ -304,5 +304,13 @@
     "days": [
       "2027-01-01"
     ]
+  },
+  "tenkai": {
+    "key": "tenkai",
+    "title": "tenkai (GPU Motion Planner)",
+    "domain": "harnesses",
+    "days": [
+      "2027-01-02"
+    ]
   }
 }
